@@ -1,0 +1,2992 @@
+{
+ "version": "selection_v1",
+ "time": "2026-11-02T09:11:22.000728+00:00",
+ "code_commit": "94fb6c330ce199c95f9f0da7d6416406ca640012",
+ "rule": "round3_prereg.yaml selection: validation maps only, macro-F1, per arm / seed / condition, ties to the earlier grid point or epoch; best_small_model among A2-A4 and best_arm among A1-A4 by seed-mean validation macro-F1 (primary)",
+ "prereg_sha256": "d68b94153aa1077470d8de7979c27ddba8e74589fe9edd6b0f862a5e5581b191",
+ "inputs": {
+  "validation_reference": {
+   "path": "data/intent/round3_features_v1/validation_full_T16.npz",
+   "sha256": "41b6a70e38851252fafba600ac5f5b360b5b285861eeed6a1cc3f7fbb5d143d4",
+   "n": 2400
+  },
+  "R3-02": {
+   "dir": "runs/round3/R3-02/small_01",
+   "files_sha256": "02038177faefd58da65549cac9e24ae4bc54ff247a930cd4c2e839c18dc8ac38",
+   "files_checked": 234,
+   "dell_dir": "/home/user/redblue_round3_llm_20261031/small_01"
+  },
+  "R3-03": {
+   "dir": "runs/round3/R3-03/formal_01",
+   "files_sha256": "430e0f73d61cfc0809a283133a877b1f14784676980a847ebe995203fa32dcff",
+   "files_checked": 175,
+   "dell_dir": "/home/user/redblue_round3_llm_20261031/formal_01"
+  }
+ },
+ "test_files_opened": false,
+ "labels": [
+  "gain_height",
+  "occupy_high",
+  "exposed_approach",
+  "open_flank",
+  "hold_choke",
+  "break_contact"
+ ],
+ "best_small_model": {
+  "arm": "A4",
+  "condition": "primary",
+  "mean_validation_macro_f1": 0.8659634459151606
+ },
+ "best_arm": {
+  "arm": "A1",
+  "condition": "primary",
+  "mean_validation_macro_f1": 0.8825354821584432
+ },
+ "arm_means": {
+  "primary": {
+   "A2": 0.7965099359377287,
+   "A1": 0.8825354821584432,
+   "A3": 0.8376931166753819,
+   "A4": 0.8659634459151606
+  },
+  "S4": {
+   "A2": 0.4372977715279236,
+   "A1": 0.46766316003755604,
+   "A3": 0.44462854779637534,
+   "A4": 0.46620296155735513
+  },
+  "S5": {
+   "A2": 0.7601187718490956,
+   "A1": 0.8551511247068668,
+   "A3": 0.8121268644682004,
+   "A4": 0.8298282845213693
+  }
+ },
+ "runs": {
+  "A1": {
+   "primary": {
+    "0": {
+     "selected_epoch": 3,
+     "validation_macro_f1": 0.8838530839062492,
+     "per_class_f1": {
+      "gain_height": 0.9215922798552473,
+      "occupy_high": 0.7777777777777778,
+      "exposed_approach": 0.8795180722891566,
+      "open_flank": 0.8936170212765957,
+      "hold_choke": 0.8393524283935243,
+      "break_contact": 0.9912609238451935
+     },
+     "confusion": [
+      [
+       382,
+       6,
+       3,
+       3,
+       4,
+       2
+      ],
+      [
+       31,
+       287,
+       52,
+       11,
+       16,
+       2
+      ],
+      [
+       1,
+       21,
+       365,
+       0,
+       13,
+       0
+      ],
+      [
+       3,
+       7,
+       1,
+       357,
+       32,
+       0
+      ],
+      [
+       10,
+       17,
+       9,
+       28,
+       337,
+       0
+      ],
+      [
+       2,
+       1,
+       0,
+       0,
+       0,
+       397
+      ]
+     ],
+     "n": 2400,
+     "epochs": {
+      "1": {
+       "macro_f1": 0.8434896735673205,
+       "per_class_f1": {
+        "gain_height": 0.895808383233533,
+        "occupy_high": 0.6698564593301436,
+        "exposed_approach": 0.8710059171597633,
+        "open_flank": 0.84,
+        "hold_choke": 0.8032786885245902,
+        "break_contact": 0.9809885931558935
+       },
+       "source": "runs/round3/R3-03/formal_01/jobs/A1_primary_s0/scores/epoch_1.jsonl"
+      },
+      "2": {
+       "macro_f1": 0.8759148791401125,
+       "per_class_f1": {
+        "gain_height": 0.919431279620853,
+        "occupy_high": 0.7669376693766937,
+        "exposed_approach": 0.8785276073619632,
+        "open_flank": 0.8685258964143426,
+        "hold_choke": 0.8321678321678322,
+        "break_contact": 0.98989898989899
+       },
+       "source": "runs/round3/R3-03/formal_01/jobs/A1_primary_s0/scores/epoch_2.jsonl"
+      },
+      "3": {
+       "macro_f1": 0.8838530839062492,
+       "per_class_f1": {
+        "gain_height": 0.9215922798552473,
+        "occupy_high": 0.7777777777777778,
+        "exposed_approach": 0.8795180722891566,
+        "open_flank": 0.8936170212765957,
+        "hold_choke": 0.8393524283935243,
+        "break_contact": 0.9912609238451935
+       },
+       "source": "runs/round3/R3-03/formal_01/jobs/A1_primary_s0/scores/epoch_3.jsonl"
+      }
+     },
+     "adapter_sha256": {
+      "adapter_config.json": "37c36b92d2b2a1e69ff91d57f2e2185c055128abcc785e53f582abf3531faf11",
+      "adapter_model.safetensors": "8153ae2576bacf7aa06e204b9d3b796a8eb8626f3c48d31e4a728fb48a5fcabd"
+     },
+     "adapter_dir_on_dell": "/home/user/redblue_round3_llm_20261031/formal_01/jobs/A1_primary_s0/train/epoch_3/adapter"
+    },
+    "1": {
+     "selected_epoch": 3,
+     "validation_macro_f1": 0.8787764335391093,
+     "per_class_f1": {
+      "gain_height": 0.9212121212121213,
+      "occupy_high": 0.7776298268974701,
+      "exposed_approach": 0.8880866425992779,
+      "open_flank": 0.8786717752234994,
+      "hold_choke": 0.8182941903584673,
+      "break_contact": 0.9887640449438202
+     },
+     "confusion": [
+      [
+       380,
+       6,
+       3,
+       2,
+       6,
+       3
+      ],
+      [
+       29,
+       292,
+       46,
+       9,
+       21,
+       2
+      ],
+      [
+       0,
+       20,
+       369,
+       0,
+       11,
+       0
+      ],
+      [
+       5,
+       12,
+       0,
+       344,
+       39,
+       0
+      ],
+      [
+       9,
+       20,
+       13,
+       28,
+       331,
+       0
+      ],
+      [
+       2,
+       2,
+       0,
+       0,
+       0,
+       396
+      ]
+     ],
+     "n": 2400,
+     "epochs": {
+      "1": {
+       "macro_f1": 0.8621727006166299,
+       "per_class_f1": {
+        "gain_height": 0.8966292134831461,
+        "occupy_high": 0.7658402203856749,
+        "exposed_approach": 0.8740740740740741,
+        "open_flank": 0.8606965174129353,
+        "hold_choke": 0.7949044585987262,
+        "break_contact": 0.9808917197452229
+       },
+       "source": "runs/round3/R3-03/formal_01/jobs/A1_primary_s1/scores/epoch_1.jsonl"
+      },
+      "2": {
+       "macro_f1": 0.8667844326720441,
+       "per_class_f1": {
+        "gain_height": 0.9130938586326767,
+        "occupy_high": 0.7300150829562594,
+        "exposed_approach": 0.8758465011286681,
+        "open_flank": 0.8745341614906832,
+        "hold_choke": 0.8211586901763224,
+        "break_contact": 0.9860583016476553
+       },
+       "source": "runs/round3/R3-03/formal_01/jobs/A1_primary_s1/scores/epoch_2.jsonl"
+      },
+      "3": {
+       "macro_f1": 0.8787764335391093,
+       "per_class_f1": {
+        "gain_height": 0.9212121212121213,
+        "occupy_high": 0.7776298268974701,
+        "exposed_approach": 0.8880866425992779,
+        "open_flank": 0.8786717752234994,
+        "hold_choke": 0.8182941903584673,
+        "break_contact": 0.9887640449438202
+       },
+       "source": "runs/round3/R3-03/formal_01/jobs/A1_primary_s1/scores/epoch_3.jsonl"
+      }
+     },
+     "adapter_sha256": {
+      "adapter_config.json": "f4b9cbe74c4cef3efe4baae046084059892b06fd1d16681eb0a61f9086513b76",
+      "adapter_model.safetensors": "5d113f8506b6928961bed14e3efafce596f0d52aedb25ef43cbbee684ed55188"
+     },
+     "adapter_dir_on_dell": "/home/user/redblue_round3_llm_20261031/formal_01/jobs/A1_primary_s1/train/epoch_3/adapter"
+    },
+    "2": {
+     "selected_epoch": 3,
+     "validation_macro_f1": 0.8849769290299713,
+     "per_class_f1": {
+      "gain_height": 0.9234449760765551,
+      "occupy_high": 0.7859078590785907,
+      "exposed_approach": 0.8811524609843937,
+      "open_flank": 0.8900255754475703,
+      "hold_choke": 0.8343558282208589,
+      "break_contact": 0.9949748743718593
+     },
+     "confusion": [
+      [
+       386,
+       7,
+       2,
+       1,
+       4,
+       0
+      ],
+      [
+       29,
+       290,
+       53,
+       8,
+       19,
+       0
+      ],
+      [
+       0,
+       21,
+       367,
+       0,
+       12,
+       0
+      ],
+      [
+       5,
+       8,
+       0,
+       348,
+       39,
+       0
+      ],
+      [
+       13,
+       12,
+       11,
+       25,
+       340,
+       0
+      ],
+      [
+       3,
+       1,
+       0,
+       0,
+       0,
+       396
+      ]
+     ],
+     "n": 2400,
+     "epochs": {
+      "1": {
+       "macro_f1": 0.8573909804459608,
+       "per_class_f1": {
+        "gain_height": 0.8863892013498312,
+        "occupy_high": 0.7776397515527951,
+        "exposed_approach": 0.8594377510040161,
+        "open_flank": 0.8324175824175825,
+        "hold_choke": 0.8061831153388823,
+        "break_contact": 0.9822784810126582
+       },
+       "source": "runs/round3/R3-03/formal_01/jobs/A1_primary_s2/scores/epoch_1.jsonl"
+      },
+      "2": {
+       "macro_f1": 0.8732535572999831,
+       "per_class_f1": {
+        "gain_height": 0.908433734939759,
+        "occupy_high": 0.76775956284153,
+        "exposed_approach": 0.8777506112469438,
+        "open_flank": 0.8765133171912833,
+        "hold_choke": 0.8165829145728644,
+        "break_contact": 0.9924812030075187
+       },
+       "source": "runs/round3/R3-03/formal_01/jobs/A1_primary_s2/scores/epoch_2.jsonl"
+      },
+      "3": {
+       "macro_f1": 0.8849769290299713,
+       "per_class_f1": {
+        "gain_height": 0.9234449760765551,
+        "occupy_high": 0.7859078590785907,
+        "exposed_approach": 0.8811524609843937,
+        "open_flank": 0.8900255754475703,
+        "hold_choke": 0.8343558282208589,
+        "break_contact": 0.9949748743718593
+       },
+       "source": "runs/round3/R3-03/formal_01/jobs/A1_primary_s2/scores/epoch_3.jsonl"
+      }
+     },
+     "adapter_sha256": {
+      "adapter_config.json": "68d62a837156f9cd0758fb0b4d6495f48b39718c1b49db7b0b2483436ef29cde",
+      "adapter_model.safetensors": "4616f1e51de27ad0ade83423182e65b0179da618237b002f6998089f722be277"
+     },
+     "adapter_dir_on_dell": "/home/user/redblue_round3_llm_20261031/formal_01/jobs/A1_primary_s2/train/epoch_3/adapter"
+    }
+   },
+   "S4": {
+    "0": {
+     "selected_epoch": 3,
+     "validation_macro_f1": 0.4644037067757962,
+     "per_class_f1": {
+      "gain_height": 0.15789473684210525,
+      "occupy_high": 0.5613079019073569,
+      "exposed_approach": 0.7401574803149606,
+      "open_flank": 0.288,
+      "hold_choke": 0.5755627009646302,
+      "break_contact": 0.46349942062572425
+     },
+     "confusion": [
+      [
+       36,
+       1,
+       3,
+       3,
+       5,
+       352
+      ],
+      [
+       4,
+       206,
+       54,
+       8,
+       13,
+       114
+      ],
+      [
+       4,
+       106,
+       282,
+       0,
+       7,
+       1
+      ],
+      [
+       5,
+       5,
+       7,
+       72,
+       17,
+       294
+      ],
+      [
+       7,
+       17,
+       16,
+       17,
+       179,
+       165
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       400
+      ]
+     ],
+     "n": 2400,
+     "epochs": {
+      "1": {
+       "macro_f1": 0.34566836708227117,
+       "per_class_f1": {
+        "gain_height": 0.4082806210465785,
+        "occupy_high": 0.550351288056206,
+        "exposed_approach": 0.6142433234421365,
+        "open_flank": 0.019704433497536946,
+        "hold_choke": 0.4814305364511692,
+        "break_contact": 0.0
+       },
+       "source": "runs/round3/R3-03/formal_01/jobs/A1_S4_s0/scores/epoch_1.jsonl"
+      },
+      "2": {
+       "macro_f1": 0.43273846293770596,
+       "per_class_f1": {
+        "gain_height": 0.11504424778761062,
+        "occupy_high": 0.5212464589235127,
+        "exposed_approach": 0.7178841309823678,
+        "open_flank": 0.2013129102844639,
+        "hold_choke": 0.5774436090225564,
+        "break_contact": 0.46349942062572425
+       },
+       "source": "runs/round3/R3-03/formal_01/jobs/A1_S4_s0/scores/epoch_2.jsonl"
+      },
+      "3": {
+       "macro_f1": 0.4644037067757962,
+       "per_class_f1": {
+        "gain_height": 0.15789473684210525,
+        "occupy_high": 0.5613079019073569,
+        "exposed_approach": 0.7401574803149606,
+        "open_flank": 0.288,
+        "hold_choke": 0.5755627009646302,
+        "break_contact": 0.46349942062572425
+       },
+       "source": "runs/round3/R3-03/formal_01/jobs/A1_S4_s0/scores/epoch_3.jsonl"
+      }
+     },
+     "adapter_sha256": {
+      "adapter_config.json": "a4cad4c0862fae56bb45a9467176a0685c2cc4f1f5e9219d25e22c7a950a3ac1",
+      "adapter_model.safetensors": "0bf0458585459b93d44c5050b523fcdcd234fa5f0a569b4fa27698dd2ecab322"
+     },
+     "adapter_dir_on_dell": "/home/user/redblue_round3_llm_20261031/formal_01/jobs/A1_S4_s0/train/epoch_3/adapter"
+    },
+    "1": {
+     "selected_epoch": 3,
+     "validation_macro_f1": 0.4697767521810718,
+     "per_class_f1": {
+      "gain_height": 0.15283842794759825,
+      "occupy_high": 0.5641711229946524,
+      "exposed_approach": 0.7289972899728997,
+      "open_flank": 0.31620553359683795,
+      "hold_choke": 0.592948717948718,
+      "break_contact": 0.46349942062572425
+     },
+     "confusion": [
+      [
+       35,
+       1,
+       3,
+       4,
+       5,
+       352
+      ],
+      [
+       5,
+       211,
+       47,
+       8,
+       14,
+       114
+      ],
+      [
+       7,
+       116,
+       269,
+       0,
+       7,
+       1
+      ],
+      [
+       5,
+       5,
+       4,
+       80,
+       12,
+       294
+      ],
+      [
+       6,
+       16,
+       15,
+       14,
+       185,
+       165
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       400
+      ]
+     ],
+     "n": 2400,
+     "epochs": {
+      "1": {
+       "macro_f1": 0.362991449535808,
+       "per_class_f1": {
+        "gain_height": 0.4078794901506373,
+        "occupy_high": 0.23404255319148937,
+        "exposed_approach": 0.7348643006263048,
+        "open_flank": 0.31523642732049034,
+        "hold_choke": 0.48592592592592593,
+        "break_contact": 0.0
+       },
+       "source": "runs/round3/R3-03/formal_01/jobs/A1_S4_s1/scores/epoch_1.jsonl"
+      },
+      "2": {
+       "macro_f1": 0.461522692423236,
+       "per_class_f1": {
+        "gain_height": 0.15126050420168066,
+        "occupy_high": 0.5055292259083728,
+        "exposed_approach": 0.7621359223300971,
+        "open_flank": 0.294234592445328,
+        "hold_choke": 0.5924764890282131,
+        "break_contact": 0.46349942062572425
+       },
+       "source": "runs/round3/R3-03/formal_01/jobs/A1_S4_s1/scores/epoch_2.jsonl"
+      },
+      "3": {
+       "macro_f1": 0.4697767521810718,
+       "per_class_f1": {
+        "gain_height": 0.15283842794759825,
+        "occupy_high": 0.5641711229946524,
+        "exposed_approach": 0.7289972899728997,
+        "open_flank": 0.31620553359683795,
+        "hold_choke": 0.592948717948718,
+        "break_contact": 0.46349942062572425
+       },
+       "source": "runs/round3/R3-03/formal_01/jobs/A1_S4_s1/scores/epoch_3.jsonl"
+      }
+     },
+     "adapter_sha256": {
+      "adapter_config.json": "d5b8e2e7e4caf41d3586745ed04f3501689b2cbc2371758788cfbf552a67c3e8",
+      "adapter_model.safetensors": "5c61ba4df8c5cd22de11fac2c3ad92d16e55944bfe52143f39b15525f478cb9b"
+     },
+     "adapter_dir_on_dell": "/home/user/redblue_round3_llm_20261031/formal_01/jobs/A1_S4_s1/train/epoch_3/adapter"
+    },
+    "2": {
+     "selected_epoch": 3,
+     "validation_macro_f1": 0.46880902115580025,
+     "per_class_f1": {
+      "gain_height": 0.1437908496732026,
+      "occupy_high": 0.5927903871829105,
+      "exposed_approach": 0.7431693989071039,
+      "open_flank": 0.2937625754527163,
+      "hold_choke": 0.5763779527559055,
+      "break_contact": 0.46296296296296297
+     },
+     "confusion": [
+      [
+       33,
+       0,
+       4,
+       4,
+       7,
+       352
+      ],
+      [
+       5,
+       222,
+       37,
+       7,
+       14,
+       114
+      ],
+      [
+       6,
+       111,
+       272,
+       0,
+       10,
+       1
+      ],
+      [
+       4,
+       6,
+       3,
+       73,
+       20,
+       294
+      ],
+      [
+       11,
+       11,
+       16,
+       13,
+       183,
+       167
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       400
+      ]
+     ],
+     "n": 2400,
+     "epochs": {
+      "1": {
+       "macro_f1": 0.33943144216484794,
+       "per_class_f1": {
+        "gain_height": 0.4078674948240166,
+        "occupy_high": 0.4436974789915966,
+        "exposed_approach": 0.7422680412371134,
+        "open_flank": 0.05301204819277108,
+        "hold_choke": 0.38974358974358975,
+        "break_contact": 0.0
+       },
+       "source": "runs/round3/R3-03/formal_01/jobs/A1_S4_s2/scores/epoch_1.jsonl"
+      },
+      "2": {
+       "macro_f1": 0.46059941322085024,
+       "per_class_f1": {
+        "gain_height": 0.15711252653927812,
+        "occupy_high": 0.5524861878453039,
+        "exposed_approach": 0.7160493827160493,
+        "open_flank": 0.30078125,
+        "hold_choke": 0.5736677115987461,
+        "break_contact": 0.46349942062572425
+       },
+       "source": "runs/round3/R3-03/formal_01/jobs/A1_S4_s2/scores/epoch_2.jsonl"
+      },
+      "3": {
+       "macro_f1": 0.46880902115580025,
+       "per_class_f1": {
+        "gain_height": 0.1437908496732026,
+        "occupy_high": 0.5927903871829105,
+        "exposed_approach": 0.7431693989071039,
+        "open_flank": 0.2937625754527163,
+        "hold_choke": 0.5763779527559055,
+        "break_contact": 0.46296296296296297
+       },
+       "source": "runs/round3/R3-03/formal_01/jobs/A1_S4_s2/scores/epoch_3.jsonl"
+      }
+     },
+     "adapter_sha256": {
+      "adapter_config.json": "c786d0b1fd7a6e001c1353455451124c8f5702fa688f6cc4fa0b84013b2c3e5f",
+      "adapter_model.safetensors": "cfe1fd3ff45c545363516630731c67fb5b09893ca33ec0855a94b916552569a6"
+     },
+     "adapter_dir_on_dell": "/home/user/redblue_round3_llm_20261031/formal_01/jobs/A1_S4_s2/train/epoch_3/adapter"
+    }
+   },
+   "S5": {
+    "0": {
+     "selected_epoch": 2,
+     "validation_macro_f1": 0.8537827639471219,
+     "per_class_f1": {
+      "gain_height": 0.8938156359393232,
+      "occupy_high": 0.775235531628533,
+      "exposed_approach": 0.830423940149626,
+      "open_flank": 0.8685258964143426,
+      "hold_choke": 0.7724620770128354,
+      "break_contact": 0.9822335025380711
+     },
+     "confusion": [
+      [
+       383,
+       3,
+       5,
+       1,
+       7,
+       1
+      ],
+      [
+       32,
+       288,
+       40,
+       10,
+       29,
+       0
+      ],
+      [
+       4,
+       29,
+       333,
+       0,
+       34,
+       0
+      ],
+      [
+       9,
+       8,
+       1,
+       327,
+       55,
+       0
+      ],
+      [
+       17,
+       15,
+       23,
+       15,
+       331,
+       0
+      ],
+      [
+       12,
+       1,
+       0,
+       0,
+       0,
+       387
+      ]
+     ],
+     "n": 2400,
+     "epochs": {
+      "1": {
+       "macro_f1": 0.802466768026706,
+       "per_class_f1": {
+        "gain_height": 0.8586118251928021,
+        "occupy_high": 0.7254335260115607,
+        "exposed_approach": 0.8064516129032258,
+        "open_flank": 0.8021505376344086,
+        "hold_choke": 0.6539379474940334,
+        "break_contact": 0.9682151589242054
+       },
+       "source": "runs/round3/R3-03/formal_01/jobs/A1_S5_s0/scores/epoch_1.jsonl"
+      },
+      "2": {
+       "macro_f1": 0.8537827639471219,
+       "per_class_f1": {
+        "gain_height": 0.8938156359393232,
+        "occupy_high": 0.775235531628533,
+        "exposed_approach": 0.830423940149626,
+        "open_flank": 0.8685258964143426,
+        "hold_choke": 0.7724620770128354,
+        "break_contact": 0.9822335025380711
+       },
+       "source": "runs/round3/R3-03/formal_01/jobs/A1_S5_s0/scores/epoch_2.jsonl"
+      },
+      "3": {
+       "macro_f1": 0.8492317429380836,
+       "per_class_f1": {
+        "gain_height": 0.8990384615384616,
+        "occupy_high": 0.7479452054794521,
+        "exposed_approach": 0.8256658595641646,
+        "open_flank": 0.8781094527363185,
+        "hold_choke": 0.758364312267658,
+        "break_contact": 0.9862671660424469
+       },
+       "source": "runs/round3/R3-03/formal_01/jobs/A1_S5_s0/scores/epoch_3.jsonl"
+      }
+     },
+     "adapter_sha256": {
+      "adapter_config.json": "b048070fe9214dae3d5bc0ce537b9cec61210f011643ef025e766b95c82ffa03",
+      "adapter_model.safetensors": "4c5031113ad98512fce12e259ff6110d7e1e96ec83312401117110e94307ce34"
+     },
+     "adapter_dir_on_dell": "/home/user/redblue_round3_llm_20261031/formal_01/jobs/A1_S5_s0/train/epoch_2/adapter"
+    },
+    "1": {
+     "selected_epoch": 3,
+     "validation_macro_f1": 0.8558547673705886,
+     "per_class_f1": {
+      "gain_height": 0.9020556227327691,
+      "occupy_high": 0.7622841965471447,
+      "exposed_approach": 0.8404384896467723,
+      "open_flank": 0.8778625954198473,
+      "hold_choke": 0.7699876998769988,
+      "break_contact": 0.9825
+     },
+     "confusion": [
+      [
+       373,
+       8,
+       3,
+       2,
+       9,
+       5
+      ],
+      [
+       30,
+       287,
+       47,
+       10,
+       24,
+       1
+      ],
+      [
+       1,
+       27,
+       345,
+       0,
+       27,
+       0
+      ],
+      [
+       6,
+       8,
+       1,
+       345,
+       39,
+       1
+      ],
+      [
+       11,
+       23,
+       25,
+       29,
+       313,
+       0
+      ],
+      [
+       6,
+       1,
+       0,
+       0,
+       0,
+       393
+      ]
+     ],
+     "n": 2400,
+     "epochs": {
+      "1": {
+       "macro_f1": 0.7891773033877368,
+       "per_class_f1": {
+        "gain_height": 0.8641425389755011,
+        "occupy_high": 0.6485623003194888,
+        "exposed_approach": 0.7741935483870968,
+        "open_flank": 0.8089097303634232,
+        "hold_choke": 0.6698679471788715,
+        "break_contact": 0.9693877551020408
+       },
+       "source": "runs/round3/R3-03/formal_01/jobs/A1_S5_s1/scores/epoch_1.jsonl"
+      },
+      "2": {
+       "macro_f1": 0.8443249700836555,
+       "per_class_f1": {
+        "gain_height": 0.8968713789107764,
+        "occupy_high": 0.7360703812316716,
+        "exposed_approach": 0.8323959505061868,
+        "open_flank": 0.8619854721549637,
+        "hold_choke": 0.7550200803212851,
+        "break_contact": 0.9836065573770492
+       },
+       "source": "runs/round3/R3-03/formal_01/jobs/A1_S5_s1/scores/epoch_2.jsonl"
+      },
+      "3": {
+       "macro_f1": 0.8558547673705886,
+       "per_class_f1": {
+        "gain_height": 0.9020556227327691,
+        "occupy_high": 0.7622841965471447,
+        "exposed_approach": 0.8404384896467723,
+        "open_flank": 0.8778625954198473,
+        "hold_choke": 0.7699876998769988,
+        "break_contact": 0.9825
+       },
+       "source": "runs/round3/R3-03/formal_01/jobs/A1_S5_s1/scores/epoch_3.jsonl"
+      }
+     },
+     "adapter_sha256": {
+      "adapter_config.json": "bcd6497973617c749d9b788a6ade2bbbb2bd10e0ee0e94735ba73a2ef4f76a1b",
+      "adapter_model.safetensors": "21df5aad246fc2ed65369bee562735dd0c163f951f81bb4ad46083adb8f409ac"
+     },
+     "adapter_dir_on_dell": "/home/user/redblue_round3_llm_20261031/formal_01/jobs/A1_S5_s1/train/epoch_3/adapter"
+    },
+    "2": {
+     "selected_epoch": 3,
+     "validation_macro_f1": 0.8558158428028899,
+     "per_class_f1": {
+      "gain_height": 0.9095238095238095,
+      "occupy_high": 0.7628294036061026,
+      "exposed_approach": 0.8335329341317366,
+      "open_flank": 0.8721227621483376,
+      "hold_choke": 0.7694174757281553,
+      "break_contact": 0.9874686716791979
+     },
+     "confusion": [
+      [
+       382,
+       3,
+       4,
+       1,
+       7,
+       3
+      ],
+      [
+       32,
+       275,
+       54,
+       13,
+       25,
+       0
+      ],
+      [
+       2,
+       20,
+       348,
+       0,
+       30,
+       0
+      ],
+      [
+       5,
+       7,
+       2,
+       341,
+       44,
+       1
+      ],
+      [
+       13,
+       17,
+       27,
+       27,
+       317,
+       0
+      ],
+      [
+       6,
+       0,
+       0,
+       0,
+       0,
+       394
+      ]
+     ],
+     "n": 2400,
+     "epochs": {
+      "1": {
+       "macro_f1": 0.81998810050418,
+       "per_class_f1": {
+        "gain_height": 0.8604382929642446,
+        "occupy_high": 0.731638418079096,
+        "exposed_approach": 0.8208092485549133,
+        "open_flank": 0.8198924731182796,
+        "hold_choke": 0.7363304981773997,
+        "break_contact": 0.9508196721311475
+       },
+       "source": "runs/round3/R3-03/formal_01/jobs/A1_S5_s2/scores/epoch_1.jsonl"
+      },
+      "2": {
+       "macro_f1": 0.84687045443502,
+       "per_class_f1": {
+        "gain_height": 0.8977556109725686,
+        "occupy_high": 0.7545582047685835,
+        "exposed_approach": 0.8243559718969555,
+        "open_flank": 0.8697850821744627,
+        "hold_choke": 0.753309265944645,
+        "break_contact": 0.9814585908529048
+       },
+       "source": "runs/round3/R3-03/formal_01/jobs/A1_S5_s2/scores/epoch_2.jsonl"
+      },
+      "3": {
+       "macro_f1": 0.8558158428028899,
+       "per_class_f1": {
+        "gain_height": 0.9095238095238095,
+        "occupy_high": 0.7628294036061026,
+        "exposed_approach": 0.8335329341317366,
+        "open_flank": 0.8721227621483376,
+        "hold_choke": 0.7694174757281553,
+        "break_contact": 0.9874686716791979
+       },
+       "source": "runs/round3/R3-03/formal_01/jobs/A1_S5_s2/scores/epoch_3.jsonl"
+      }
+     },
+     "adapter_sha256": {
+      "adapter_config.json": "87848add56ada93932713183541b8a64cb73e789681885ed9a3dc5c1aa643a5b",
+      "adapter_model.safetensors": "58941575b2289492906db3fc2cf5709d2189cc924141a879734cf7ab066d2178"
+     },
+     "adapter_dir_on_dell": "/home/user/redblue_round3_llm_20261031/formal_01/jobs/A1_S5_s2/train/epoch_3/adapter"
+    }
+   }
+  },
+  "A2": {
+   "primary": {
+    "macro_f1": 0.7965099359377287,
+    "per_class_f1": {
+     "gain_height": 0.8543689320388349,
+     "occupy_high": 0.6108897742363878,
+     "exposed_approach": 0.7609756097560976,
+     "open_flank": 0.8518057285180572,
+     "hold_choke": 0.7320754716981132,
+     "break_contact": 0.968944099378882
+    },
+    "confusion": [
+     [
+      352,
+      6,
+      6,
+      8,
+      16,
+      12
+     ],
+     [
+      32,
+      230,
+      90,
+      16,
+      29,
+      2
+     ],
+     [
+      1,
+      68,
+      312,
+      1,
+      18,
+      0
+     ],
+     [
+      10,
+      6,
+      1,
+      342,
+      40,
+      1
+     ],
+     [
+      19,
+      44,
+      11,
+      36,
+      291,
+      0
+     ],
+     [
+      10,
+      0,
+      0,
+      0,
+      0,
+      390
+     ]
+    ],
+    "n": 2400,
+    "source": "runs/round3/R3-02/small_01/jobs/A2_primary/val_predictions.jsonl",
+    "validation_macro_f1": 0.7965099359377287,
+    "selected": {
+     "C": 0.01,
+     "validation_macro_f1": 0.7965099359377287,
+     "estimator": "LogisticRegression(lbfgs, multinomial, max_iter 2000)"
+    },
+    "model_file": "model.joblib",
+    "model_sha256": "472e5b583be9ebf62f8f6712221ed70f5f199e766d84ec03cd66efba8230a4cc",
+    "seeds_reported": [
+     0,
+     1,
+     2
+    ],
+    "note": "deterministic; one fit reported for seeds 0, 1, 2 (prereg A2_lr.seeds)"
+   },
+   "S4": {
+    "macro_f1": 0.4372977715279236,
+    "per_class_f1": {
+     "gain_height": 0.13596491228070176,
+     "occupy_high": 0.4088050314465409,
+     "exposed_approach": 0.7193396226415094,
+     "open_flank": 0.31968810916179335,
+     "hold_choke": 0.5764895330112721,
+     "break_contact": 0.46349942062572425
+    },
+    "confusion": [
+     [
+      31,
+      0,
+      3,
+      6,
+      8,
+      352
+     ],
+     [
+      5,
+      130,
+      125,
+      10,
+      15,
+      114
+     ],
+     [
+      6,
+      83,
+      305,
+      0,
+      5,
+      1
+     ],
+     [
+      3,
+      6,
+      2,
+      82,
+      13,
+      294
+     ],
+     [
+      11,
+      18,
+      13,
+      15,
+      179,
+      165
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      400
+     ]
+    ],
+    "n": 2400,
+    "source": "runs/round3/R3-02/small_01/jobs/A2_S4/val_predictions.jsonl",
+    "validation_macro_f1": 0.4372977715279236,
+    "selected": {
+     "C": 0.01,
+     "validation_macro_f1": 0.4372977715279236,
+     "estimator": "LogisticRegression(lbfgs, multinomial, max_iter 2000)"
+    },
+    "model_file": "model.joblib",
+    "model_sha256": "9c00caf5bd38b0a0d57e92e1050367471fc9f4ba2e681d5c79e2a66e98d0a667",
+    "seeds_reported": [
+     0,
+     1,
+     2
+    ],
+    "note": "deterministic; one fit reported for seeds 0, 1, 2 (prereg A2_lr.seeds)"
+   },
+   "S5": {
+    "macro_f1": 0.7601187718490956,
+    "per_class_f1": {
+     "gain_height": 0.8309178743961353,
+     "occupy_high": 0.5752688172043011,
+     "exposed_approach": 0.6847290640394089,
+     "open_flank": 0.8257107540173053,
+     "hold_choke": 0.6825,
+     "break_contact": 0.9615861214374225
+    },
+    "confusion": [
+     [
+      344,
+      6,
+      12,
+      9,
+      14,
+      15
+     ],
+     [
+      37,
+      214,
+      99,
+      18,
+      30,
+      1
+     ],
+     [
+      1,
+      81,
+      278,
+      2,
+      38,
+      0
+     ],
+     [
+      9,
+      8,
+      3,
+      334,
+      44,
+      2
+     ],
+     [
+      25,
+      36,
+      20,
+      46,
+      273,
+      1
+     ],
+     [
+      12,
+      0,
+      0,
+      0,
+      0,
+      388
+     ]
+    ],
+    "n": 2400,
+    "source": "runs/round3/R3-02/small_01/jobs/A2_S5/val_predictions.jsonl",
+    "validation_macro_f1": 0.7601187718490956,
+    "selected": {
+     "C": 0.1,
+     "validation_macro_f1": 0.7601187718490956,
+     "estimator": "LogisticRegression(lbfgs, multinomial, max_iter 2000)"
+    },
+    "model_file": "model.joblib",
+    "model_sha256": "6cab96b6574f9b3a7434369036af5eb305a15fa10dc34229e489df9a63db869c",
+    "seeds_reported": [
+     0,
+     1,
+     2
+    ],
+    "note": "deterministic; one fit reported for seeds 0, 1, 2 (prereg A2_lr.seeds)"
+   }
+  },
+  "A3": {
+   "primary": {
+    "0": {
+     "macro_f1": 0.8385071368402363,
+     "per_class_f1": {
+      "gain_height": 0.8859857482185273,
+      "occupy_high": 0.7207872078720787,
+      "exposed_approach": 0.798941798941799,
+      "open_flank": 0.8645833333333334,
+      "hold_choke": 0.7818627450980392,
+      "break_contact": 0.9788819875776398
+     },
+     "confusion": [
+      [
+       373,
+       4,
+       1,
+       4,
+       11,
+       7
+      ],
+      [
+       35,
+       293,
+       38,
+       11,
+       20,
+       2
+      ],
+      [
+       2,
+       82,
+       302,
+       0,
+       14,
+       0
+      ],
+      [
+       5,
+       9,
+       1,
+       332,
+       51,
+       2
+      ],
+      [
+       21,
+       26,
+       14,
+       21,
+       319,
+       0
+      ],
+      [
+       6,
+       0,
+       0,
+       0,
+       0,
+       394
+      ]
+     ],
+     "n": 2400,
+     "source": "runs/round3/R3-02/small_01/jobs/A3_primary_s0/val_predictions.jsonl",
+     "validation_macro_f1": 0.8385071368402363,
+     "selected": {
+      "hidden": [
+       64
+      ],
+      "epoch": 13,
+      "validation_macro_f1": 0.8385071368402363,
+      "max_epochs": 200,
+      "patience": 20
+     },
+     "model_file": "model.joblib",
+     "model_sha256": "5847915fe3d6182b682309a5fca1d0ff2c85c61b3cf4da4a414be7098eba36cc"
+    },
+    "1": {
+     "macro_f1": 0.8363298359019411,
+     "per_class_f1": {
+      "gain_height": 0.8880866425992779,
+      "occupy_high": 0.6971736204576043,
+      "exposed_approach": 0.8149038461538461,
+      "open_flank": 0.865979381443299,
+      "hold_choke": 0.7730061349693251,
+      "break_contact": 0.9788293897882939
+     },
+     "confusion": [
+      [
+       369,
+       4,
+       3,
+       2,
+       15,
+       7
+      ],
+      [
+       34,
+       259,
+       66,
+       14,
+       25,
+       1
+      ],
+      [
+       0,
+       49,
+       339,
+       0,
+       12,
+       0
+      ],
+      [
+       6,
+       7,
+       2,
+       336,
+       47,
+       2
+      ],
+      [
+       17,
+       24,
+       22,
+       23,
+       315,
+       0
+      ],
+      [
+       5,
+       1,
+       0,
+       1,
+       0,
+       393
+      ]
+     ],
+     "n": 2400,
+     "source": "runs/round3/R3-02/small_01/jobs/A3_primary_s1/val_predictions.jsonl",
+     "validation_macro_f1": 0.8363298359019411,
+     "selected": {
+      "hidden": [
+       128,
+       64
+      ],
+      "epoch": 6,
+      "validation_macro_f1": 0.8363298359019411,
+      "max_epochs": 200,
+      "patience": 20
+     },
+     "model_file": "model.joblib",
+     "model_sha256": "ee84fa5c1522b4909f6a04632535b607abdead5fcc1f4a9a7c6dcdc3167c6933"
+    },
+    "2": {
+     "macro_f1": 0.8382423772839683,
+     "per_class_f1": {
+      "gain_height": 0.876979293544458,
+      "occupy_high": 0.7168831168831169,
+      "exposed_approach": 0.8190709046454768,
+      "open_flank": 0.8619791666666666,
+      "hold_choke": 0.781973203410475,
+      "break_contact": 0.972568578553616
+     },
+     "confusion": [
+      [
+       360,
+       12,
+       3,
+       5,
+       14,
+       6
+      ],
+      [
+       32,
+       276,
+       60,
+       6,
+       22,
+       3
+      ],
+      [
+       0,
+       51,
+       335,
+       0,
+       14,
+       0
+      ],
+      [
+       5,
+       11,
+       1,
+       331,
+       49,
+       3
+      ],
+      [
+       17,
+       20,
+       19,
+       24,
+       321,
+       0
+      ],
+      [
+       7,
+       1,
+       0,
+       2,
+       0,
+       390
+      ]
+     ],
+     "n": 2400,
+     "source": "runs/round3/R3-02/small_01/jobs/A3_primary_s2/val_predictions.jsonl",
+     "validation_macro_f1": 0.8382423772839683,
+     "selected": {
+      "hidden": [
+       64
+      ],
+      "epoch": 19,
+      "validation_macro_f1": 0.8382423772839683,
+      "max_epochs": 200,
+      "patience": 20
+     },
+     "model_file": "model.joblib",
+     "model_sha256": "d36b8394343921505d5983836f4db88798d9f83001fbc1495703ad60bec3c8dc"
+    }
+   },
+   "S4": {
+    "0": {
+     "macro_f1": 0.44242809191759136,
+     "per_class_f1": {
+      "gain_height": 0.15217391304347827,
+      "occupy_high": 0.45226130653266333,
+      "exposed_approach": 0.7432432432432432,
+      "open_flank": 0.29411764705882354,
+      "hold_choke": 0.5492730210016155,
+      "break_contact": 0.46349942062572425
+     },
+     "confusion": [
+      [
+       35,
+       2,
+       4,
+       2,
+       5,
+       352
+      ],
+      [
+       1,
+       135,
+       121,
+       14,
+       14,
+       114
+      ],
+      [
+       9,
+       44,
+       330,
+       1,
+       15,
+       1
+      ],
+      [
+       4,
+       6,
+       7,
+       75,
+       14,
+       294
+      ],
+      [
+       11,
+       11,
+       26,
+       18,
+       170,
+       165
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       400
+      ]
+     ],
+     "n": 2400,
+     "source": "runs/round3/R3-02/small_01/jobs/A3_S4_s0/val_predictions.jsonl",
+     "validation_macro_f1": 0.44242809191759136,
+     "selected": {
+      "hidden": [
+       128,
+       64
+      ],
+      "epoch": 5,
+      "validation_macro_f1": 0.44242809191759136,
+      "max_epochs": 200,
+      "patience": 20
+     },
+     "model_file": "model.joblib",
+     "model_sha256": "3ce0bac9f33e29b4513f72534327cfcc2aca874303b46c7d689e708593320c36"
+    },
+    "1": {
+     "macro_f1": 0.4455993545929615,
+     "per_class_f1": {
+      "gain_height": 0.1545253863134658,
+      "occupy_high": 0.4613003095975232,
+      "exposed_approach": 0.7326266195524146,
+      "open_flank": 0.31679389312977096,
+      "hold_choke": 0.5448504983388704,
+      "break_contact": 0.46349942062572425
+     },
+     "confusion": [
+      [
+       35,
+       1,
+       4,
+       4,
+       4,
+       352
+      ],
+      [
+       1,
+       149,
+       112,
+       10,
+       13,
+       114
+      ],
+      [
+       6,
+       72,
+       311,
+       1,
+       9,
+       1
+      ],
+      [
+       3,
+       6,
+       3,
+       83,
+       11,
+       294
+      ],
+      [
+       8,
+       19,
+       19,
+       26,
+       164,
+       165
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       400
+      ]
+     ],
+     "n": 2400,
+     "source": "runs/round3/R3-02/small_01/jobs/A3_S4_s1/val_predictions.jsonl",
+     "validation_macro_f1": 0.4455993545929615,
+     "selected": {
+      "hidden": [
+       64
+      ],
+      "epoch": 23,
+      "validation_macro_f1": 0.4455993545929615,
+      "max_epochs": 200,
+      "patience": 20
+     },
+     "model_file": "model.joblib",
+     "model_sha256": "242ba8a498aa7bc326a8d22eebf33acf24ee3dd09b6742ca6889725a088ce1d1"
+    },
+    "2": {
+     "macro_f1": 0.44585819687857314,
+     "per_class_f1": {
+      "gain_height": 0.14977973568281938,
+      "occupy_high": 0.45439469320066334,
+      "exposed_approach": 0.7364705882352941,
+      "open_flank": 0.29133858267716534,
+      "hold_choke": 0.5796661608497724,
+      "break_contact": 0.46349942062572425
+     },
+     "confusion": [
+      [
+       34,
+       0,
+       4,
+       3,
+       7,
+       352
+      ],
+      [
+       1,
+       137,
+       111,
+       17,
+       19,
+       114
+      ],
+      [
+       10,
+       55,
+       313,
+       1,
+       20,
+       1
+      ],
+      [
+       2,
+       3,
+       6,
+       74,
+       21,
+       294
+      ],
+      [
+       7,
+       9,
+       16,
+       13,
+       191,
+       165
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       400
+      ]
+     ],
+     "n": 2400,
+     "source": "runs/round3/R3-02/small_01/jobs/A3_S4_s2/val_predictions.jsonl",
+     "validation_macro_f1": 0.44585819687857314,
+     "selected": {
+      "hidden": [
+       64
+      ],
+      "epoch": 6,
+      "validation_macro_f1": 0.44585819687857314,
+      "max_epochs": 200,
+      "patience": 20
+     },
+     "model_file": "model.joblib",
+     "model_sha256": "ac4ad8de275cb7e255c6d6355d680967d640a0d65e64ec82c5365072b121af81"
+    }
+   },
+   "S5": {
+    "0": {
+     "macro_f1": 0.8080341106769966,
+     "per_class_f1": {
+      "gain_height": 0.8724672228843862,
+      "occupy_high": 0.7032967032967034,
+      "exposed_approach": 0.7327001356852103,
+      "open_flank": 0.8462515883100381,
+      "hold_choke": 0.7197062423500612,
+      "break_contact": 0.9737827715355806
+     },
+     "confusion": [
+      [
+       366,
+       3,
+       9,
+       6,
+       9,
+       7
+      ],
+      [
+       36,
+       288,
+       31,
+       13,
+       30,
+       1
+      ],
+      [
+       4,
+       90,
+       270,
+       2,
+       34,
+       0
+      ],
+      [
+       7,
+       8,
+       1,
+       333,
+       49,
+       2
+      ],
+      [
+       16,
+       31,
+       26,
+       33,
+       294,
+       1
+      ],
+      [
+       10,
+       0,
+       0,
+       0,
+       0,
+       390
+      ]
+     ],
+     "n": 2400,
+     "source": "runs/round3/R3-02/small_01/jobs/A3_S5_s0/val_predictions.jsonl",
+     "validation_macro_f1": 0.8080341106769966,
+     "selected": {
+      "hidden": [
+       64
+      ],
+      "epoch": 10,
+      "validation_macro_f1": 0.8080341106769966,
+      "max_epochs": 200,
+      "patience": 20
+     },
+     "model_file": "model.joblib",
+     "model_sha256": "80aab95ec574fe9da9c3ae5b6ddca70edfe219ecd554e14aa3da46953b6c90e6"
+    },
+    "1": {
+     "macro_f1": 0.8150553051073482,
+     "per_class_f1": {
+      "gain_height": 0.8766788766788767,
+      "occupy_high": 0.6915167095115681,
+      "exposed_approach": 0.7524752475247525,
+      "open_flank": 0.8549019607843137,
+      "hold_choke": 0.7397590361445783,
+      "break_contact": 0.975
+     },
+     "confusion": [
+      [
+       359,
+       13,
+       8,
+       3,
+       10,
+       7
+      ],
+      [
+       27,
+       269,
+       64,
+       10,
+       29,
+       0
+      ],
+      [
+       3,
+       65,
+       304,
+       0,
+       28,
+       0
+      ],
+      [
+       7,
+       7,
+       2,
+       327,
+       55,
+       2
+      ],
+      [
+       13,
+       25,
+       30,
+       25,
+       307,
+       1
+      ],
+      [
+       10,
+       0,
+       0,
+       0,
+       0,
+       390
+      ]
+     ],
+     "n": 2400,
+     "source": "runs/round3/R3-02/small_01/jobs/A3_S5_s1/val_predictions.jsonl",
+     "validation_macro_f1": 0.8150553051073482,
+     "selected": {
+      "hidden": [
+       128,
+       64
+      ],
+      "epoch": 16,
+      "validation_macro_f1": 0.8150553051073482,
+      "max_epochs": 200,
+      "patience": 20
+     },
+     "model_file": "model.joblib",
+     "model_sha256": "a3d41bb9e562c3b63ffff596bb0a44b544c4657956eabf64ec76b9701987499e"
+    },
+    "2": {
+     "macro_f1": 0.8132911776202564,
+     "per_class_f1": {
+      "gain_height": 0.8694610778443114,
+      "occupy_high": 0.7046632124352331,
+      "exposed_approach": 0.7526041666666666,
+      "open_flank": 0.8575063613231552,
+      "hold_choke": 0.7142857142857143,
+      "break_contact": 0.981226533166458
+     },
+     "confusion": [
+      [
+       363,
+       3,
+       6,
+       7,
+       17,
+       4
+      ],
+      [
+       34,
+       272,
+       49,
+       12,
+       31,
+       1
+      ],
+      [
+       7,
+       63,
+       289,
+       0,
+       41,
+       0
+      ],
+      [
+       7,
+       4,
+       1,
+       337,
+       50,
+       1
+      ],
+      [
+       16,
+       31,
+       23,
+       30,
+       300,
+       1
+      ],
+      [
+       8,
+       0,
+       0,
+       0,
+       0,
+       392
+      ]
+     ],
+     "n": 2400,
+     "source": "runs/round3/R3-02/small_01/jobs/A3_S5_s2/val_predictions.jsonl",
+     "validation_macro_f1": 0.8132911776202564,
+     "selected": {
+      "hidden": [
+       128,
+       64
+      ],
+      "epoch": 5,
+      "validation_macro_f1": 0.8132911776202564,
+      "max_epochs": 200,
+      "patience": 20
+     },
+     "model_file": "model.joblib",
+     "model_sha256": "e19988051ca0388e21493d7d02cd418c8b3323091a4713308cec339c68148514"
+    }
+   }
+  },
+  "A4": {
+   "primary": {
+    "0": {
+     "macro_f1": 0.8657998491766867,
+     "per_class_f1": {
+      "gain_height": 0.9166666666666666,
+      "occupy_high": 0.7458492975734355,
+      "exposed_approach": 0.8387096774193549,
+      "open_flank": 0.8833551769331586,
+      "hold_choke": 0.8238153098420413,
+      "break_contact": 0.9864029666254636
+     },
+     "confusion": [
+      [
+       374,
+       8,
+       0,
+       0,
+       11,
+       7
+      ],
+      [
+       21,
+       292,
+       55,
+       8,
+       21,
+       2
+      ],
+      [
+       1,
+       55,
+       338,
+       0,
+       6,
+       0
+      ],
+      [
+       5,
+       11,
+       1,
+       337,
+       45,
+       1
+      ],
+      [
+       15,
+       18,
+       12,
+       17,
+       339,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1,
+       0,
+       399
+      ]
+     ],
+     "n": 2400,
+     "source": "runs/round3/R3-02/small_01/jobs/A4_primary_s0/val_predictions.jsonl",
+     "validation_macro_f1": 0.8657998491766867,
+     "selected": {
+      "hidden": 128,
+      "epoch": 13,
+      "validation_macro_f1": 0.8657998491766867,
+      "max_epochs": 100,
+      "patience": 10,
+      "optimizer": "Adam lr 1e-3",
+      "batch": 128,
+      "dropout": 0.1
+     },
+     "model_file": "model.pt",
+     "model_sha256": "a5da8486744f44285c7151896ed9410f91750ce625e30818e21f4eb28a298217"
+    },
+    "1": {
+     "macro_f1": 0.8661617584668346,
+     "per_class_f1": {
+      "gain_height": 0.9206349206349206,
+      "occupy_high": 0.7496855345911949,
+      "exposed_approach": 0.8368617683686177,
+      "open_flank": 0.8764940239043825,
+      "hold_choke": 0.8232445520581114,
+      "break_contact": 0.9900497512437811
+     },
+     "confusion": [
+      [
+       377,
+       8,
+       2,
+       2,
+       9,
+       2
+      ],
+      [
+       25,
+       298,
+       49,
+       7,
+       18,
+       2
+      ],
+      [
+       1,
+       58,
+       336,
+       0,
+       5,
+       0
+      ],
+      [
+       4,
+       10,
+       1,
+       330,
+       53,
+       2
+      ],
+      [
+       11,
+       21,
+       15,
+       14,
+       340,
+       0
+      ],
+      [
+       1,
+       1,
+       0,
+       0,
+       0,
+       398
+      ]
+     ],
+     "n": 2400,
+     "source": "runs/round3/R3-02/small_01/jobs/A4_primary_s1/val_predictions.jsonl",
+     "validation_macro_f1": 0.8661617584668346,
+     "selected": {
+      "hidden": 128,
+      "epoch": 18,
+      "validation_macro_f1": 0.8661617584668346,
+      "max_epochs": 100,
+      "patience": 10,
+      "optimizer": "Adam lr 1e-3",
+      "batch": 128,
+      "dropout": 0.1
+     },
+     "model_file": "model.pt",
+     "model_sha256": "379b7e6ab907f58f10700c4ec4f051282b8eb60a5042fe80ee3f27578b2754b4"
+    },
+    "2": {
+     "macro_f1": 0.8659287301019606,
+     "per_class_f1": {
+      "gain_height": 0.9210206561360875,
+      "occupy_high": 0.7443105756358769,
+      "exposed_approach": 0.8453364817001181,
+      "open_flank": 0.8728246318607764,
+      "hold_choke": 0.8182912154031288,
+      "break_contact": 0.9937888198757764
+     },
+     "confusion": [
+      [
+       379,
+       6,
+       2,
+       1,
+       9,
+       3
+      ],
+      [
+       23,
+       278,
+       69,
+       5,
+       23,
+       1
+      ],
+      [
+       1,
+       36,
+       358,
+       0,
+       5,
+       0
+      ],
+      [
+       7,
+       12,
+       1,
+       326,
+       53,
+       1
+      ],
+      [
+       13,
+       16,
+       17,
+       15,
+       340,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       400
+      ]
+     ],
+     "n": 2400,
+     "source": "runs/round3/R3-02/small_01/jobs/A4_primary_s2/val_predictions.jsonl",
+     "validation_macro_f1": 0.8659287301019606,
+     "selected": {
+      "hidden": 128,
+      "epoch": 19,
+      "validation_macro_f1": 0.8659287301019606,
+      "max_epochs": 100,
+      "patience": 10,
+      "optimizer": "Adam lr 1e-3",
+      "batch": 128,
+      "dropout": 0.1
+     },
+     "model_file": "model.pt",
+     "model_sha256": "9eef619f47c88057d4d15c3de11347c2b2b7eecf10914e301dcbb3e47b5270cf"
+    }
+   },
+   "S4": {
+    "0": {
+     "macro_f1": 0.4664624895452925,
+     "per_class_f1": {
+      "gain_height": 0.16192560175054704,
+      "occupy_high": 0.527736131934033,
+      "exposed_approach": 0.7635467980295566,
+      "open_flank": 0.3089108910891089,
+      "hold_choke": 0.5736925515055468,
+      "break_contact": 0.46296296296296297
+     },
+     "confusion": [
+      [
+       37,
+       2,
+       2,
+       2,
+       5,
+       352
+      ],
+      [
+       3,
+       176,
+       83,
+       7,
+       16,
+       114
+      ],
+      [
+       4,
+       72,
+       310,
+       0,
+       13,
+       1
+      ],
+      [
+       5,
+       4,
+       4,
+       78,
+       15,
+       294
+      ],
+      [
+       8,
+       14,
+       13,
+       18,
+       181,
+       167
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       400
+      ]
+     ],
+     "n": 2400,
+     "source": "runs/round3/R3-02/small_01/jobs/A4_S4_s0/val_predictions.jsonl",
+     "validation_macro_f1": 0.4664624895452925,
+     "selected": {
+      "hidden": 128,
+      "epoch": 16,
+      "validation_macro_f1": 0.4664624895452925,
+      "max_epochs": 100,
+      "patience": 10,
+      "optimizer": "Adam lr 1e-3",
+      "batch": 128,
+      "dropout": 0.1
+     },
+     "model_file": "model.pt",
+     "model_sha256": "316cebdf0c7a7cc66791012d9f5dc86c65ccf8452289aef4ed2c8f857f10b5a4"
+    },
+    "1": {
+     "macro_f1": 0.4642326556735233,
+     "per_class_f1": {
+      "gain_height": 0.1592920353982301,
+      "occupy_high": 0.5249643366619116,
+      "exposed_approach": 0.7440100882723834,
+      "open_flank": 0.31451612903225806,
+      "hold_choke": 0.5791139240506329,
+      "break_contact": 0.46349942062572425
+     },
+     "confusion": [
+      [
+       36,
+       2,
+       3,
+       2,
+       5,
+       352
+      ],
+      [
+       2,
+       184,
+       77,
+       7,
+       15,
+       114
+      ],
+      [
+       4,
+       90,
+       295,
+       0,
+       10,
+       1
+      ],
+      [
+       3,
+       5,
+       2,
+       78,
+       18,
+       294
+      ],
+      [
+       7,
+       21,
+       16,
+       9,
+       183,
+       165
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       400
+      ]
+     ],
+     "n": 2400,
+     "source": "runs/round3/R3-02/small_01/jobs/A4_S4_s1/val_predictions.jsonl",
+     "validation_macro_f1": 0.4642326556735233,
+     "selected": {
+      "hidden": 128,
+      "epoch": 20,
+      "validation_macro_f1": 0.4642326556735233,
+      "max_epochs": 100,
+      "patience": 10,
+      "optimizer": "Adam lr 1e-3",
+      "batch": 128,
+      "dropout": 0.1
+     },
+     "model_file": "model.pt",
+     "model_sha256": "c1e32087c89645efa9a1f05c0d28f8cfac7b57ade6c15a8d566aa5672979634b"
+    },
+    "2": {
+     "macro_f1": 0.4679137394532497,
+     "per_class_f1": {
+      "gain_height": 0.1592920353982301,
+      "occupy_high": 0.5241581259150805,
+      "exposed_approach": 0.7736526946107785,
+      "open_flank": 0.32741617357001973,
+      "hold_choke": 0.559463986599665,
+      "break_contact": 0.46349942062572425
+     },
+     "confusion": [
+      [
+       36,
+       3,
+       4,
+       3,
+       2,
+       352
+      ],
+      [
+       3,
+       179,
+       87,
+       5,
+       11,
+       114
+      ],
+      [
+       1,
+       68,
+       323,
+       0,
+       7,
+       1
+      ],
+      [
+       3,
+       7,
+       4,
+       83,
+       9,
+       294
+      ],
+      [
+       9,
+       27,
+       17,
+       16,
+       167,
+       165
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       400
+      ]
+     ],
+     "n": 2400,
+     "source": "runs/round3/R3-02/small_01/jobs/A4_S4_s2/val_predictions.jsonl",
+     "validation_macro_f1": 0.4679137394532497,
+     "selected": {
+      "hidden": 128,
+      "epoch": 23,
+      "validation_macro_f1": 0.4679137394532497,
+      "max_epochs": 100,
+      "patience": 10,
+      "optimizer": "Adam lr 1e-3",
+      "batch": 128,
+      "dropout": 0.1
+     },
+     "model_file": "model.pt",
+     "model_sha256": "3eaef5e70b8c3f057ce7c19e211939cad0595b9f5102f679989c7001740a82e7"
+    }
+   },
+   "S5": {
+    "0": {
+     "macro_f1": 0.8324108557215245,
+     "per_class_f1": {
+      "gain_height": 0.8963051251489869,
+      "occupy_high": 0.736094674556213,
+      "exposed_approach": 0.7576974564926372,
+      "open_flank": 0.8642297650130548,
+      "hold_choke": 0.7537688442211056,
+      "break_contact": 0.9863692688971499
+     },
+     "confusion": [
+      [
+       376,
+       2,
+       4,
+       3,
+       9,
+       6
+      ],
+      [
+       28,
+       311,
+       32,
+       6,
+       21,
+       1
+      ],
+      [
+       10,
+       91,
+       283,
+       0,
+       16,
+       0
+      ],
+      [
+       8,
+       10,
+       1,
+       331,
+       49,
+       1
+      ],
+      [
+       15,
+       32,
+       27,
+       26,
+       300,
+       1
+      ],
+      [
+       2,
+       0,
+       0,
+       0,
+       0,
+       398
+      ]
+     ],
+     "n": 2400,
+     "source": "runs/round3/R3-02/small_01/jobs/A4_S5_s0/val_predictions.jsonl",
+     "validation_macro_f1": 0.8324108557215245,
+     "selected": {
+      "hidden": 128,
+      "epoch": 25,
+      "validation_macro_f1": 0.8324108557215245,
+      "max_epochs": 100,
+      "patience": 10,
+      "optimizer": "Adam lr 1e-3",
+      "batch": 128,
+      "dropout": 0.1
+     },
+     "model_file": "model.pt",
+     "model_sha256": "574ecde3f3036bfde881057f5fe0f871f38eae41beffeb30effc2eab7f1db89d"
+    },
+    "1": {
+     "macro_f1": 0.8247040482045408,
+     "per_class_f1": {
+      "gain_height": 0.8910179640718563,
+      "occupy_high": 0.7208387942332897,
+      "exposed_approach": 0.759235668789809,
+      "open_flank": 0.8607918263090677,
+      "hold_choke": 0.7401197604790419,
+      "break_contact": 0.9762202753441802
+     },
+     "confusion": [
+      [
+       372,
+       1,
+       6,
+       2,
+       14,
+       5
+      ],
+      [
+       26,
+       275,
+       53,
+       13,
+       31,
+       1
+      ],
+      [
+       9,
+       62,
+       298,
+       0,
+       31,
+       0
+      ],
+      [
+       4,
+       6,
+       2,
+       337,
+       49,
+       2
+      ],
+      [
+       14,
+       20,
+       26,
+       31,
+       309,
+       1
+      ],
+      [
+       10,
+       0,
+       0,
+       0,
+       0,
+       390
+      ]
+     ],
+     "n": 2400,
+     "source": "runs/round3/R3-02/small_01/jobs/A4_S5_s1/val_predictions.jsonl",
+     "validation_macro_f1": 0.8247040482045408,
+     "selected": {
+      "hidden": 64,
+      "epoch": 23,
+      "validation_macro_f1": 0.8247040482045408,
+      "max_epochs": 100,
+      "patience": 10,
+      "optimizer": "Adam lr 1e-3",
+      "batch": 128,
+      "dropout": 0.1
+     },
+     "model_file": "model.pt",
+     "model_sha256": "fd87cc017d810394ed99d489843c0aa33ac13252b78c4582c20ecada80d3581e"
+    },
+    "2": {
+     "macro_f1": 0.8323699496380427,
+     "per_class_f1": {
+      "gain_height": 0.8953068592057761,
+      "occupy_high": 0.7308641975308642,
+      "exposed_approach": 0.7539267015706806,
+      "open_flank": 0.8772845953002611,
+      "hold_choke": 0.7530266343825666,
+      "break_contact": 0.9838107098381071
+     },
+     "confusion": [
+      [
+       372,
+       5,
+       4,
+       4,
+       11,
+       4
+      ],
+      [
+       25,
+       296,
+       45,
+       6,
+       26,
+       1
+      ],
+      [
+       11,
+       74,
+       288,
+       0,
+       27,
+       0
+      ],
+      [
+       6,
+       6,
+       1,
+       336,
+       50,
+       1
+      ],
+      [
+       13,
+       29,
+       26,
+       20,
+       311,
+       2
+      ],
+      [
+       4,
+       1,
+       0,
+       0,
+       0,
+       395
+      ]
+     ],
+     "n": 2400,
+     "source": "runs/round3/R3-02/small_01/jobs/A4_S5_s2/val_predictions.jsonl",
+     "validation_macro_f1": 0.8323699496380427,
+     "selected": {
+      "hidden": 128,
+      "epoch": 24,
+      "validation_macro_f1": 0.8323699496380427,
+      "max_epochs": 100,
+      "patience": 10,
+      "optimizer": "Adam lr 1e-3",
+      "batch": 128,
+      "dropout": 0.1
+     },
+     "model_file": "model.pt",
+     "model_sha256": "cea9ed78154459b103980785fefaa41e09cd92d1808da757ed562b6aa4954248"
+    }
+   }
+  },
+  "A5": {
+   "S4": {
+    "macro_f1": 0.18785084830027945,
+    "per_class_f1": {
+     "gain_height": 0.0,
+     "occupy_high": 0.06696428571428571,
+     "exposed_approach": 0.5529157667386609,
+     "open_flank": 0.014669926650366748,
+     "hold_choke": 0.029055690072639227,
+     "break_contact": 0.46349942062572425
+    },
+    "confusion": [
+     [
+      0,
+      2,
+      43,
+      2,
+      1,
+      352
+     ],
+     [
+      0,
+      15,
+      267,
+      1,
+      2,
+      114
+     ],
+     [
+      0,
+      15,
+      384,
+      0,
+      0,
+      1
+     ],
+     [
+      3,
+      6,
+      91,
+      3,
+      3,
+      294
+     ],
+     [
+      12,
+      11,
+      204,
+      3,
+      6,
+      165
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      400
+     ]
+    ],
+    "n": 2400,
+    "source": "runs/round3/R3-02/small_01/jobs/A5_S4/val_predictions.jsonl",
+    "validation_macro_f1": 0.18785084830027945,
+    "selected": {
+     "C": 1.0,
+     "validation_macro_f1": 0.18785084830027945,
+     "estimator": "LogisticRegression(lbfgs, multinomial, max_iter 2000)"
+    },
+    "model_file": "model.joblib",
+    "model_sha256": "0b75658cffd65841ae05b146dcde7ef52f9e4cadb8827eda37e30f3420406a19"
+   }
+  },
+  "A6": {
+   "primary": {
+    "macro_f1": 0.047619047619047616,
+    "per_class_f1": {
+     "gain_height": 0.0,
+     "occupy_high": 0.0,
+     "exposed_approach": 0.2857142857142857,
+     "open_flank": 0.0,
+     "hold_choke": 0.0,
+     "break_contact": 0.0
+    },
+    "confusion": [
+     [
+      0,
+      0,
+      400,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      399,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      400,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      400,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      401,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      400,
+      0,
+      0,
+      0
+     ]
+    ],
+    "n": 2400,
+    "source": "runs/round3/R3-02/small_01/jobs/A6/val_predictions.jsonl",
+    "validation_macro_f1": 0.047619047619047616,
+    "selected": {
+     "majority_label_index": 2,
+     "validation_macro_f1": 0.047619047619047616,
+     "uniform_random_expected_macro_f1": 0.16666657986097547
+    },
+    "model_file": null
+   },
+   "S4": {
+    "macro_f1": 0.047619047619047616,
+    "per_class_f1": {
+     "gain_height": 0.0,
+     "occupy_high": 0.0,
+     "exposed_approach": 0.2857142857142857,
+     "open_flank": 0.0,
+     "hold_choke": 0.0,
+     "break_contact": 0.0
+    },
+    "confusion": [
+     [
+      0,
+      0,
+      400,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      399,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      400,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      400,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      401,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      400,
+      0,
+      0,
+      0
+     ]
+    ],
+    "n": 2400,
+    "source": "runs/round3/R3-02/small_01/jobs/A6/val_predictions.jsonl",
+    "validation_macro_f1": 0.047619047619047616,
+    "selected": {
+     "majority_label_index": 2,
+     "validation_macro_f1": 0.047619047619047616,
+     "uniform_random_expected_macro_f1": 0.16666657986097547
+    },
+    "model_file": null
+   },
+   "S5": {
+    "macro_f1": 0.047619047619047616,
+    "per_class_f1": {
+     "gain_height": 0.0,
+     "occupy_high": 0.0,
+     "exposed_approach": 0.2857142857142857,
+     "open_flank": 0.0,
+     "hold_choke": 0.0,
+     "break_contact": 0.0
+    },
+    "confusion": [
+     [
+      0,
+      0,
+      400,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      399,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      400,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      400,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      401,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      400,
+      0,
+      0,
+      0
+     ]
+    ],
+    "n": 2400,
+    "source": "runs/round3/R3-02/small_01/jobs/A6/val_predictions.jsonl",
+    "validation_macro_f1": 0.047619047619047616,
+    "selected": {
+     "majority_label_index": 2,
+     "validation_macro_f1": 0.047619047619047616,
+     "uniform_random_expected_macro_f1": 0.16666657986097547
+    },
+    "model_file": null
+   }
+  },
+  "A7": {
+   "primary": {
+    "macro_f1": 0.07092058368367272,
+    "per_class_f1": {
+     "gain_height": 0.009925558312655087,
+     "occupy_high": 0.04943820224719101,
+     "exposed_approach": 0.29553827261563653,
+     "open_flank": 0.0,
+     "hold_choke": 0.0,
+     "break_contact": 0.07062146892655367
+    },
+    "confusion": [
+     [
+      2,
+      24,
+      321,
+      0,
+      0,
+      53
+     ],
+     [
+      0,
+      11,
+      344,
+      0,
+      0,
+      44
+     ],
+     [
+      0,
+      0,
+      361,
+      0,
+      0,
+      39
+     ],
+     [
+      1,
+      7,
+      323,
+      0,
+      0,
+      69
+     ],
+     [
+      0,
+      3,
+      320,
+      0,
+      0,
+      78
+     ],
+     [
+      0,
+      1,
+      374,
+      0,
+      0,
+      25
+     ]
+    ],
+    "n": 2400,
+    "source": "runs/round3/R3-03/formal_01/jobs/A7_primary/scores/zero_shot.jsonl",
+    "validation_macro_f1": 0.07092058368367272
+   }
+  }
+ }
+}

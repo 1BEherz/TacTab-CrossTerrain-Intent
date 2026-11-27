@@ -1,0 +1,12 @@
+{
+ "registered_before_test_opened": true,
+ "files": {
+  "runs/round3/supplement/supplement_v1.md": "9c16cea3b2cff47d4fe6235dfd5c8b37d68a218d999979b442bcdb68e477211b",
+  "runs/round3/supplement/diagnostics_trainval.py": "e4137e7384a10eb92f1fdc3e668d5dbe04578415e63eb975299c1bb53ffd7c0b",
+  "runs/round3/supplement/diagnostics_trainval.json": "2a44239ab869c940382c73e757d01046bb60eacea38b5816b74c03f9cf456378",
+  "runs/round3/authorizations/round3_supplement_v1.yaml": "66b089518f82bd6eae8a4499ff9023a63d825c8199f6e9524057fff974c4d26e",
+  "runs/round3/prereg/round3_prereg.yaml": "d68b94153aa1077470d8de7979c27ddba8e74589fe9edd6b0f862a5e5581b191",
+  "runs/round3/prereg/feature_spec_v1.md": "f69ba5e613c62a306eb1f41742b0b47fcd1624cf7acf8f46d639bf3aacd66787",
+  "runs/round3/prereg/SHA256.json": "c1243396fbfce81396a374292538166b87ef6cc7f3b48a8c5a643e2bb567dc40"
+ }
+}

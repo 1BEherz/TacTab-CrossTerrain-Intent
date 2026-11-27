@@ -1,0 +1,296 @@
+{
+ "time": "2026-11-10T10:49:40.923730+00:00",
+ "exploratory": true,
+ "registration": "supplement_v1_addendum8.md",
+ "implementation_note": "runs/round3/X6/implementation_note.md",
+ "validation_only": true,
+ "conditions": {
+  "primary": "full, T = 16",
+  "S4": "natural visibility, T = 16"
+ },
+ "selected": {
+  "X6-ID_primary_s0": {
+   "model": "X6-ID",
+   "condition": "primary",
+   "seed": 0,
+   "selected": {
+    "kernel": 2,
+    "lr": 0.001,
+    "grid_index": 0,
+    "epoch": 50,
+    "validation_macro_f1": 0.8456333853636676,
+    "max_epochs": 200,
+    "patience": 10,
+    "batch": 256,
+    "optimizer": "Adam (default betas, no weight decay)",
+    "torch": "2.11.0+cu128"
+   },
+   "validation_macro_f1": 0.8456333853636676,
+   "model_file": "runs/round3/X6/train_02/jobs/X6-ID_primary_s0/model.pt",
+   "model_sha256": "8dc369e42bbdd6da7bb44209b680d81e178ffa4cd921a3d7b4803430ccf10e7e",
+   "val_predictions": "runs/round3/X6/train_02/jobs/X6-ID_primary_s0/val_predictions.jsonl",
+   "val_predictions_sha256": "18b17ba78a84dbd4ec65f470d12f6d017b4dbf2134a29ef3afe13beb82af7223"
+  },
+  "X6-ID_primary_s1": {
+   "model": "X6-ID",
+   "condition": "primary",
+   "seed": 1,
+   "selected": {
+    "kernel": 4,
+    "lr": 0.001,
+    "grid_index": 2,
+    "epoch": 48,
+    "validation_macro_f1": 0.8430562690954962,
+    "max_epochs": 200,
+    "patience": 10,
+    "batch": 256,
+    "optimizer": "Adam (default betas, no weight decay)",
+    "torch": "2.11.0+cu128"
+   },
+   "validation_macro_f1": 0.8430562690954962,
+   "model_file": "runs/round3/X6/train_02/jobs/X6-ID_primary_s1/model.pt",
+   "model_sha256": "ff71ccdcdb705b52fdff7b9a7c616c9106e5e3559290c516d4abe23842340174",
+   "val_predictions": "runs/round3/X6/train_02/jobs/X6-ID_primary_s1/val_predictions.jsonl",
+   "val_predictions_sha256": "3541d006dd6271bb95bae1e578fd5f163d74c14953be5dd5bfd0dbbc3c285de2"
+  },
+  "X6-ID_primary_s2": {
+   "model": "X6-ID",
+   "condition": "primary",
+   "seed": 2,
+   "selected": {
+    "kernel": 4,
+    "lr": 0.0001,
+    "grid_index": 3,
+    "epoch": 112,
+    "validation_macro_f1": 0.842771444306616,
+    "max_epochs": 200,
+    "patience": 10,
+    "batch": 256,
+    "optimizer": "Adam (default betas, no weight decay)",
+    "torch": "2.11.0+cu128"
+   },
+   "validation_macro_f1": 0.842771444306616,
+   "model_file": "runs/round3/X6/train_02/jobs/X6-ID_primary_s2/model.pt",
+   "model_sha256": "5fb9a6e9749f1854bbf3931a667cfee635c4e8a9b57e6a8e41ea7b1550735525",
+   "val_predictions": "runs/round3/X6/train_02/jobs/X6-ID_primary_s2/val_predictions.jsonl",
+   "val_predictions_sha256": "34e1c1928636ffe5b9fd420b3a55b79e072a43cc00d19e7f8e8e35fa2be1bab8"
+  },
+  "X6-ID_S4_s0": {
+   "model": "X6-ID",
+   "condition": "S4",
+   "seed": 0,
+   "selected": {
+    "kernel": 6,
+    "lr": 0.001,
+    "grid_index": 4,
+    "epoch": 32,
+    "validation_macro_f1": 0.45763262374603103,
+    "max_epochs": 200,
+    "patience": 10,
+    "batch": 256,
+    "optimizer": "Adam (default betas, no weight decay)",
+    "torch": "2.11.0+cu128"
+   },
+   "validation_macro_f1": 0.45763262374603103,
+   "model_file": "runs/round3/X6/train_02/jobs/X6-ID_S4_s0/model.pt",
+   "model_sha256": "0715290094c7e90bbac3841d521c308ee5f55cd54c4f0f876f65b68baea2bd37",
+   "val_predictions": "runs/round3/X6/train_02/jobs/X6-ID_S4_s0/val_predictions.jsonl",
+   "val_predictions_sha256": "edb90838397aa4d5a7bcc43e69946df3a5afe242b79246f2963c369fde2c62e9"
+  },
+  "X6-ID_S4_s1": {
+   "model": "X6-ID",
+   "condition": "S4",
+   "seed": 1,
+   "selected": {
+    "kernel": 6,
+    "lr": 0.001,
+    "grid_index": 4,
+    "epoch": 34,
+    "validation_macro_f1": 0.4554824772468041,
+    "max_epochs": 200,
+    "patience": 10,
+    "batch": 256,
+    "optimizer": "Adam (default betas, no weight decay)",
+    "torch": "2.11.0+cu128"
+   },
+   "validation_macro_f1": 0.4554824772468041,
+   "model_file": "runs/round3/X6/train_02/jobs/X6-ID_S4_s1/model.pt",
+   "model_sha256": "8c4f858cdc104ba423b4cb594ebac9a0b793f996989d6c4e87548f94527e3ba2",
+   "val_predictions": "runs/round3/X6/train_02/jobs/X6-ID_S4_s1/val_predictions.jsonl",
+   "val_predictions_sha256": "514235799d6ab92449bba9549d1a5c946ed86adeda42549fcaffc953cfc350c2"
+  },
+  "X6-ID_S4_s2": {
+   "model": "X6-ID",
+   "condition": "S4",
+   "seed": 2,
+   "selected": {
+    "kernel": 2,
+    "lr": 0.001,
+    "grid_index": 0,
+    "epoch": 41,
+    "validation_macro_f1": 0.4585989847484216,
+    "max_epochs": 200,
+    "patience": 10,
+    "batch": 256,
+    "optimizer": "Adam (default betas, no weight decay)",
+    "torch": "2.11.0+cu128"
+   },
+   "validation_macro_f1": 0.4585989847484216,
+   "model_file": "runs/round3/X6/train_02/jobs/X6-ID_S4_s2/model.pt",
+   "model_sha256": "7d02ea1d4f2938b41829f8703babb2ada1d1178b945fa077ad93dda8b53c0063",
+   "val_predictions": "runs/round3/X6/train_02/jobs/X6-ID_S4_s2/val_predictions.jsonl",
+   "val_predictions_sha256": "b255ad440603bc6e01d0300d2ca0f4ec0136509b42f10f9e5dd7fd94b5058d94"
+  },
+  "X6-TG_primary_s0": {
+   "model": "X6-TG",
+   "condition": "primary",
+   "seed": 0,
+   "selected": {
+    "hidden": 32,
+    "grid_index": 0,
+    "epoch": 200,
+    "validation_macro_f1": 0.7854868311370785,
+    "epochs": 200,
+    "eval_every": 5,
+    "batch": 32,
+    "lr": 0.001,
+    "alpha": 0.1,
+    "optimizer": "SGD (momentum 0, no weight decay), CosineAnnealingWarmRestarts(T_0=10, eta_min=1e-5) per epoch",
+    "torch": "2.11.0+cu128"
+   },
+   "validation_macro_f1": 0.7854868311370785,
+   "model_file": "runs/round3/X6/train_02/jobs/X6-TG_primary_s0/model.pt",
+   "model_sha256": "af839f834aec19efce5d75ffe39ace60f3f6edc5ce6605d1579ded671d17caa3",
+   "val_predictions": "runs/round3/X6/train_02/jobs/X6-TG_primary_s0/val_predictions.jsonl",
+   "val_predictions_sha256": "6b33c22badf55d6811963914dc35369a7d6c75cc0b068677094b2d7b5cd6df5b"
+  },
+  "X6-TG_primary_s1": {
+   "model": "X6-TG",
+   "condition": "primary",
+   "seed": 1,
+   "selected": {
+    "hidden": 128,
+    "grid_index": 2,
+    "epoch": 200,
+    "validation_macro_f1": 0.7741991547363264,
+    "epochs": 200,
+    "eval_every": 5,
+    "batch": 32,
+    "lr": 0.001,
+    "alpha": 0.1,
+    "optimizer": "SGD (momentum 0, no weight decay), CosineAnnealingWarmRestarts(T_0=10, eta_min=1e-5) per epoch",
+    "torch": "2.11.0+cu128"
+   },
+   "validation_macro_f1": 0.7741991547363264,
+   "model_file": "runs/round3/X6/train_02/jobs/X6-TG_primary_s1/model.pt",
+   "model_sha256": "d6af3f4ab4f252dc39f6a1fd90976ce47c99b237fcb3480350442417cc121c0d",
+   "val_predictions": "runs/round3/X6/train_02/jobs/X6-TG_primary_s1/val_predictions.jsonl",
+   "val_predictions_sha256": "0aee8f473af60af6da7c5c3c44ed2a87f1a3ef648b28a7b77213b68f9a684bc8"
+  },
+  "X6-TG_primary_s2": {
+   "model": "X6-TG",
+   "condition": "primary",
+   "seed": 2,
+   "selected": {
+    "hidden": 64,
+    "grid_index": 1,
+    "epoch": 200,
+    "validation_macro_f1": 0.7870046993941108,
+    "epochs": 200,
+    "eval_every": 5,
+    "batch": 32,
+    "lr": 0.001,
+    "alpha": 0.1,
+    "optimizer": "SGD (momentum 0, no weight decay), CosineAnnealingWarmRestarts(T_0=10, eta_min=1e-5) per epoch",
+    "torch": "2.11.0+cu128"
+   },
+   "validation_macro_f1": 0.7870046993941108,
+   "model_file": "runs/round3/X6/train_02/jobs/X6-TG_primary_s2/model.pt",
+   "model_sha256": "07a1c6853c1ee2eab6bbff708dae15e1745906865ba7ff74728f62283a93d02c",
+   "val_predictions": "runs/round3/X6/train_02/jobs/X6-TG_primary_s2/val_predictions.jsonl",
+   "val_predictions_sha256": "a9049cdb794a00a0c90f848f4642dcaed9df9724583f19cfaf47733b0557482f"
+  },
+  "X6-TG_S4_s0": {
+   "model": "X6-TG",
+   "condition": "S4",
+   "seed": 0,
+   "selected": {
+    "hidden": 128,
+    "grid_index": 2,
+    "epoch": 200,
+    "validation_macro_f1": 0.3812561942290485,
+    "epochs": 200,
+    "eval_every": 5,
+    "batch": 32,
+    "lr": 0.001,
+    "alpha": 0.1,
+    "optimizer": "SGD (momentum 0, no weight decay), CosineAnnealingWarmRestarts(T_0=10, eta_min=1e-5) per epoch",
+    "torch": "2.11.0+cu128"
+   },
+   "validation_macro_f1": 0.3812561942290485,
+   "model_file": "runs/round3/X6/train_02/jobs/X6-TG_S4_s0/model.pt",
+   "model_sha256": "68bd8667ec688e6f2303f659b2becda8b7c58f4fdeea2d05f06efb322010574c",
+   "val_predictions": "runs/round3/X6/train_02/jobs/X6-TG_S4_s0/val_predictions.jsonl",
+   "val_predictions_sha256": "3facdcd5211e9216e388cfc995dcc1465530baacbb79fe040b437cc9f1ecb678"
+  },
+  "X6-TG_S4_s1": {
+   "model": "X6-TG",
+   "condition": "S4",
+   "seed": 1,
+   "selected": {
+    "hidden": 128,
+    "grid_index": 2,
+    "epoch": 200,
+    "validation_macro_f1": 0.37513394608463396,
+    "epochs": 200,
+    "eval_every": 5,
+    "batch": 32,
+    "lr": 0.001,
+    "alpha": 0.1,
+    "optimizer": "SGD (momentum 0, no weight decay), CosineAnnealingWarmRestarts(T_0=10, eta_min=1e-5) per epoch",
+    "torch": "2.11.0+cu128"
+   },
+   "validation_macro_f1": 0.37513394608463396,
+   "model_file": "runs/round3/X6/train_02/jobs/X6-TG_S4_s1/model.pt",
+   "model_sha256": "5cb91266127cbe951bf2a361a2421ddfbc4ab1391a930b3f5ca9194c2a0f76a1",
+   "val_predictions": "runs/round3/X6/train_02/jobs/X6-TG_S4_s1/val_predictions.jsonl",
+   "val_predictions_sha256": "b46e5f9e6249499654afef470b36bcbb281a90c620d7ce1d4686d48610b88f6c"
+  },
+  "X6-TG_S4_s2": {
+   "model": "X6-TG",
+   "condition": "S4",
+   "seed": 2,
+   "selected": {
+    "hidden": 64,
+    "grid_index": 1,
+    "epoch": 195,
+    "validation_macro_f1": 0.3801006282546577,
+    "epochs": 200,
+    "eval_every": 5,
+    "batch": 32,
+    "lr": 0.001,
+    "alpha": 0.1,
+    "optimizer": "SGD (momentum 0, no weight decay), CosineAnnealingWarmRestarts(T_0=10, eta_min=1e-5) per epoch",
+    "torch": "2.11.0+cu128"
+   },
+   "validation_macro_f1": 0.3801006282546577,
+   "model_file": "runs/round3/X6/train_02/jobs/X6-TG_S4_s2/model.pt",
+   "model_sha256": "b41622e27033745b59dcf0c6391fa4152b12a819873f0fa3a5e1e67aa1674eaa",
+   "val_predictions": "runs/round3/X6/train_02/jobs/X6-TG_S4_s2/val_predictions.jsonl",
+   "val_predictions_sha256": "051435c859be4ff42dc66dc1d9e28b3732c82870158c5ac1cd8b66b7640018dc"
+  }
+ },
+ "seed_mean_validation_macro_f1": {
+  "X6-ID": {
+   "primary": 0.8438203662552599,
+   "S4": 0.4572380285804189
+  },
+  "X6-TG": {
+   "primary": 0.7822302284225052,
+   "S4": 0.3788302561894467
+  }
+ },
+ "train_run": "runs/round3/X6/train_02",
+ "train_files_sha256": "b2e28bfa7edf03b51f80f586100cb9fabd4d1b6122aab7d08abcbe7c23d7a6fe",
+ "code_commit": "a0d747cf46463a4259d062ea7f1e3464fa2af133"
+}

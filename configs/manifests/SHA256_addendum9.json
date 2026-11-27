@@ -1,0 +1,34 @@
+{
+ "registered_before_runs": true,
+ "exploratory": true,
+ "post_hoc": "designed after all Round 3 results including results_summary_v4.md (020c379) and the X6 results",
+ "sources": {
+  "GRNet paper (arXiv 2210.02377v2, = paper/refs_pdf/chiari2023grnet.pdf)": "2a3efe1d5c9934d2c9bc8c5b2021fca06c510981db75c3db1df7d067ff825155",
+  "GRAML paper (arXiv 2505.03941)": "cfbc4f32bd0c58c1eebf293519b8694798a76a47b1a84c40192f6c30cbf630c0",
+  "TimesNet paper (arXiv 2210.02186)": "a45cb3d35c7b4db7091439ee714fd43dd6cd9e8f2fb1867f5463ae0433aebbd1",
+  "ModernTCN paper (ICLR 2024 proceedings PDF)": "2e1681606501b715185e9ffa78dbda9ba2e829799e1ed4cea29fa5c1f8f13944",
+  "GPT4TS paper (arXiv 2302.11939)": "29af6240e1006c2faa953db36dae4ac465f5a88c31ee6cf74a6269aad205dfe1",
+  "TabPFN paper (Nature 637:319, PMC11711098 JATS XML)": "bfe4f572aa0b14d17a1ebf1e5be0276c7b5923c93b36caaa8ffde83ce8055e1e"
+ },
+ "code_commits": {
+  "github.com/mattia93/GRNet": "efb057dc43be62aa257096977e4666fd108ef1d9",
+  "github.com/MatanShamir1/gr_libs": "516d8c760e216fad13a26d38f3591d8a1e3d682f",
+  "github.com/thuml/Time-Series-Library": "4e938a1767106324dd753b2a44832bf870a0252e",
+  "github.com/luodhhh/ModernTCN": "56a9a2c018385cd5acef015378cae7f084d1b11c",
+  "github.com/DAMO-DI-ML/NeurIPS2023-One-Fits-All": "9f3875dbba9f52ee534ac0902572502746f3b29d",
+  "github.com/PriorLabs/TabPFN": "409271eaa22ed6dc78fb2370adba2e3dc12014d7"
+ },
+ "files": {
+  "runs/round3/supplement/supplement_v1_addendum9.md": "7786a686717faa9ca9100481dcbf3cb21a2dc68c8d1d533c1b966b08508d2c4a",
+  "runs/round3/authorizations/round3_supplement_v1_addendum9.yaml": "6c6a6958d89e2272f600328196da0e0910dff25cfcc04a9deacca8431f7c7ceb",
+  "runs/round3/supplement/SHA256_addendum8.json": "3240018b5ffbe4972887321eb5745aa731717116d33758c7648457f88d85ca3c",
+  "runs/round3/supplement/SHA256_addendum8_results.json": "ea6fc0c67f9f2fed4edd0c76e5f973a38dd8364d68fa1c7bc8439dcd8920daa7",
+  "runs/round3/results_summary_v4.md": "8a4948f0e3c8bd33c58aa23c9e133bff8ac87ef95c987b3b9dcf5dd7f94fb078",
+  "runs/round3/X6/x6_results.json": "c1abd09d478329130523e7957d2356ea84a24f8e6f01a6686768828517a32c9f",
+  "runs/round3/selection/selection_x6.json": "cc211f28b656b7c698fe33287c9b3bc45ffd4e9c590b2296ca3c7272f6b3f55d",
+  "runs/round3/X5/x5_results.json": "e56d469cf85c9de875c118a05933a49375e605c4eed36f97613a5a57824c1422",
+  "runs/round3/selection/selection_x5.json": "33e6e1671edbcc23818984a0aa2896a84f795da5794715e1d9a7acb30d1211a5",
+  "runs/round3/R3-05/test_results.json": "e04619eb0e6b51da3d90b5138d2bca0787d21c722355250f97390e182acf1031",
+  "runs/round3/selection/selection_v1.json": "f2d3a4a33fdef1e0ab9c0c095f2666ee05c9147df69b538916ec21ee98f97af6"
+ }
+}

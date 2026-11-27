@@ -1,0 +1,411 @@
+{
+ "time": "2026-11-26T14:12:43.580852+00:00",
+ "exploratory": true,
+ "registration": "supplement_v1_addendum12.md",
+ "implementation_note": "runs/round3/X10/implementation_note.md",
+ "validation_only": true,
+ "conditions": {
+  "primary": "full, T = 16",
+  "S4": "natural visibility, T = 16"
+ },
+ "selected": {
+  "X10-MM_primary_s0": {
+   "model": "X10-MM",
+   "condition": "primary",
+   "seed": 0,
+   "queue": "gpu_mu72",
+   "selected": {
+    "model": "X10-MM",
+    "validation_macro_f1": 0.8791497063187629,
+    "cnn_selected": {
+     "kernel_size": 5,
+     "lr": 0.0003,
+     "grid_index": 3,
+     "epoch": 12,
+     "validation_macro_f1": 0.8683184723710257,
+     "max_epochs": 100,
+     "patience": 10,
+     "batch": 32,
+     "optimizer": "Adam(betas=(0.9,0.99)) + CosineAnnealingLR"
+    },
+    "meta_grid_index": 2,
+    "meta_config": {
+     "k_knn": 15,
+     "C": 0.1
+    },
+    "oof_folds": 5,
+    "dt_min_samples_leaf": 40,
+    "torch": "2.0.1+cu118",
+    "device": "cuda"
+   },
+   "validation_macro_f1": 0.8791497063187629,
+   "model_file": "runs/round3/X10/train_gpu_mu72_02/jobs/X10-MM_primary_s0/model.pt",
+   "model_sha256": "6579d7f2b0316a05d0a718db0487f949e35c7be5bad59bcb90e265dba92cb6ed",
+   "val_predictions": "runs/round3/X10/train_gpu_mu72_02/jobs/X10-MM_primary_s0/val_predictions.jsonl",
+   "val_predictions_sha256": "bc6d4a3e8c6f035c136b57bd8e30cece75250734313e1e42421bc6db55dd1758"
+  },
+  "X10-MM_primary_s1": {
+   "model": "X10-MM",
+   "condition": "primary",
+   "seed": 1,
+   "queue": "gpu_mu72",
+   "selected": {
+    "model": "X10-MM",
+    "validation_macro_f1": 0.8744706179493535,
+    "cnn_selected": {
+     "kernel_size": 7,
+     "lr": 0.0003,
+     "grid_index": 5,
+     "epoch": 16,
+     "validation_macro_f1": 0.8693800838954071,
+     "max_epochs": 100,
+     "patience": 10,
+     "batch": 32,
+     "optimizer": "Adam(betas=(0.9,0.99)) + CosineAnnealingLR"
+    },
+    "meta_grid_index": 0,
+    "meta_config": {
+     "k_knn": 3,
+     "C": 0.1
+    },
+    "oof_folds": 5,
+    "dt_min_samples_leaf": 40,
+    "torch": "2.0.1+cu118",
+    "device": "cuda"
+   },
+   "validation_macro_f1": 0.8744706179493535,
+   "model_file": "runs/round3/X10/train_gpu_mu72_02/jobs/X10-MM_primary_s1/model.pt",
+   "model_sha256": "6d6c22d2d45b35700c2b2886b72db04c72066ba37331d926ff9baa999ac18741",
+   "val_predictions": "runs/round3/X10/train_gpu_mu72_02/jobs/X10-MM_primary_s1/val_predictions.jsonl",
+   "val_predictions_sha256": "e794ae21c7897aed5082fc553fb057d72b1c8ec6ffd8e6ae672eb9c3aee60927"
+  },
+  "X10-MM_primary_s2": {
+   "model": "X10-MM",
+   "condition": "primary",
+   "seed": 2,
+   "queue": "gpu_mu72",
+   "selected": {
+    "model": "X10-MM",
+    "validation_macro_f1": 0.8713853491776765,
+    "cnn_selected": {
+     "kernel_size": 7,
+     "lr": 0.0003,
+     "grid_index": 5,
+     "epoch": 20,
+     "validation_macro_f1": 0.8672976965831068,
+     "max_epochs": 100,
+     "patience": 10,
+     "batch": 32,
+     "optimizer": "Adam(betas=(0.9,0.99)) + CosineAnnealingLR"
+    },
+    "meta_grid_index": 3,
+    "meta_config": {
+     "k_knn": 15,
+     "C": 1.0
+    },
+    "oof_folds": 5,
+    "dt_min_samples_leaf": 40,
+    "torch": "2.0.1+cu118",
+    "device": "cuda"
+   },
+   "validation_macro_f1": 0.8713853491776765,
+   "model_file": "runs/round3/X10/train_gpu_mu72_02/jobs/X10-MM_primary_s2/model.pt",
+   "model_sha256": "54ad139539338cd331934a5e8a51a5306bbbcca8915fd079672aa6c2e67f7861",
+   "val_predictions": "runs/round3/X10/train_gpu_mu72_02/jobs/X10-MM_primary_s2/val_predictions.jsonl",
+   "val_predictions_sha256": "5bca3dbda2ecadaeeffa75016d61a571ec018c2943e99036981987488cc1e88a"
+  },
+  "X10-MM_S4_s0": {
+   "model": "X10-MM",
+   "condition": "S4",
+   "seed": 0,
+   "queue": "gpu_mu72",
+   "selected": {
+    "model": "X10-MM",
+    "validation_macro_f1": 0.46882413855489496,
+    "cnn_selected": {
+     "kernel_size": 5,
+     "lr": 0.0003,
+     "grid_index": 3,
+     "epoch": 25,
+     "validation_macro_f1": 0.4589633944979164,
+     "max_epochs": 100,
+     "patience": 10,
+     "batch": 32,
+     "optimizer": "Adam(betas=(0.9,0.99)) + CosineAnnealingLR"
+    },
+    "meta_grid_index": 3,
+    "meta_config": {
+     "k_knn": 15,
+     "C": 1.0
+    },
+    "oof_folds": 5,
+    "dt_min_samples_leaf": 40,
+    "torch": "2.0.1+cu118",
+    "device": "cuda"
+   },
+   "validation_macro_f1": 0.46882413855489496,
+   "model_file": "runs/round3/X10/train_gpu_mu72_02/jobs/X10-MM_S4_s0/model.pt",
+   "model_sha256": "cdfc2e20b2a0e8d93fcbc5f53077671242ad4c31f488ee323e7cbdd87eed8bb2",
+   "val_predictions": "runs/round3/X10/train_gpu_mu72_02/jobs/X10-MM_S4_s0/val_predictions.jsonl",
+   "val_predictions_sha256": "1de8681703622635aa62b7d45c220f0a6d6cb2703e0bd1bf15c7a2a942d205d4"
+  },
+  "X10-MM_S4_s1": {
+   "model": "X10-MM",
+   "condition": "S4",
+   "seed": 1,
+   "queue": "gpu_mu72",
+   "selected": {
+    "model": "X10-MM",
+    "validation_macro_f1": 0.43483577429195036,
+    "cnn_selected": {
+     "kernel_size": 3,
+     "lr": 0.0003,
+     "grid_index": 1,
+     "epoch": 23,
+     "validation_macro_f1": 0.46150740836839743,
+     "max_epochs": 100,
+     "patience": 10,
+     "batch": 32,
+     "optimizer": "Adam(betas=(0.9,0.99)) + CosineAnnealingLR"
+    },
+    "meta_grid_index": 2,
+    "meta_config": {
+     "k_knn": 15,
+     "C": 0.1
+    },
+    "oof_folds": 5,
+    "dt_min_samples_leaf": 40,
+    "torch": "2.0.1+cu118",
+    "device": "cuda"
+   },
+   "validation_macro_f1": 0.43483577429195036,
+   "model_file": "runs/round3/X10/train_gpu_mu72_02/jobs/X10-MM_S4_s1/model.pt",
+   "model_sha256": "f57b8689f5c55303512fcae255b6c16080df567bda3f949784cb9ee29211d1e5",
+   "val_predictions": "runs/round3/X10/train_gpu_mu72_02/jobs/X10-MM_S4_s1/val_predictions.jsonl",
+   "val_predictions_sha256": "2b88a906e68dffca4b4fe9cfb70d6fe6b88740f93159ece2bac6e605cf9692cd"
+  },
+  "X10-MM_S4_s2": {
+   "model": "X10-MM",
+   "condition": "S4",
+   "seed": 2,
+   "queue": "gpu_mu72",
+   "selected": {
+    "model": "X10-MM",
+    "validation_macro_f1": 0.4724267450175041,
+    "cnn_selected": {
+     "kernel_size": 5,
+     "lr": 0.001,
+     "grid_index": 2,
+     "epoch": 11,
+     "validation_macro_f1": 0.4595437874648449,
+     "max_epochs": 100,
+     "patience": 10,
+     "batch": 32,
+     "optimizer": "Adam(betas=(0.9,0.99)) + CosineAnnealingLR"
+    },
+    "meta_grid_index": 2,
+    "meta_config": {
+     "k_knn": 15,
+     "C": 0.1
+    },
+    "oof_folds": 5,
+    "dt_min_samples_leaf": 40,
+    "torch": "2.0.1+cu118",
+    "device": "cuda"
+   },
+   "validation_macro_f1": 0.4724267450175041,
+   "model_file": "runs/round3/X10/train_gpu_mu72_02/jobs/X10-MM_S4_s2/model.pt",
+   "model_sha256": "c97c393240831275bca63dfdd8972b119e596a9eff61da81035ef10cd3abea0e",
+   "val_predictions": "runs/round3/X10/train_gpu_mu72_02/jobs/X10-MM_S4_s2/val_predictions.jsonl",
+   "val_predictions_sha256": "19a7c58dea46a23450d57509d950131eee034da853757de508a79e98fd64f495"
+  },
+  "X10-MN_primary_s0": {
+   "model": "X10-MN",
+   "condition": "primary",
+   "seed": 0,
+   "queue": "gpu_mu72",
+   "selected": {
+    "hidden": 128,
+    "heads": 8,
+    "lr": 0.0003,
+    "grid_index": 7,
+    "epoch": 15,
+    "validation_macro_f1": 0.8671200097208835,
+    "max_epochs": 100,
+    "patience": 10,
+    "batch": 64,
+    "optimizer": "Adam(lr grid)",
+    "clip": 4.0,
+    "dropout": 0.1,
+    "eval_batch": 512,
+    "upstream": "MIC-Net Intention Layer (Tong et al., IEEE TAES 2025)",
+    "torch": "2.0.1+cu118",
+    "device": "cuda"
+   },
+   "validation_macro_f1": 0.8671200097208835,
+   "model_file": "runs/round3/X10/train_gpu_mu72_02/jobs/X10-MN_primary_s0/model.pt",
+   "model_sha256": "84745c85bb9c14ff104849391b88baac0aaab6b869d53662ebc8737d2cf1f947",
+   "val_predictions": "runs/round3/X10/train_gpu_mu72_02/jobs/X10-MN_primary_s0/val_predictions.jsonl",
+   "val_predictions_sha256": "1a2506898b1e9c0ad7c43ec4bd1165f1942156dee47c09d4d5ab87dddc0e0d8a"
+  },
+  "X10-MN_primary_s1": {
+   "model": "X10-MN",
+   "condition": "primary",
+   "seed": 1,
+   "queue": "gpu_mu72",
+   "selected": {
+    "hidden": 64,
+    "heads": 8,
+    "lr": 0.0003,
+    "grid_index": 3,
+    "epoch": 33,
+    "validation_macro_f1": 0.868845105759732,
+    "max_epochs": 100,
+    "patience": 10,
+    "batch": 64,
+    "optimizer": "Adam(lr grid)",
+    "clip": 4.0,
+    "dropout": 0.1,
+    "eval_batch": 512,
+    "upstream": "MIC-Net Intention Layer (Tong et al., IEEE TAES 2025)",
+    "torch": "2.0.1+cu118",
+    "device": "cuda"
+   },
+   "validation_macro_f1": 0.868845105759732,
+   "model_file": "runs/round3/X10/train_gpu_mu72_02/jobs/X10-MN_primary_s1/model.pt",
+   "model_sha256": "3210b5e38573bb41feae63dd37e37e0bda03d9500420752011ad2e7a4683a0dc",
+   "val_predictions": "runs/round3/X10/train_gpu_mu72_02/jobs/X10-MN_primary_s1/val_predictions.jsonl",
+   "val_predictions_sha256": "41550ac687d5d88cbd0cdb9203787f7972842ce964d2b5bba39b95bf7d7db51c"
+  },
+  "X10-MN_primary_s2": {
+   "model": "X10-MN",
+   "condition": "primary",
+   "seed": 2,
+   "queue": "gpu_mu72",
+   "selected": {
+    "hidden": 128,
+    "heads": 4,
+    "lr": 0.0003,
+    "grid_index": 5,
+    "epoch": 19,
+    "validation_macro_f1": 0.8719729286474678,
+    "max_epochs": 100,
+    "patience": 10,
+    "batch": 64,
+    "optimizer": "Adam(lr grid)",
+    "clip": 4.0,
+    "dropout": 0.1,
+    "eval_batch": 512,
+    "upstream": "MIC-Net Intention Layer (Tong et al., IEEE TAES 2025)",
+    "torch": "2.0.1+cu118",
+    "device": "cuda"
+   },
+   "validation_macro_f1": 0.8719729286474678,
+   "model_file": "runs/round3/X10/train_gpu_mu72_02/jobs/X10-MN_primary_s2/model.pt",
+   "model_sha256": "82040b58634c0f76669ae100bc84151259a2c01508082d9ac6510b833c59e50f",
+   "val_predictions": "runs/round3/X10/train_gpu_mu72_02/jobs/X10-MN_primary_s2/val_predictions.jsonl",
+   "val_predictions_sha256": "60fec96886885acf1e127f8bcf22d62d0742f0bb05d3108aa58630b988f47bd9"
+  },
+  "X10-MN_S4_s0": {
+   "model": "X10-MN",
+   "condition": "S4",
+   "seed": 0,
+   "queue": "gpu_mu72",
+   "selected": {
+    "hidden": 64,
+    "heads": 4,
+    "lr": 0.001,
+    "grid_index": 0,
+    "epoch": 13,
+    "validation_macro_f1": 0.4737399577080945,
+    "max_epochs": 100,
+    "patience": 10,
+    "batch": 64,
+    "optimizer": "Adam(lr grid)",
+    "clip": 4.0,
+    "dropout": 0.1,
+    "eval_batch": 512,
+    "upstream": "MIC-Net Intention Layer (Tong et al., IEEE TAES 2025)",
+    "torch": "2.0.1+cu118",
+    "device": "cuda"
+   },
+   "validation_macro_f1": 0.4737399577080945,
+   "model_file": "runs/round3/X10/train_gpu_mu72_02/jobs/X10-MN_S4_s0/model.pt",
+   "model_sha256": "ee3b55d9c97310ee7c2398a25bb562773a98f17691fadf2a63160b4cd28b3be1",
+   "val_predictions": "runs/round3/X10/train_gpu_mu72_02/jobs/X10-MN_S4_s0/val_predictions.jsonl",
+   "val_predictions_sha256": "172b24c743fef7a7ba5b3e83c457e46ea1ba77c99a4f68a416d48fd95fc1c1bb"
+  },
+  "X10-MN_S4_s1": {
+   "model": "X10-MN",
+   "condition": "S4",
+   "seed": 1,
+   "queue": "gpu_mu72",
+   "selected": {
+    "hidden": 64,
+    "heads": 4,
+    "lr": 0.0003,
+    "grid_index": 1,
+    "epoch": 31,
+    "validation_macro_f1": 0.47230115951588686,
+    "max_epochs": 100,
+    "patience": 10,
+    "batch": 64,
+    "optimizer": "Adam(lr grid)",
+    "clip": 4.0,
+    "dropout": 0.1,
+    "eval_batch": 512,
+    "upstream": "MIC-Net Intention Layer (Tong et al., IEEE TAES 2025)",
+    "torch": "2.0.1+cu118",
+    "device": "cuda"
+   },
+   "validation_macro_f1": 0.47230115951588686,
+   "model_file": "runs/round3/X10/train_gpu_mu72_02/jobs/X10-MN_S4_s1/model.pt",
+   "model_sha256": "3492398c9a59275c49a991e81d4e3061cc73d00fffffa895010565455a65d689",
+   "val_predictions": "runs/round3/X10/train_gpu_mu72_02/jobs/X10-MN_S4_s1/val_predictions.jsonl",
+   "val_predictions_sha256": "54de6360a7bf13aa3513950a782ff875e0c9ed1d4368d1a775bda2bd25d58393"
+  },
+  "X10-MN_S4_s2": {
+   "model": "X10-MN",
+   "condition": "S4",
+   "seed": 2,
+   "queue": "gpu_mu72",
+   "selected": {
+    "hidden": 64,
+    "heads": 8,
+    "lr": 0.001,
+    "grid_index": 2,
+    "epoch": 11,
+    "validation_macro_f1": 0.46891878100970646,
+    "max_epochs": 100,
+    "patience": 10,
+    "batch": 64,
+    "optimizer": "Adam(lr grid)",
+    "clip": 4.0,
+    "dropout": 0.1,
+    "eval_batch": 512,
+    "upstream": "MIC-Net Intention Layer (Tong et al., IEEE TAES 2025)",
+    "torch": "2.0.1+cu118",
+    "device": "cuda"
+   },
+   "validation_macro_f1": 0.46891878100970646,
+   "model_file": "runs/round3/X10/train_gpu_mu72_02/jobs/X10-MN_S4_s2/model.pt",
+   "model_sha256": "e2409424501954234fd12abab64c3b1b95cecc5fcfc9cdddde100a78b8a2d0bc",
+   "val_predictions": "runs/round3/X10/train_gpu_mu72_02/jobs/X10-MN_S4_s2/val_predictions.jsonl",
+   "val_predictions_sha256": "d69b09237eedf754a3605451efb1e777dc8e7095fea50a3828d4ff54b22ddd72"
+  }
+ },
+ "seed_mean_validation_macro_f1": {
+  "X10-MM": {
+   "primary": 0.8750018911485977,
+   "S4": 0.4586955526214498
+  },
+  "X10-MN": {
+   "primary": 0.8693126813760278,
+   "S4": 0.47165329941122924
+  }
+ },
+ "train_runs": {
+  "runs/round3/X10/train_gpu_mu72_02": "9eef510b515a70d83f089583cb6b4573e6a44a9b934eb78c81a043d2566fb351"
+ },
+ "code_commit": "unknown"
+}

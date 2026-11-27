@@ -1,0 +1,151 @@
+{
+ "time": "2026-11-06T12:05:56.578096+00:00",
+ "exploratory": true,
+ "registration": "supplement_v1_addendum7.md",
+ "implementation_note": "runs/round3/X5/implementation_note.md",
+ "validation_only": true,
+ "condition": "primary (full, T = 16)",
+ "selected": {
+  "X5-TF_s0": {
+   "model": "X5-TF",
+   "seed": 0,
+   "selected": {
+    "d_model": 32,
+    "layers": 1,
+    "lr": 0.0003,
+    "grid_index": 1,
+    "epoch": 48,
+    "validation_macro_f1": 0.8651019543072973,
+    "max_epochs": 100,
+    "patience": 10,
+    "batch": 128,
+    "optimizer": "Adam (default betas, no weight decay)",
+    "library_versions": null
+   },
+   "validation_macro_f1": 0.8651019543072973,
+   "model_file": "runs/round3/X5/train_01/jobs/X5-TF_s0/model.pt",
+   "model_sha256": "9b2d8c9347f6ac05e91a2d9df37b8a8aa9c60554944e5f95b18283034ece6278",
+   "val_predictions_sha256": "ac8863e8e3e2c1c972621ac3b60c7cc5b5aa00ae6a5f3156d8c933b9f86113e2"
+  },
+  "X5-TF_s1": {
+   "model": "X5-TF",
+   "seed": 1,
+   "selected": {
+    "d_model": 64,
+    "layers": 2,
+    "lr": 0.0003,
+    "grid_index": 7,
+    "epoch": 33,
+    "validation_macro_f1": 0.8656792951425287,
+    "max_epochs": 100,
+    "patience": 10,
+    "batch": 128,
+    "optimizer": "Adam (default betas, no weight decay)",
+    "library_versions": null
+   },
+   "validation_macro_f1": 0.8656792951425287,
+   "model_file": "runs/round3/X5/train_01/jobs/X5-TF_s1/model.pt",
+   "model_sha256": "e777bf16970a32623c0db58f846dc995ca71551a8a4119b09e531e89c45e32f8",
+   "val_predictions_sha256": "d8a4576c27a2776c856d77bce918aaa32c443837a899a0a21225359ed4d1fd88"
+  },
+  "X5-TF_s2": {
+   "model": "X5-TF",
+   "seed": 2,
+   "selected": {
+    "d_model": 32,
+    "layers": 2,
+    "lr": 0.001,
+    "grid_index": 2,
+    "epoch": 24,
+    "validation_macro_f1": 0.8666726260747463,
+    "max_epochs": 100,
+    "patience": 10,
+    "batch": 128,
+    "optimizer": "Adam (default betas, no weight decay)",
+    "library_versions": null
+   },
+   "validation_macro_f1": 0.8666726260747463,
+   "model_file": "runs/round3/X5/train_01/jobs/X5-TF_s2/model.pt",
+   "model_sha256": "8c004e322a79356555915f9fe22960416e315077e1640638e5b09f54722e6adb",
+   "val_predictions_sha256": "ed272a6d96ac9d73f9a12f0c3380928cd2c95e655f8d2163dc688c0fbe1014f0"
+  },
+  "X5-MR_s0": {
+   "model": "X5-MR",
+   "seed": 0,
+   "selected": {
+    "alpha": 1000.0,
+    "alpha_index": 6,
+    "validation_macro_f1": 0.8415877156963444,
+    "n_minirocket_features": 9996,
+    "n_features": 10158,
+    "num_kernels": 10000,
+    "max_dilations_per_kernel": 32,
+    "library_versions": {
+     "sktime": "0.38.5",
+     "numba": "0.61.2",
+     "llvmlite": "0.44.0",
+     "scikit-base": "0.12.6"
+    }
+   },
+   "validation_macro_f1": 0.8415877156963444,
+   "model_file": "runs/round3/X5/train_01/jobs/X5-MR_s0/model.joblib",
+   "model_sha256": "28dc447e6bce08fac90dbc490ee8a747fe11e09c6246d56b36dc869b49370ff5",
+   "val_predictions_sha256": "baf5d03a2e275a085c2baa81d51b3f7633c92a432c301b19fed435ee2eccb7e5"
+  },
+  "X5-MR_s1": {
+   "model": "X5-MR",
+   "seed": 1,
+   "selected": {
+    "alpha": 1000.0,
+    "alpha_index": 6,
+    "validation_macro_f1": 0.8383149042476207,
+    "n_minirocket_features": 9996,
+    "n_features": 10158,
+    "num_kernels": 10000,
+    "max_dilations_per_kernel": 32,
+    "library_versions": {
+     "sktime": "0.38.5",
+     "numba": "0.61.2",
+     "llvmlite": "0.44.0",
+     "scikit-base": "0.12.6"
+    }
+   },
+   "validation_macro_f1": 0.8383149042476207,
+   "model_file": "runs/round3/X5/train_01/jobs/X5-MR_s1/model.joblib",
+   "model_sha256": "21e31b89a449fa151f8311fc98e5c2dc71e1ec2bc7860791c4e0b27a41d756a2",
+   "val_predictions_sha256": "5629b4b505cf9f2362b8a91b37a6c8115d1a17646898f3982d7f1e1d02cf1990"
+  },
+  "X5-MR_s2": {
+   "model": "X5-MR",
+   "seed": 2,
+   "selected": {
+    "alpha": 1000.0,
+    "alpha_index": 6,
+    "validation_macro_f1": 0.8374249545434808,
+    "n_minirocket_features": 9996,
+    "n_features": 10158,
+    "num_kernels": 10000,
+    "max_dilations_per_kernel": 32,
+    "library_versions": {
+     "sktime": "0.38.5",
+     "numba": "0.61.2",
+     "llvmlite": "0.44.0",
+     "scikit-base": "0.12.6"
+    }
+   },
+   "validation_macro_f1": 0.8374249545434808,
+   "model_file": "runs/round3/X5/train_01/jobs/X5-MR_s2/model.joblib",
+   "model_sha256": "ed7a1f003121cc7168fec3618b6864806314f38ecf42a13cd752ace935ad9721",
+   "val_predictions_sha256": "129927c582ac71b8d3a41d326c248ce9311e388063a298f01c98140740371d9e"
+  }
+ },
+ "seed_mean_validation_macro_f1": {
+  "X5-TF": 0.8658179585081908,
+  "X5-MR": 0.8391091914958153
+ },
+ "better_model": "X5-TF",
+ "better_model_rule": "higher seed-mean validation macro-F1; tie -> X5-TF",
+ "train_run": "runs/round3/X5/train_01",
+ "train_files_sha256": "cc69c1f25e75ce09ba296ef999b423795757c53ec982d288712e53bef20f55d8",
+ "code_commit": "f0dd44a3e93cc16d15280ebd2d12eda2db402b20"
+}

@@ -1,0 +1,18 @@
+{
+ "exploratory": true,
+ "registration": "runs/round3/supplement/supplement_v1_addendum8.md (15d642c)",
+ "note": "results of addendum 8 (X6) and results_summary_v4.md; v1-v3 unchanged",
+ "files": {
+  "runs/round3/results_summary_v4.md": "8a4948f0e3c8bd33c58aa23c9e133bff8ac87ef95c987b3b9dcf5dd7f94fb078",
+  "runs/round3/X6/x6_results.json": "c1abd09d478329130523e7957d2356ea84a24f8e6f01a6686768828517a32c9f",
+  "runs/round3/selection/selection_x6.json": "cc211f28b656b7c698fe33287c9b3bc45ffd4e9c590b2296ca3c7272f6b3f55d",
+  "runs/round3/X6/predictions_manifest.json": "664746f118f22e4ae04708340b1236246b6cda8f97dd88ef52f2970a05df2758",
+  "runs/round3/X6/runs_record.json": "60fb2a0b3effa409c43c940f37c8dcc56a069369488ccdbfbfc6ca9a43224981",
+  "runs/round3/X6/implementation_note.md": "844cad5b185dfda6bec732f3fa68c3dd3ee135b211dcef4fc7d76e3a6b482be8",
+  "runs/round3/X6/implementation_note_supplement1.md": "646db84f855b06bbc97513847171fffb1d9c8b31107e56fba11b1bcc23ae84d1",
+  "runs/round3/supplement/SHA256_addendum8.json": "3240018b5ffbe4972887321eb5745aa731717116d33758c7648457f88d85ca3c",
+  "runs/round3/results_summary_v1.md": "45a3a296a09f87fa66aacba72f9073b28834cc0eb1aaeff230e641871d1327fd",
+  "runs/round3/results_summary_v2.md": "6739398f0c1e1959d8825c5e4638dcef38dd938bac423ee436cbeaa9897d45a2",
+  "runs/round3/results_summary_v3.md": "ed6d62ed1b533685c6aa558530fee420d8c8778b202d438602fab3fccece39bd"
+ }
+}

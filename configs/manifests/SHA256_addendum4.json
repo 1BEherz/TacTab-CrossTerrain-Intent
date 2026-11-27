@@ -1,0 +1,14 @@
+{
+ "registered_before_runs": true,
+ "exploratory": true,
+ "post_hoc": "designed after the test results (8248256)",
+ "files": {
+  "runs/round3/supplement/supplement_v1_addendum4.md": "fb7d6d1fe9eab2130ab6c705590fd2cfb3fa23ffd937bdff950c8b000b166cde",
+  "runs/round3/authorizations/round3_supplement_v1_addendum4.yaml": "3536491daa3440d4f81415e2f86b533830f1a51756c67b7471b91a1d6a21cb82",
+  "runs/round3/supplement/SHA256_addendum3.json": "c4a2840b1553d6f89067b4489865f20d78ca2cfd2ffa3a487203e9e8152b3365",
+  "runs/round3/prereg/round3_prereg.yaml": "d68b94153aa1077470d8de7979c27ddba8e74589fe9edd6b0f862a5e5581b191",
+  "runs/round3/prereg/SHA256.json": "c1243396fbfce81396a374292538166b87ef6cc7f3b48a8c5a643e2bb567dc40",
+  "runs/round3/selection/selection_v1.json": "f2d3a4a33fdef1e0ab9c0c095f2666ee05c9147df69b538916ec21ee98f97af6",
+  "runs/round3/R3-05/test_results.json": "e04619eb0e6b51da3d90b5138d2bca0787d21c722355250f97390e182acf1031"
+ }
+}

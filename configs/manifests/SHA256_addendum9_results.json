@@ -1,0 +1,26 @@
+{
+ "exploratory": true,
+ "registration": "runs/round3/supplement/supplement_v1_addendum9.md (4f1f889)",
+ "note": "results of addendum 9 (X7) and results_summary_v5.md (v4 + parts 7 and 8); v1-v4 unchanged",
+ "files": {
+  "runs/round3/X7/x7_results.json": "92c8c207af31d897a0a6aa81ccf343d6b67526024dd7287d123022e6408fa5c0",
+  "runs/round3/results_summary_v5.md": "04989d863b7ea0895e0bb180c438cfa09c76601ffd7730bed28e1407087bd86f",
+  "runs/round3/selection/selection_x7.json": "9e3610a5a838323fcf13f8528d8f555f84b4dc22151390ca9053aa74f4416e0a",
+  "runs/round3/X7/predictions_manifest_cpu.json": "58961b966e0d9ffdc745346f67ac030ae5dd0acbbbd828e0bb364db0cef06932",
+  "runs/round3/X7/predictions_manifest_gpu.json": "f9f3f517779a15b602ab589cb01d4afb9f2108a598349dd6a6beafd9f8e1f58f",
+  "runs/round3/X7/predictions_manifest_cpu_mu72.json": "c74efd5827c7cc971a02ae2ea9bb4020b23a924bbcdc596638b93ee0a57aea69",
+  "runs/round3/X7/predictions_manifest_pf.json": "f487fc269a134d4cd2120165a669c115abac12d65a365e357ebb6965171d4f1d",
+  "runs/round3/X7/runs_record.json": "d7f9bd9e2c916e632bc9741be1b0e6397ef8690580f3757b094bec084393454a",
+  "runs/round3/X7/implementation_note.md": "8f7fea5476ce35ef0eee4ffb0d49858942121d77c4229c8b1639eda2401fa39e",
+  "runs/round3/X7/implementation_note_supplement1.md": "8805c76d502094ff3b2e74a2d60b290b3f5a77c59fc1b8170fbe10c355cc58ab",
+  "runs/round3/X7/implementation_note_supplement2.md": "6102ac9cab3002b616d2dcd4d5f58428e16000e7f6259c46e9aeeca7c78576be",
+  "runs/round3/X7/implementation_note_supplement3.md": "6d48d8718c0c12a51d413f83fc1e6dd7f1e88b4f966b9396169a89d1018c6f5b",
+  "runs/round3/X7/implementation_note_supplement4.md": "2c3fd8693fb42b0782e6ea7ad514111d593fe31bc220ebe374689e538daf4a7d",
+  "runs/round3/supplement/SHA256_addendum9.json": "b140f69afedee6119d91cde03a4024bdd152f1c1fb68a0aa6b3e41feb2c87626",
+  "runs/round3/authorizations/round3_supplement_v1_addendum9_10_table7_placement.yaml": "479cef7aac5bc64984c11cba208e333282512507f38a3ad4e634ede2118a0753",
+  "runs/round3/results_summary_v1.md": "45a3a296a09f87fa66aacba72f9073b28834cc0eb1aaeff230e641871d1327fd",
+  "runs/round3/results_summary_v2.md": "6739398f0c1e1959d8825c5e4638dcef38dd938bac423ee436cbeaa9897d45a2",
+  "runs/round3/results_summary_v3.md": "ed6d62ed1b533685c6aa558530fee420d8c8778b202d438602fab3fccece39bd",
+  "runs/round3/results_summary_v4.md": "8a4948f0e3c8bd33c58aa23c9e133bff8ac87ef95c987b3b9dcf5dd7f94fb078"
+ }
+}

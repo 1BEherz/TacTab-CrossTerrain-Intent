@@ -1,0 +1,27 @@
+{
+ "exploratory": true,
+ "registration": "supplement_v1_addendum7.md (50d9ef5)",
+ "order": {
+  "registration": "50d9ef5",
+  "implementation_note": "8ed1314",
+  "y1_results": "5bcba34",
+  "supplement1": "ed4792c",
+  "selection_x5": "897b713",
+  "x5_test_results": "a9aca4f"
+ },
+ "files": {
+  "runs/round3/results_summary_v3.md": "ed6d62ed1b533685c6aa558530fee420d8c8778b202d438602fab3fccece39bd",
+  "runs/round3/Y1/y1_results.json": "d608216c9c85f36f9f1ebfaa4c015dfe2cea7268a7d90db994b59c0bba15334b",
+  "runs/round3/Y1/run_record.json": "12b4283daba8ae246c73e9ddec5678fb38d50105c78799960be5851e1f49d070",
+  "runs/round3/selection/selection_x5.json": "33e6e1671edbcc23818984a0aa2896a84f795da5794715e1d9a7acb30d1211a5",
+  "runs/round3/X5/x5_results.json": "e56d469cf85c9de875c118a05933a49375e605c4eed36f97613a5a57824c1422",
+  "runs/round3/X5/predictions_manifest.json": "f7ebc691c7b3618fe5be26a720da5ae75c25266338fe2b9f746e68dc3683fd72",
+  "runs/round3/X5/runs_record.json": "26ec5c9344987b4c7e8415d141ab35b53ca7f0dbb216e3158f84a5fd0dadb8a3",
+  "runs/round3/X5/train_01/FILES.sha256": "cc69c1f25e75ce09ba296ef999b423795757c53ec982d288712e53bef20f55d8",
+  "runs/round3/X5/implementation_note.md": "c12c30722420ee0bdebddc5246f1b31df693eb1e6e57bb4dc0b2d2d426134ca7",
+  "runs/round3/X5/implementation_note_supplement1.md": "381b566b1cf4bbc61f4784f44ffea3fa0336e71cee36f33d1eef69249670579d",
+  "runs/round3/supplement/SHA256_addendum7.json": "abd549fcdfd3b0da8b992e5ea3d7ef8ddfb0ded78612b3c5facb2064c5bd5fde",
+  "runs/round3/results_summary_v2.md": "6739398f0c1e1959d8825c5e4638dcef38dd938bac423ee436cbeaa9897d45a2",
+  "runs/round3/results_summary_v1.md": "45a3a296a09f87fa66aacba72f9073b28834cc0eb1aaeff230e641871d1327fd"
+ }
+}

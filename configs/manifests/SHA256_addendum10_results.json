@@ -1,0 +1,22 @@
+{
+ "exploratory": true,
+ "registration": "runs/round3/supplement/supplement_v1_addendum10.md (851b95f)",
+ "note": "results of addendum 10 (X8) and results_summary_v5.md (v4 + parts 7 and 8); v1-v4 unchanged",
+ "files": {
+  "runs/round3/X8/x8_results.json": "ffd7e1592f8aa07c88e9a039ae6fb3b905ee461efa548862ab79c1a722936955",
+  "runs/round3/results_summary_v5.md": "04989d863b7ea0895e0bb180c438cfa09c76601ffd7730bed28e1407087bd86f",
+  "runs/round3/selection/selection_x8.json": "ed0aca44f5213e0a757f7e18244129e07eb1e1a1a21e2fed855192f6653d7a64",
+  "runs/round3/X8/predictions_manifest_gpu.json": "da8b9884f1a933f972df84a8f166ff4b4fac0948416c766611c830b6dcc9a4af",
+  "runs/round3/X8/predictions_manifest_gpu_mu72.json": "4168b5a44234981eb354c210e5fff3b802feaf6566ea705248fa5cc8e8ac3284",
+  "runs/round3/X8/runs_record.json": "b3fb64e38e05bc1078802ec6ea3fc28f19f9cae2e740731842bc8611f431e2fd",
+  "runs/round3/X8/implementation_note.md": "54271264196c3a48b3e9250d9b58945c542fd595a6bb63ebe4794d25bc383507",
+  "runs/round3/X8/implementation_note_supplement1.md": "a8dc8b9e1d9cb67890c9b56e49d301266b2b07554c5516d990878f8a1518aed5",
+  "runs/round3/X8/implementation_note_supplement2.md": "99b3344a5e03f0910021e14d359efcac6adc0b1085f809a39c1f95fa15882e70",
+  "runs/round3/supplement/SHA256_addendum10.json": "c35e2cdf2e6c72f5a1737619d35a7a995532d24d8f228393d95c2c1c557e3d48",
+  "runs/round3/authorizations/round3_supplement_v1_addendum9_10_table7_placement.yaml": "479cef7aac5bc64984c11cba208e333282512507f38a3ad4e634ede2118a0753",
+  "runs/round3/results_summary_v1.md": "45a3a296a09f87fa66aacba72f9073b28834cc0eb1aaeff230e641871d1327fd",
+  "runs/round3/results_summary_v2.md": "6739398f0c1e1959d8825c5e4638dcef38dd938bac423ee436cbeaa9897d45a2",
+  "runs/round3/results_summary_v3.md": "ed6d62ed1b533685c6aa558530fee420d8c8778b202d438602fab3fccece39bd",
+  "runs/round3/results_summary_v4.md": "8a4948f0e3c8bd33c58aa23c9e133bff8ac87ef95c987b3b9dcf5dd7f94fb078"
+ }
+}

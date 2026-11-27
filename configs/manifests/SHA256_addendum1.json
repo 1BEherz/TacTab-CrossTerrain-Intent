@@ -1,0 +1,13 @@
+{
+ "registered_before_test_opened": true,
+ "models_trained_at_registration": 0,
+ "planner_shift_episodes_at_registration": 0,
+ "files": {
+  "runs/round3/supplement/supplement_v1_addendum1.md": "87e3136e0c19b015c6f5c2da8753df3d224ecc14452cb19f7411fa26f87da2ae",
+  "runs/round3/authorizations/round3_supplement_v1_addendum1.yaml": "ac7ce2abbe234677bfdbd69e242e33a2395152af08c54cb22e6d6f741b717681",
+  "runs/round3/supplement/supplement_v1.md": "9c16cea3b2cff47d4fe6235dfd5c8b37d68a218d999979b442bcdb68e477211b",
+  "runs/round3/supplement/SHA256.json": "17159dc64d16ce530dd913a2598c6d760d7916c52ba9267005e992fa3c0f0c18",
+  "runs/round3/prereg/round3_prereg.yaml": "d68b94153aa1077470d8de7979c27ddba8e74589fe9edd6b0f862a5e5581b191",
+  "runs/round3/prereg/SHA256.json": "c1243396fbfce81396a374292538166b87ef6cc7f3b48a8c5a643e2bb567dc40"
+ }
+}

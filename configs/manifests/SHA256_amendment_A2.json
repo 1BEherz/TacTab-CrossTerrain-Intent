@@ -1,0 +1,12 @@
+{
+ "registered_before_test_opened": true,
+ "models_trained_at_registration": 0,
+ "files": {
+  "runs/round3/supplement/amendment_A2.md": "59f63d916c82d6b82cc9d46b0e700a037abd87354aecb98f15a7aadd8e02b799",
+  "runs/round3/authorizations/round3_amendment_A2.yaml": "84b6352fa7787ccb29662c37348ffb090aab7498d77b06d1ded9631149cb3716",
+  "runs/round3/prereg/round3_prereg.yaml": "d68b94153aa1077470d8de7979c27ddba8e74589fe9edd6b0f862a5e5581b191",
+  "runs/round3/prereg/SHA256.json": "c1243396fbfce81396a374292538166b87ef6cc7f3b48a8c5a643e2bb567dc40",
+  "runs/round3/offline_llm/server_info/dell_20261031.txt": "4fe4a3665170c10cd97adfa525942a7213daf01aae4d5187da86044b866efe8c",
+  "runs/round3/offline_llm/server_info/dell_model_sha256_20261031.txt": "f2468585a2f29322dcbaa42f3182168ef30a60ad29fd06381ff670bc705dd8af"
+ }
+}

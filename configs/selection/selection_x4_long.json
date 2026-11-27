@@ -1,0 +1,1314 @@
+{
+ "version": "selection_x4_long",
+ "exp": "X4",
+ "exploratory": true,
+ "post_hoc": "designed after the X3 results (a3b90a8)",
+ "registration": "runs/round3/supplement/supplement_v1_addendum6.md",
+ "time": "2026-11-06T00:39:49.012844+00:00",
+ "code_commit": "22d22c4046c689ca69029385df9feebc9833eddb",
+ "host": "dell",
+ "run_dir": "runs/round3/X4/x4_train_01",
+ "files_checked": 199,
+ "files_sha256": "ae6973d8ffef9d7cbcf47b339bb5985bd0d48f443db55e9ab054c83009465c64",
+ "rule": "per lr x seed the epoch with the highest validation macro-F1 (ties earlier, no completed epoch = 0); the lr with the highest seed mean (ties smaller)",
+ "test_scores_seen": false,
+ "lr_seed_means": {
+  "3e-5": 0.8190851198006613,
+  "1e-4": 0.8133863503336997
+ },
+ "selected_lr": 3e-05,
+ "selected": {
+  "X4_lr3e-5_s0": {
+   "seed": 0,
+   "lr": 3e-05,
+   "selected_epoch": 8,
+   "validation_macro_f1": 0.8143237160659121,
+   "epochs_completed": 11,
+   "stopped_early": true,
+   "weights_path": "/home/user/redblue_round3_llm_20261031/x4_train_01/jobs/X4_lr3e-5_s0/train/epoch_8/model.safetensors",
+   "weights_sha256": "4fdfa7395650b956a3b5382b3c9ef67d44b9348f7e8bf2a948390aeb9f188710"
+  },
+  "X4_lr3e-5_s1": {
+   "seed": 1,
+   "lr": 3e-05,
+   "selected_epoch": 7,
+   "validation_macro_f1": 0.8183777784700106,
+   "epochs_completed": 10,
+   "stopped_early": true,
+   "weights_path": "/home/user/redblue_round3_llm_20261031/x4_train_01/jobs/X4_lr3e-5_s1/train/epoch_7/model.safetensors",
+   "weights_sha256": "69cc825266320b6635d7208ad5ad5c79bc6cf5fdac94eb6a9c0749b5da116ab4"
+  },
+  "X4_lr3e-5_s2": {
+   "seed": 2,
+   "lr": 3e-05,
+   "selected_epoch": 6,
+   "validation_macro_f1": 0.8245538648660614,
+   "epochs_completed": 9,
+   "stopped_early": true,
+   "weights_path": "/home/user/redblue_round3_llm_20261031/x4_train_01/jobs/X4_lr3e-5_s2/train/epoch_6/model.safetensors",
+   "weights_sha256": "e03d65a576140dc925694960d21fb83e8fe76b2cb6593feb58192146908dfaf5"
+  }
+ },
+ "all_runs": {
+  "X4_lr3e-5_s0": {
+   "diverged": false,
+   "diverged_at": null,
+   "epochs_completed": 11,
+   "stopped_early": true,
+   "epochs": {
+    "1": {
+     "macro_f1": 0.4590355044330698,
+     "per_class_f1": {
+      "gain_height": 0.38004750593824227,
+      "occupy_high": 0.5065963060686016,
+      "exposed_approach": 0.5170603674540682,
+      "open_flank": 0.29484902309058614,
+      "hold_choke": 0.34838709677419355,
+      "break_contact": 0.7072727272727273
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr3e-5_s0/scores/epoch_1.jsonl"
+    },
+    "2": {
+     "macro_f1": 0.669731354189946,
+     "per_class_f1": {
+      "gain_height": 0.6674907292954264,
+      "occupy_high": 0.5066225165562914,
+      "exposed_approach": 0.6843853820598007,
+      "open_flank": 0.7060109289617487,
+      "hold_choke": 0.5830985915492958,
+      "break_contact": 0.8707799767171129
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr3e-5_s0/scores/epoch_2.jsonl"
+    },
+    "3": {
+     "macro_f1": 0.7395289328282649,
+     "per_class_f1": {
+      "gain_height": 0.7541766109785203,
+      "occupy_high": 0.6239316239316239,
+      "exposed_approach": 0.7274826789838337,
+      "open_flank": 0.769433465085639,
+      "hold_choke": 0.6633540372670808,
+      "break_contact": 0.8987951807228916
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr3e-5_s0/scores/epoch_3.jsonl"
+    },
+    "4": {
+     "macro_f1": 0.7622865356264185,
+     "per_class_f1": {
+      "gain_height": 0.7594278283485045,
+      "occupy_high": 0.6222222222222222,
+      "exposed_approach": 0.7739801543550165,
+      "open_flank": 0.7950617283950617,
+      "hold_choke": 0.7217496962332929,
+      "break_contact": 0.9012775842044135
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr3e-5_s0/scores/epoch_4.jsonl"
+    },
+    "5": {
+     "macro_f1": 0.7854686044741351,
+     "per_class_f1": {
+      "gain_height": 0.7752525252525253,
+      "occupy_high": 0.7424071991001124,
+      "exposed_approach": 0.7616511318242344,
+      "open_flank": 0.8097281831187411,
+      "hold_choke": 0.7097560975609756,
+      "break_contact": 0.9140164899882215
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr3e-5_s0/scores/epoch_5.jsonl"
+    },
+    "6": {
+     "macro_f1": 0.7628555258189812,
+     "per_class_f1": {
+      "gain_height": 0.7876787678767877,
+      "occupy_high": 0.6969353007945517,
+      "exposed_approach": 0.7385057471264368,
+      "open_flank": 0.7985781990521327,
+      "hold_choke": 0.6174698795180723,
+      "break_contact": 0.9379652605459057
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr3e-5_s0/scores/epoch_6.jsonl"
+    },
+    "7": {
+     "macro_f1": 0.8124836037328239,
+     "per_class_f1": {
+      "gain_height": 0.8108108108108109,
+      "occupy_high": 0.7144906743185079,
+      "exposed_approach": 0.818070818070818,
+      "open_flank": 0.8363171355498721,
+      "hold_choke": 0.7615571776155717,
+      "break_contact": 0.9336550060313631
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr3e-5_s0/scores/epoch_7.jsonl"
+    },
+    "8": {
+     "macro_f1": 0.8143237160659121,
+     "per_class_f1": {
+      "gain_height": 0.8224076281287247,
+      "occupy_high": 0.7184466019417476,
+      "exposed_approach": 0.8024096385542169,
+      "open_flank": 0.8317880794701987,
+      "hold_choke": 0.767962308598351,
+      "break_contact": 0.9429280397022333
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr3e-5_s0/scores/epoch_8.jsonl"
+    },
+    "9": {
+     "macro_f1": 0.8021621316085215,
+     "per_class_f1": {
+      "gain_height": 0.8183962264150944,
+      "occupy_high": 0.7065217391304348,
+      "exposed_approach": 0.782716049382716,
+      "open_flank": 0.8172043010752689,
+      "hold_choke": 0.7494089834515366,
+      "break_contact": 0.9387254901960784
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr3e-5_s0/scores/epoch_9.jsonl"
+    },
+    "10": {
+     "macro_f1": 0.8044883460029314,
+     "per_class_f1": {
+      "gain_height": 0.8127294981640147,
+      "occupy_high": 0.7005813953488372,
+      "exposed_approach": 0.816374269005848,
+      "open_flank": 0.8118279569892473,
+      "hold_choke": 0.7528868360277137,
+      "break_contact": 0.9325301204819277
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr3e-5_s0/scores/epoch_10.jsonl"
+    },
+    "11": {
+     "macro_f1": 0.8067085984436032,
+     "per_class_f1": {
+      "gain_height": 0.8149038461538461,
+      "occupy_high": 0.7292517006802721,
+      "exposed_approach": 0.8138957816377171,
+      "open_flank": 0.8112244897959183,
+      "hold_choke": 0.7345454545454545,
+      "break_contact": 0.9364303178484108
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr3e-5_s0/scores/epoch_11.jsonl"
+    }
+   },
+   "selected_epoch": 8,
+   "validation_macro_f1": 0.8143237160659121,
+   "per_class_f1": {
+    "gain_height": 0.8224076281287247,
+    "occupy_high": 0.7184466019417476,
+    "exposed_approach": 0.8024096385542169,
+    "open_flank": 0.8317880794701987,
+    "hold_choke": 0.767962308598351,
+    "break_contact": 0.9429280397022333
+   },
+   "confusion": [
+    [
+     345,
+     9,
+     5,
+     3,
+     16,
+     22
+    ],
+    [
+     39,
+     259,
+     63,
+     14,
+     22,
+     2
+    ],
+    [
+     4,
+     33,
+     333,
+     0,
+     30,
+     0
+    ],
+    [
+     18,
+     7,
+     7,
+     314,
+     53,
+     1
+    ],
+    [
+     15,
+     13,
+     22,
+     24,
+     326,
+     1
+    ],
+    [
+     18,
+     1,
+     0,
+     0,
+     1,
+     380
+    ]
+   ],
+   "n": 2400,
+   "weights_sha256": "4fdfa7395650b956a3b5382b3c9ef67d44b9348f7e8bf2a948390aeb9f188710"
+  },
+  "X4_lr3e-5_s1": {
+   "diverged": false,
+   "diverged_at": null,
+   "epochs_completed": 10,
+   "stopped_early": true,
+   "epochs": {
+    "1": {
+     "macro_f1": 0.35598327816349484,
+     "per_class_f1": {
+      "gain_height": 0.36,
+      "occupy_high": 0.32081911262798635,
+      "exposed_approach": 0.4325767690253672,
+      "open_flank": 0.44178454842219805,
+      "hold_choke": 0.08256880733944955,
+      "break_contact": 0.49815043156596794
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr3e-5_s1/scores/epoch_1.jsonl"
+    },
+    "2": {
+     "macro_f1": 0.5942845071481663,
+     "per_class_f1": {
+      "gain_height": 0.5525672371638142,
+      "occupy_high": 0.5770392749244713,
+      "exposed_approach": 0.6498516320474778,
+      "open_flank": 0.5956907477820025,
+      "hold_choke": 0.32831325301204817,
+      "break_contact": 0.8622448979591837
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr3e-5_s1/scores/epoch_2.jsonl"
+    },
+    "3": {
+     "macro_f1": 0.7217604667873002,
+     "per_class_f1": {
+      "gain_height": 0.686046511627907,
+      "occupy_high": 0.6576980568011959,
+      "exposed_approach": 0.7738359201773836,
+      "open_flank": 0.7031082529474812,
+      "hold_choke": 0.6084656084656085,
+      "break_contact": 0.9014084507042254
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr3e-5_s1/scores/epoch_3.jsonl"
+    },
+    "4": {
+     "macro_f1": 0.7855767112822861,
+     "per_class_f1": {
+      "gain_height": 0.7931873479318735,
+      "occupy_high": 0.7191977077363897,
+      "exposed_approach": 0.7846481876332623,
+      "open_flank": 0.7994791666666666,
+      "hold_choke": 0.6871657754010695,
+      "break_contact": 0.9297820823244553
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr3e-5_s1/scores/epoch_4.jsonl"
+    },
+    "5": {
+     "macro_f1": 0.8091878032474878,
+     "per_class_f1": {
+      "gain_height": 0.8043184885290149,
+      "occupy_high": 0.7536617842876165,
+      "exposed_approach": 0.8257575757575758,
+      "open_flank": 0.8104886769964244,
+      "hold_choke": 0.7238542890716804,
+      "break_contact": 0.937046004842615
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr3e-5_s1/scores/epoch_5.jsonl"
+    },
+    "6": {
+     "macro_f1": 0.7954098831699891,
+     "per_class_f1": {
+      "gain_height": 0.8109339407744874,
+      "occupy_high": 0.7094972067039106,
+      "exposed_approach": 0.8168674698795181,
+      "open_flank": 0.7986030267753201,
+      "hold_choke": 0.6927374301675978,
+      "break_contact": 0.9438202247191011
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr3e-5_s1/scores/epoch_6.jsonl"
+    },
+    "7": {
+     "macro_f1": 0.8183777784700106,
+     "per_class_f1": {
+      "gain_height": 0.8316831683168316,
+      "occupy_high": 0.7493036211699164,
+      "exposed_approach": 0.8255959849435383,
+      "open_flank": 0.8193069306930693,
+      "hold_choke": 0.7473309608540926,
+      "break_contact": 0.937046004842615
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr3e-5_s1/scores/epoch_7.jsonl"
+    },
+    "8": {
+     "macro_f1": 0.8070226573850278,
+     "per_class_f1": {
+      "gain_height": 0.8165680473372781,
+      "occupy_high": 0.7416666666666667,
+      "exposed_approach": 0.8181818181818182,
+      "open_flank": 0.7976047904191617,
+      "hold_choke": 0.7168037602820212,
+      "break_contact": 0.951310861423221
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr3e-5_s1/scores/epoch_8.jsonl"
+    },
+    "9": {
+     "macro_f1": 0.797722551002614,
+     "per_class_f1": {
+      "gain_height": 0.8219832735961768,
+      "occupy_high": 0.7113095238095238,
+      "exposed_approach": 0.7842170160295932,
+      "open_flank": 0.7995079950799509,
+      "hold_choke": 0.7249417249417249,
+      "break_contact": 0.9443757725587144
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr3e-5_s1/scores/epoch_9.jsonl"
+    },
+    "10": {
+     "macro_f1": 0.8125994964719983,
+     "per_class_f1": {
+      "gain_height": 0.8329466357308585,
+      "occupy_high": 0.7503486750348675,
+      "exposed_approach": 0.8252788104089219,
+      "open_flank": 0.7966305655836342,
+      "hold_choke": 0.7196969696969697,
+      "break_contact": 0.9506953223767383
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr3e-5_s1/scores/epoch_10.jsonl"
+    }
+   },
+   "selected_epoch": 7,
+   "validation_macro_f1": 0.8183777784700106,
+   "per_class_f1": {
+    "gain_height": 0.8316831683168316,
+    "occupy_high": 0.7493036211699164,
+    "exposed_approach": 0.8255959849435383,
+    "open_flank": 0.8193069306930693,
+    "hold_choke": 0.7473309608540926,
+    "break_contact": 0.937046004842615
+   },
+   "confusion": [
+    [
+     336,
+     3,
+     2,
+     8,
+     18,
+     33
+    ],
+    [
+     29,
+     269,
+     37,
+     32,
+     27,
+     5
+    ],
+    [
+     4,
+     31,
+     329,
+     1,
+     35,
+     0
+    ],
+    [
+     11,
+     4,
+     6,
+     331,
+     47,
+     1
+    ],
+    [
+     15,
+     12,
+     23,
+     36,
+     315,
+     0
+    ],
+    [
+     13,
+     0,
+     0,
+     0,
+     0,
+     387
+    ]
+   ],
+   "n": 2400,
+   "weights_sha256": "69cc825266320b6635d7208ad5ad5c79bc6cf5fdac94eb6a9c0749b5da116ab4"
+  },
+  "X4_lr3e-5_s2": {
+   "diverged": false,
+   "diverged_at": null,
+   "epochs_completed": 9,
+   "stopped_early": true,
+   "epochs": {
+    "1": {
+     "macro_f1": 0.3499792329993139,
+     "per_class_f1": {
+      "gain_height": 0.5267665952890792,
+      "occupy_high": 0.44174135723431496,
+      "exposed_approach": 0.17987152034261242,
+      "open_flank": 0.28044280442804426,
+      "hold_choke": 0.10430839002267574,
+      "break_contact": 0.5667447306791569
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr3e-5_s2/scores/epoch_1.jsonl"
+    },
+    "2": {
+     "macro_f1": 0.6587758343288301,
+     "per_class_f1": {
+      "gain_height": 0.701123595505618,
+      "occupy_high": 0.5063694267515924,
+      "exposed_approach": 0.6770334928229665,
+      "open_flank": 0.6707616707616708,
+      "hold_choke": 0.5054413542926239,
+      "break_contact": 0.8919254658385093
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr3e-5_s2/scores/epoch_2.jsonl"
+    },
+    "3": {
+     "macro_f1": 0.6358921791807973,
+     "per_class_f1": {
+      "gain_height": 0.7708553326293559,
+      "occupy_high": 0.3607843137254902,
+      "exposed_approach": 0.6995708154506438,
+      "open_flank": 0.6886171213546566,
+      "hold_choke": 0.3504424778761062,
+      "break_contact": 0.9450830140485313
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr3e-5_s2/scores/epoch_3.jsonl"
+    },
+    "4": {
+     "macro_f1": 0.7782483421119125,
+     "per_class_f1": {
+      "gain_height": 0.8192219679633868,
+      "occupy_high": 0.655436447166922,
+      "exposed_approach": 0.7549019607843137,
+      "open_flank": 0.7747035573122529,
+      "hold_choke": 0.7158590308370044,
+      "break_contact": 0.9493670886075949
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr3e-5_s2/scores/epoch_4.jsonl"
+    },
+    "5": {
+     "macro_f1": 0.7725882097252179,
+     "per_class_f1": {
+      "gain_height": 0.8450057405281286,
+      "occupy_high": 0.7250308261405672,
+      "exposed_approach": 0.6591639871382636,
+      "open_flank": 0.7653631284916201,
+      "hold_choke": 0.6978131212723658,
+      "break_contact": 0.9431524547803618
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr3e-5_s2/scores/epoch_5.jsonl"
+    },
+    "6": {
+     "macro_f1": 0.8245538648660614,
+     "per_class_f1": {
+      "gain_height": 0.8672985781990521,
+      "occupy_high": 0.7425,
+      "exposed_approach": 0.8329048843187661,
+      "open_flank": 0.8,
+      "hold_choke": 0.7475490196078431,
+      "break_contact": 0.9570707070707071
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr3e-5_s2/scores/epoch_6.jsonl"
+    },
+    "7": {
+     "macro_f1": 0.8145704629509644,
+     "per_class_f1": {
+      "gain_height": 0.8457008244994111,
+      "occupy_high": 0.7432432432432432,
+      "exposed_approach": 0.8173913043478261,
+      "open_flank": 0.8106151990349819,
+      "hold_choke": 0.7303225806451613,
+      "break_contact": 0.940149625935162
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr3e-5_s2/scores/epoch_7.jsonl"
+    },
+    "8": {
+     "macro_f1": 0.8169962373218252,
+     "per_class_f1": {
+      "gain_height": 0.8626974483596598,
+      "occupy_high": 0.7386934673366834,
+      "exposed_approach": 0.7984496124031008,
+      "open_flank": 0.8137755102040817,
+      "hold_choke": 0.7389162561576355,
+      "break_contact": 0.9494451294697904
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr3e-5_s2/scores/epoch_8.jsonl"
+    },
+    "9": {
+     "macro_f1": 0.8192563552974962,
+     "per_class_f1": {
+      "gain_height": 0.8621553884711779,
+      "occupy_high": 0.743225806451613,
+      "exposed_approach": 0.8192457737321196,
+      "open_flank": 0.8020176544766708,
+      "hold_choke": 0.7417840375586855,
+      "break_contact": 0.947109471094711
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr3e-5_s2/scores/epoch_9.jsonl"
+    }
+   },
+   "selected_epoch": 6,
+   "validation_macro_f1": 0.8245538648660614,
+   "per_class_f1": {
+    "gain_height": 0.8672985781990521,
+    "occupy_high": 0.7425,
+    "exposed_approach": 0.8329048843187661,
+    "open_flank": 0.8,
+    "hold_choke": 0.7475490196078431,
+    "break_contact": 0.9570707070707071
+   },
+   "confusion": [
+    [
+     366,
+     7,
+     4,
+     3,
+     11,
+     9
+    ],
+    [
+     23,
+     297,
+     28,
+     31,
+     16,
+     4
+    ],
+    [
+     6,
+     52,
+     324,
+     1,
+     17,
+     0
+    ],
+    [
+     9,
+     11,
+     6,
+     308,
+     66,
+     0
+    ],
+    [
+     19,
+     34,
+     16,
+     27,
+     305,
+     0
+    ],
+    [
+     21,
+     0,
+     0,
+     0,
+     0,
+     379
+    ]
+   ],
+   "n": 2400,
+   "weights_sha256": "e03d65a576140dc925694960d21fb83e8fe76b2cb6593feb58192146908dfaf5"
+  },
+  "X4_lr1e-4_s0": {
+   "diverged": false,
+   "diverged_at": null,
+   "epochs_completed": 15,
+   "stopped_early": false,
+   "epochs": {
+    "1": {
+     "macro_f1": 0.5995682598251106,
+     "per_class_f1": {
+      "gain_height": 0.45161290322580644,
+      "occupy_high": 0.5542406311637081,
+      "exposed_approach": 0.5261627906976745,
+      "open_flank": 0.6695906432748538,
+      "hold_choke": 0.5887850467289719,
+      "break_contact": 0.8070175438596491
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s0/scores/epoch_1.jsonl"
+    },
+    "2": {
+     "macro_f1": 0.6870161250822493,
+     "per_class_f1": {
+      "gain_height": 0.6961583236321304,
+      "occupy_high": 0.4983164983164983,
+      "exposed_approach": 0.6775,
+      "open_flank": 0.7054263565891473,
+      "hold_choke": 0.6541666666666667,
+      "break_contact": 0.8905289052890529
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s0/scores/epoch_2.jsonl"
+    },
+    "3": {
+     "macro_f1": 0.7265491311693265,
+     "per_class_f1": {
+      "gain_height": 0.7698209718670077,
+      "occupy_high": 0.4883303411131059,
+      "exposed_approach": 0.740395809080326,
+      "open_flank": 0.7566137566137566,
+      "hold_choke": 0.6885572139303483,
+      "break_contact": 0.915576694411415
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s0/scores/epoch_3.jsonl"
+    },
+    "4": {
+     "macro_f1": 0.7532608093690093,
+     "per_class_f1": {
+      "gain_height": 0.772972972972973,
+      "occupy_high": 0.6549707602339181,
+      "exposed_approach": 0.7359550561797753,
+      "open_flank": 0.7590221187427241,
+      "hold_choke": 0.6771037181996086,
+      "break_contact": 0.9195402298850575
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s0/scores/epoch_4.jsonl"
+    },
+    "5": {
+     "macro_f1": 0.7824681131730373,
+     "per_class_f1": {
+      "gain_height": 0.7769985974754559,
+      "occupy_high": 0.7429245283018868,
+      "exposed_approach": 0.7713920817369093,
+      "open_flank": 0.7670454545454546,
+      "hold_choke": 0.7144456886898096,
+      "break_contact": 0.9220023282887078
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s0/scores/epoch_5.jsonl"
+    },
+    "6": {
+     "macro_f1": 0.7478050887719198,
+     "per_class_f1": {
+      "gain_height": 0.75177304964539,
+      "occupy_high": 0.7021857923497268,
+      "exposed_approach": 0.7755610972568578,
+      "open_flank": 0.7745535714285714,
+      "hold_choke": 0.5705229793977813,
+      "break_contact": 0.9122340425531915
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s0/scores/epoch_6.jsonl"
+    },
+    "7": {
+     "macro_f1": 0.8097909349230333,
+     "per_class_f1": {
+      "gain_height": 0.8352941176470589,
+      "occupy_high": 0.726027397260274,
+      "exposed_approach": 0.8099378881987578,
+      "open_flank": 0.8036890645586298,
+      "hold_choke": 0.7326968973747017,
+      "break_contact": 0.9511002444987775
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s0/scores/epoch_7.jsonl"
+    },
+    "8": {
+     "macro_f1": 0.808133634056611,
+     "per_class_f1": {
+      "gain_height": 0.825,
+      "occupy_high": 0.7362637362637363,
+      "exposed_approach": 0.813810110974106,
+      "open_flank": 0.8085676037483266,
+      "hold_choke": 0.7287735849056604,
+      "break_contact": 0.9363867684478372
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s0/scores/epoch_8.jsonl"
+    },
+    "9": {
+     "macro_f1": 0.8107044046791634,
+     "per_class_f1": {
+      "gain_height": 0.8343409915356711,
+      "occupy_high": 0.7319727891156462,
+      "exposed_approach": 0.7932816537467701,
+      "open_flank": 0.8122503328894807,
+      "hold_choke": 0.7391786903440621,
+      "break_contact": 0.9532019704433498
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s0/scores/epoch_9.jsonl"
+    },
+    "10": {
+     "macro_f1": 0.822068395924302,
+     "per_class_f1": {
+      "gain_height": 0.8530805687203792,
+      "occupy_high": 0.7324749642346209,
+      "exposed_approach": 0.8375,
+      "open_flank": 0.80970625798212,
+      "hold_choke": 0.744874715261959,
+      "break_contact": 0.9547738693467337
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s0/scores/epoch_10.jsonl"
+    },
+    "11": {
+     "macro_f1": 0.8217920897074548,
+     "per_class_f1": {
+      "gain_height": 0.8581997533908755,
+      "occupy_high": 0.7447368421052631,
+      "exposed_approach": 0.8247422680412371,
+      "open_flank": 0.8110709987966306,
+      "hold_choke": 0.7389162561576355,
+      "break_contact": 0.9530864197530864
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s0/scores/epoch_11.jsonl"
+    },
+    "12": {
+     "macro_f1": 0.8137814343260469,
+     "per_class_f1": {
+      "gain_height": 0.8557336621454994,
+      "occupy_high": 0.7186629526462396,
+      "exposed_approach": 0.8210262828535669,
+      "open_flank": 0.7942332896461337,
+      "hold_choke": 0.7339246119733924,
+      "break_contact": 0.9591078066914498
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s0/scores/epoch_12.jsonl"
+    },
+    "13": {
+     "macro_f1": 0.8228722797123805,
+     "per_class_f1": {
+      "gain_height": 0.8533007334963325,
+      "occupy_high": 0.7429340511440108,
+      "exposed_approach": 0.8293897882938979,
+      "open_flank": 0.8155844155844156,
+      "hold_choke": 0.7391812865497076,
+      "break_contact": 0.9568434032059187
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s0/scores/epoch_13.jsonl"
+    },
+    "14": {
+     "macro_f1": 0.8247741007264868,
+     "per_class_f1": {
+      "gain_height": 0.8536585365853658,
+      "occupy_high": 0.7398373983739838,
+      "exposed_approach": 0.8316831683168316,
+      "open_flank": 0.8186528497409327,
+      "hold_choke": 0.7456037514654161,
+      "break_contact": 0.9592088998763906
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s0/scores/epoch_14.jsonl"
+    },
+    "15": {
+     "macro_f1": 0.8252013686215948,
+     "per_class_f1": {
+      "gain_height": 0.8547008547008547,
+      "occupy_high": 0.7415426251691475,
+      "exposed_approach": 0.8316831683168316,
+      "open_flank": 0.8175937904269082,
+      "hold_choke": 0.7464788732394366,
+      "break_contact": 0.9592088998763906
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s0/scores/epoch_15.jsonl"
+    }
+   },
+   "selected_epoch": 15,
+   "validation_macro_f1": 0.8252013686215948,
+   "per_class_f1": {
+    "gain_height": 0.8547008547008547,
+    "occupy_high": 0.7415426251691475,
+    "exposed_approach": 0.8316831683168316,
+    "open_flank": 0.8175937904269082,
+    "hold_choke": 0.7464788732394366,
+    "break_contact": 0.9592088998763906
+   },
+   "confusion": [
+    [
+     350,
+     10,
+     7,
+     7,
+     15,
+     11
+    ],
+    [
+     27,
+     274,
+     37,
+     23,
+     32,
+     6
+    ],
+    [
+     3,
+     27,
+     336,
+     0,
+     34,
+     0
+    ],
+    [
+     12,
+     12,
+     7,
+     316,
+     52,
+     1
+    ],
+    [
+     15,
+     17,
+     21,
+     27,
+     318,
+     3
+    ],
+    [
+     12,
+     0,
+     0,
+     0,
+     0,
+     388
+    ]
+   ],
+   "n": 2400,
+   "weights_sha256": "ba1e111033cf58844439f7e6693fb6fa5d8ba164cd6bfef1f4a6339a0e82336f"
+  },
+  "X4_lr1e-4_s1": {
+   "diverged": false,
+   "diverged_at": null,
+   "epochs_completed": 13,
+   "stopped_early": true,
+   "epochs": {
+    "1": {
+     "macro_f1": 0.5012244948914751,
+     "per_class_f1": {
+      "gain_height": 0.5726872246696035,
+      "occupy_high": 0.3522504892367906,
+      "exposed_approach": 0.5867393278837421,
+      "open_flank": 0.5549949545913219,
+      "hold_choke": 0.10772833723653395,
+      "break_contact": 0.8329466357308585
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s1/scores/epoch_1.jsonl"
+    },
+    "2": {
+     "macro_f1": 0.6997248396134843,
+     "per_class_f1": {
+      "gain_height": 0.6630552546045504,
+      "occupy_high": 0.6181277860326895,
+      "exposed_approach": 0.7283653846153846,
+      "open_flank": 0.736318407960199,
+      "hold_choke": 0.5575589459084604,
+      "break_contact": 0.8949232585596222
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s1/scores/epoch_2.jsonl"
+    },
+    "3": {
+     "macro_f1": 0.7155424205422692,
+     "per_class_f1": {
+      "gain_height": 0.652241112828439,
+      "occupy_high": 0.6843575418994413,
+      "exposed_approach": 0.7194805194805195,
+      "open_flank": 0.7166882276843467,
+      "hold_choke": 0.6673553719008265,
+      "break_contact": 0.8531317494600432
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s1/scores/epoch_3.jsonl"
+    },
+    "4": {
+     "macro_f1": 0.7671745314950105,
+     "per_class_f1": {
+      "gain_height": 0.7411764705882353,
+      "occupy_high": 0.7154471544715447,
+      "exposed_approach": 0.7806060606060606,
+      "open_flank": 0.7333333333333333,
+      "hold_choke": 0.7092198581560284,
+      "break_contact": 0.9232643118148599
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s1/scores/epoch_4.jsonl"
+    },
+    "5": {
+     "macro_f1": 0.7600315356096305,
+     "per_class_f1": {
+      "gain_height": 0.7871485943775101,
+      "occupy_high": 0.701195219123506,
+      "exposed_approach": 0.7675378266850069,
+      "open_flank": 0.7422680412371134,
+      "hold_choke": 0.6478209658421673,
+      "break_contact": 0.9142185663924794
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s1/scores/epoch_5.jsonl"
+    },
+    "6": {
+     "macro_f1": 0.7706382492619227,
+     "per_class_f1": {
+      "gain_height": 0.8259212198221093,
+      "occupy_high": 0.6855600539811066,
+      "exposed_approach": 0.776158940397351,
+      "open_flank": 0.7343915343915344,
+      "hold_choke": 0.6604774535809018,
+      "break_contact": 0.941320293398533
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s1/scores/epoch_6.jsonl"
+    },
+    "7": {
+     "macro_f1": 0.804007321741904,
+     "per_class_f1": {
+      "gain_height": 0.8433451118963486,
+      "occupy_high": 0.7160493827160493,
+      "exposed_approach": 0.7994858611825193,
+      "open_flank": 0.7888040712468194,
+      "hold_choke": 0.713953488372093,
+      "break_contact": 0.9624060150375939
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s1/scores/epoch_7.jsonl"
+    },
+    "8": {
+     "macro_f1": 0.7816604818031463,
+     "per_class_f1": {
+      "gain_height": 0.8104265402843602,
+      "occupy_high": 0.6832641770401107,
+      "exposed_approach": 0.7760778859527121,
+      "open_flank": 0.7592137592137592,
+      "hold_choke": 0.7207009857612268,
+      "break_contact": 0.940279542566709
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s1/scores/epoch_8.jsonl"
+    },
+    "9": {
+     "macro_f1": 0.8098021271151178,
+     "per_class_f1": {
+      "gain_height": 0.8282051282051283,
+      "occupy_high": 0.7356020942408377,
+      "exposed_approach": 0.823086574654956,
+      "open_flank": 0.7878048780487805,
+      "hold_choke": 0.7240143369175627,
+      "break_contact": 0.9600997506234414
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s1/scores/epoch_9.jsonl"
+    },
+    "10": {
+     "macro_f1": 0.8101127719953697,
+     "per_class_f1": {
+      "gain_height": 0.8473372781065088,
+      "occupy_high": 0.7493188010899182,
+      "exposed_approach": 0.8113440197287299,
+      "open_flank": 0.8,
+      "hold_choke": 0.6935687263556116,
+      "break_contact": 0.9591078066914498
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s1/scores/epoch_10.jsonl"
+    },
+    "11": {
+     "macro_f1": 0.8059271567442484,
+     "per_class_f1": {
+      "gain_height": 0.833939393939394,
+      "occupy_high": 0.717032967032967,
+      "exposed_approach": 0.7949367088607595,
+      "open_flank": 0.8062015503875969,
+      "hold_choke": 0.7274774774774775,
+      "break_contact": 0.9559748427672956
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s1/scores/epoch_11.jsonl"
+    },
+    "12": {
+     "macro_f1": 0.8025030963434369,
+     "per_class_f1": {
+      "gain_height": 0.8367103694874851,
+      "occupy_high": 0.7160493827160493,
+      "exposed_approach": 0.80545229244114,
+      "open_flank": 0.7945205479452054,
+      "hold_choke": 0.7101449275362319,
+      "break_contact": 0.9521410579345088
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s1/scores/epoch_12.jsonl"
+    },
+    "13": {
+     "macro_f1": 0.8065130131843956,
+     "per_class_f1": {
+      "gain_height": 0.8441247002398081,
+      "occupy_high": 0.7160493827160493,
+      "exposed_approach": 0.8120300751879699,
+      "open_flank": 0.8040201005025126,
+      "hold_choke": 0.7131050767414404,
+      "break_contact": 0.949748743718593
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s1/scores/epoch_13.jsonl"
+    }
+   },
+   "selected_epoch": 10,
+   "validation_macro_f1": 0.8101127719953697,
+   "per_class_f1": {
+    "gain_height": 0.8473372781065088,
+    "occupy_high": 0.7493188010899182,
+    "exposed_approach": 0.8113440197287299,
+    "open_flank": 0.8,
+    "hold_choke": 0.6935687263556116,
+    "break_contact": 0.9591078066914498
+   },
+   "confusion": [
+    [
+     358,
+     7,
+     6,
+     8,
+     9,
+     12
+    ],
+    [
+     25,
+     275,
+     34,
+     33,
+     25,
+     7
+    ],
+    [
+     9,
+     26,
+     329,
+     0,
+     36,
+     0
+    ],
+    [
+     14,
+     9,
+     5,
+     324,
+     47,
+     1
+    ],
+    [
+     27,
+     18,
+     37,
+     44,
+     275,
+     0
+    ],
+    [
+     12,
+     0,
+     0,
+     1,
+     0,
+     387
+    ]
+   ],
+   "n": 2400,
+   "weights_sha256": "4d5eaff834268c3402e9dfe59209409ab28fe31b25e69d12f3909e6235bf3f6b"
+  },
+  "X4_lr1e-4_s2": {
+   "diverged": false,
+   "diverged_at": null,
+   "epochs_completed": 12,
+   "stopped_early": true,
+   "epochs": {
+    "1": {
+     "macro_f1": 0.5065240001056529,
+     "per_class_f1": {
+      "gain_height": 0.4803804994054697,
+      "occupy_high": 0.5248618784530387,
+      "exposed_approach": 0.44,
+      "open_flank": 0.3879003558718861,
+      "hold_choke": 0.4025641025641026,
+      "break_contact": 0.80343716433942
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s2/scores/epoch_1.jsonl"
+    },
+    "2": {
+     "macro_f1": 0.6565336968364539,
+     "per_class_f1": {
+      "gain_height": 0.5356037151702786,
+      "occupy_high": 0.6244604316546762,
+      "exposed_approach": 0.7224157955865272,
+      "open_flank": 0.6801909307875895,
+      "hold_choke": 0.5447852760736196,
+      "break_contact": 0.8317460317460318
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s2/scores/epoch_2.jsonl"
+    },
+    "3": {
+     "macro_f1": 0.7014640216143917,
+     "per_class_f1": {
+      "gain_height": 0.7191011235955056,
+      "occupy_high": 0.6059654631083202,
+      "exposed_approach": 0.7687150837988826,
+      "open_flank": 0.7089151450053706,
+      "hold_choke": 0.4885245901639344,
+      "break_contact": 0.9175627240143369
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s2/scores/epoch_3.jsonl"
+    },
+    "4": {
+     "macro_f1": 0.7516777539807079,
+     "per_class_f1": {
+      "gain_height": 0.7457240592930444,
+      "occupy_high": 0.6563467492260062,
+      "exposed_approach": 0.7781731909845789,
+      "open_flank": 0.7024673439767779,
+      "hold_choke": 0.7242105263157895,
+      "break_contact": 0.9031446540880503
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s2/scores/epoch_4.jsonl"
+    },
+    "5": {
+     "macro_f1": 0.7624812451968576,
+     "per_class_f1": {
+      "gain_height": 0.7772277227722773,
+      "occupy_high": 0.6666666666666666,
+      "exposed_approach": 0.7833537331701347,
+      "open_flank": 0.710334788937409,
+      "hold_choke": 0.7011866235167206,
+      "break_contact": 0.9361179361179361
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s2/scores/epoch_5.jsonl"
+    },
+    "6": {
+     "macro_f1": 0.772099864166459,
+     "per_class_f1": {
+      "gain_height": 0.801452784503632,
+      "occupy_high": 0.6542324246771879,
+      "exposed_approach": 0.7789001122334456,
+      "open_flank": 0.7630208333333334,
+      "hold_choke": 0.707808564231738,
+      "break_contact": 0.9271844660194175
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s2/scores/epoch_6.jsonl"
+    },
+    "7": {
+     "macro_f1": 0.7807553960445599,
+     "per_class_f1": {
+      "gain_height": 0.8118586088939567,
+      "occupy_high": 0.6433990895295902,
+      "exposed_approach": 0.7876712328767124,
+      "open_flank": 0.7907573812580231,
+      "hold_choke": 0.7144592952612394,
+      "break_contact": 0.9363867684478372
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s2/scores/epoch_7.jsonl"
+    },
+    "8": {
+     "macro_f1": 0.7950360199259153,
+     "per_class_f1": {
+      "gain_height": 0.8367103694874851,
+      "occupy_high": 0.6932952924393724,
+      "exposed_approach": 0.8092909535452323,
+      "open_flank": 0.7789473684210526,
+      "hold_choke": 0.697084917617237,
+      "break_contact": 0.9548872180451128
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s2/scores/epoch_8.jsonl"
+    },
+    "9": {
+     "macro_f1": 0.8048449103841345,
+     "per_class_f1": {
+      "gain_height": 0.8316831683168316,
+      "occupy_high": 0.6954022988505747,
+      "exposed_approach": 0.8333333333333334,
+      "open_flank": 0.7793548387096774,
+      "hold_choke": 0.7423167848699763,
+      "break_contact": 0.9469790382244143
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s2/scores/epoch_9.jsonl"
+    },
+    "10": {
+     "macro_f1": 0.8027668910926057,
+     "per_class_f1": {
+      "gain_height": 0.8287841191066998,
+      "occupy_high": 0.720626631853786,
+      "exposed_approach": 0.8068459657701712,
+      "open_flank": 0.7769028871391076,
+      "hold_choke": 0.7296340023612751,
+      "break_contact": 0.9538077403245943
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s2/scores/epoch_10.jsonl"
+    },
+    "11": {
+     "macro_f1": 0.7980125916444804,
+     "per_class_f1": {
+      "gain_height": 0.8321167883211679,
+      "occupy_high": 0.7144827586206897,
+      "exposed_approach": 0.8162762022194822,
+      "open_flank": 0.774818401937046,
+      "hold_choke": 0.7022332506203474,
+      "break_contact": 0.9481481481481482
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s2/scores/epoch_11.jsonl"
+    },
+    "12": {
+     "macro_f1": 0.8000886155307901,
+     "per_class_f1": {
+      "gain_height": 0.8329238329238329,
+      "occupy_high": 0.7154929577464789,
+      "exposed_approach": 0.8058608058608059,
+      "open_flank": 0.7870967741935484,
+      "hold_choke": 0.7110091743119266,
+      "break_contact": 0.9481481481481482
+     },
+     "source": "runs/round3/X4/x4_train_01/jobs/X4_lr1e-4_s2/scores/epoch_12.jsonl"
+    }
+   },
+   "selected_epoch": 9,
+   "validation_macro_f1": 0.8048449103841345,
+   "per_class_f1": {
+    "gain_height": 0.8316831683168316,
+    "occupy_high": 0.6954022988505747,
+    "exposed_approach": 0.8333333333333334,
+    "open_flank": 0.7793548387096774,
+    "hold_choke": 0.7423167848699763,
+    "break_contact": 0.9469790382244143
+   },
+   "confusion": [
+    [
+     336,
+     2,
+     4,
+     15,
+     27,
+     16
+    ],
+    [
+     26,
+     242,
+     65,
+     37,
+     24,
+     5
+    ],
+    [
+     5,
+     19,
+     360,
+     0,
+     15,
+     1
+    ],
+    [
+     11,
+     14,
+     7,
+     302,
+     65,
+     1
+    ],
+    [
+     14,
+     20,
+     28,
+     21,
+     314,
+     4
+    ],
+    [
+     16,
+     0,
+     0,
+     0,
+     0,
+     384
+    ]
+   ],
+   "n": 2400,
+   "weights_sha256": "e36558f509164b068700c4b21f1c7c975f07038ef05c13e0b041f49b2cfb5706"
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "registered_before_test_opened": true,
+ "test_results_at_registration": 0,
+ "files": {
+  "runs/round3/supplement/supplement_v1_addendum3.md": "1cd68804c64e604efdbd0837bd2fdef14228c1577ce5391af9389b2d70f5664e",
+  "runs/round3/authorizations/round3_test_stage.yaml": "7ecb9ee8d0cd2642f44ea48da8a4032cb44a2c71ecd8c489e7815251420ec46b",
+  "runs/round3/supplement/supplement_v1_addendum2.md": "744dc5f52e4bd32f75a9f221cbbd9ec815f8b51eaf9805b76685e7a8e317f75d",
+  "runs/round3/supplement/SHA256_addendum2.json": "8dc7463c3376a3e923898a0c0adde8c747deb53b119fd961a9789e571d8623ca",
+  "runs/round3/supplement/supplement_v1.md": "9c16cea3b2cff47d4fe6235dfd5c8b37d68a218d999979b442bcdb68e477211b",
+  "runs/round3/supplement/SHA256.json": "17159dc64d16ce530dd913a2598c6d760d7916c52ba9267005e992fa3c0f0c18",
+  "runs/round3/supplement/supplement_v1_addendum1.md": "87e3136e0c19b015c6f5c2da8753df3d224ecc14452cb19f7411fa26f87da2ae",
+  "runs/round3/supplement/SHA256_addendum1.json": "1bc27e775b4d7202f164ff7ab5e020940452d35e16ff9ebd6982a8658cc9c4ed",
+  "runs/round3/supplement/amendment_A2.md": "59f63d916c82d6b82cc9d46b0e700a037abd87354aecb98f15a7aadd8e02b799",
+  "runs/round3/supplement/SHA256_amendment_A2.json": "5a872902b44e9bf75915b0ccfeb4036347c0d1e7dc6816a37355b7db0e82ff03",
+  "runs/round3/prereg/round3_prereg.yaml": "d68b94153aa1077470d8de7979c27ddba8e74589fe9edd6b0f862a5e5581b191",
+  "runs/round3/prereg/SHA256.json": "c1243396fbfce81396a374292538166b87ef6cc7f3b48a8c5a643e2bb567dc40",
+  "runs/round3/selection/selection_v1.json": "f2d3a4a33fdef1e0ab9c0c095f2666ee05c9147df69b538916ec21ee98f97af6",
+  "runs/round3/selection/SHA256.json": "148c888ccb587045a6895f46ac59a6ede3b8c96164696c5f4cf0f70b831d8494",
+  "runs/round3/R3-04/results.json": "6b235229467282ffd27c92a6dd8bb9a0c2317484b0c8d19e5d81e3766f3c3d06"
+ }
+}

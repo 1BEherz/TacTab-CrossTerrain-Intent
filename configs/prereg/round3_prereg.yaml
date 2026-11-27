@@ -1,0 +1,129 @@
+version: round3_FROZEN_v1
+frozen_at: '2026-10-30T21:03+08:00 (ASUS server clock)'
+authority:
+  - runs/round3_planning/authorizations/round3_prereg_draft.yaml
+  - runs/round3/authorizations/round3_R3_00_freeze.yaml
+draft: runs/round3_planning/round3_prereg_DRAFT.md
+feature_spec: runs/round3/prereg/feature_spec_v1.md
+s1_split: runs/round3/prereg/s1_split.json
+model_results_seen_before_freeze: none
+labels: [gain_height, occupy_high, exposed_approach, open_flank, hold_choke, break_contact]
+
+data:
+  root: data/intent/sc2_terrain_function_v2_20261030
+  sha256_manifest: reports/sc2_terrain_function_v2_20261030/collection/sha256_manifest.json
+  split:
+    train: [CeruleanFallLE, 16-BitLE, BloodBoilLE, KingsCoveLE, AcolyteLE, AcidPlantLE, "TurboCruise'84LE", BelShirVestigeLE, AbyssalReefLE, CatalystLE]
+    validation: [YearZeroLE, AutomatonLE]
+    test: [FractureLE, OdysseyLE, RedshiftLE]
+  expected_tanks: {train: 11823, validation: 2400, test: 3537}
+  failures: 80 retained spawn-match failures, excluded from training and evaluation and listed in every report; 3 ramp arenas with no episodes reported as missing
+  sample_unit: one red tank of one episode; sample_id <map>/<seed>/<k>
+  cluster_unit: episode
+
+conditions:
+  primary: {observation: full, window: 16, tanks: all}
+  secondary:
+    S4: {observation: natural, window: 16, tanks: all}
+    S5: {observation: full, window: 8, tanks: all}
+    S6: {observation: full, window: 16, tanks: unambiguous, note: "evaluation subset of the primary models, no retraining"}
+
+arms:
+  A1_llm_nocot:
+    model: Qwen/Qwen2.5-7B-Instruct
+    revision: a09a35458c702b33eeacc393d103063234e8bc28
+    adapter: new LoRA per run, never a Round 2 / 2.1 adapter
+    lora: {rank: 16, alpha: 32, dropout: 0.05, target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]}
+    training: {learning_rate: 1.0e-4, schedule: cosine, warmup_ratio: 0.03, effective_batch: 16, max_epochs: 3, max_seq_len: 1920, precision: bf16, assistant_only_loss: true, target: label string}
+    checkpoints: end of each epoch (3 candidates)
+    decision: label scoring (feature_spec_v1 section 5); no free generation
+    runs: "conditions [primary, S4, S5] x seeds [0, 1, 2] = 9"
+    hardware: ASUS GPU0 / GPU1 only
+  A2_lr:
+    features: feature_spec_v1 LR encoding, StandardScaler fit on train
+    estimator: LogisticRegression(lbfgs, multinomial, max_iter 2000)
+    grid: {C: [0.01, 0.1, 1.0, 10.0]}
+    seeds: deterministic; one fit reported for seeds 0, 1, 2
+  A3_mlp:
+    features: feature_spec_v1 MLP encoding, StandardScaler fit on train
+    estimator: MLPClassifier(relu, adam, alpha 1e-4, learning_rate_init 1e-3, batch_size 64)
+    grid: {hidden_layer_sizes: [[64], [128, 64]]}
+    epochs: up to 200, epoch chosen by validation macro-F1, patience 20 (Round 1 rule)
+    seeds: [0, 1, 2]
+  A4_gru:
+    features: feature_spec_v1 GRU encoding, per-channel standardisation fit on train
+    grid: {hidden: [32, 64, 128]}
+    optimiser: Adam lr 1e-3, batch 128, dropout 0.1
+    epochs: up to 100, epoch chosen by validation macro-F1, patience 10
+    seeds: [0, 1, 2]
+  A5_visibility_only: {condition: S4 only, features: T seen bits + never_seen, estimator: A2 with the same grid}
+  A6_prior: {rule: predict the most frequent train label; also report the uniform-random expectation}
+  A7_llm_zero_shot: {model: "same base model and revision as A1, no adapter", prompt: feature_spec_v1 with definitions, decision: label scoring, condition: primary}
+
+selection:
+  partition: validation maps only
+  metric: macro-F1
+  rule: each arm, seed and condition independently picks its grid point / epoch / checkpoint by validation macro-F1; ties go to the earlier grid point or epoch
+  best_small_model: among A2-A4, the arm with the highest validation macro-F1 averaged over seeds (primary condition)
+  best_arm: among A1-A4, same rule
+  selection_file_before_test: required; written and committed before any test file is opened
+
+primary:
+  P1:
+    question: cross-map generalisation
+    metric: macro-F1 per test map per seed, primary condition, best_arm
+    pass: macro-F1 >= 0.60 on every test map and every seed
+    also_report: every arm; validation-to-test drop; Round 2.1 comparison descriptive only (different data and labels)
+  P2:
+    question: LLM versus small models
+    estimand: macro-F1(A1) - macro-F1(best_small_model), three test maps pooled, macro-F1 averaged over seeds
+    ci: 95% percentile bootstrap, 10000 resamples of episodes stratified by test map, bootstrap seed 20261031
+    readings:
+      llm_better: CI lower bound > 0
+      equivalent: whole CI within [-0.03, +0.03]
+      small_better: CI upper bound < 0
+      inconclusive: otherwise
+    claim_rule: unless llm_better, no claim that the LLM recognises intents more accurately; all four readings are reported as valid outcomes
+
+secondary:
+  label: secondary / exploratory, no multiplicity correction, never promoted to a primary claim
+  S1_few_shot_adaptation:
+    condition: primary
+    split: s1_split.json (arena ids only; adaptation pool vs evaluation pool)
+    k_episodes: [0, 8, 32, 128]
+    subsets_per_k: 3
+    sampling: adaptation-pool episodes sorted by seed; random.Random(20261031 + 1000*map_index + 10*k + j).sample(pool, min(k, len(pool))) for subset j
+    start_model: each arm's selected seed-0 model
+    recipes:
+      A1: continue LoRA training from the selected adapter on the k-shot tanks only, 5 epochs, lr 5.0e-5 constant, effective batch min(8, n)
+      A2: refit with the selected C on train plus k-shot tanks, each k-shot tank weighted n_train / (3 * n_kshot)
+      A3: continue from the selected weights (warm start) on the k-shot tanks only, 20 epochs
+      A4: continue from the selected weights on the k-shot tanks only, 20 epochs, Adam lr 1e-4, batch min(32, n)
+    no_selection: no new-map data is used to choose anything
+    metric: macro-F1 on evaluation-pool tanks, mean over subsets, per map
+    comparison: gain(k) = F1(k) - F1(0); A1 gain minus best_small_model gain at k = 32, bootstrap CI over evaluation-pool episodes
+  S2_explanation_check:
+    model: A1 base model and revision, no adapter
+    input: the A1 prompt plus the A1 (seed 0, primary) predicted label; asks for at most 3 claims
+    output_schema: JSON list of claims {channel, frame} with value, or {channel, frame_start, frame_end} with change; channel is one of the feature_spec_v1 channel names
+    decoding: greedy, schema-constrained JSON, max_new_tokens 256
+    sample: 300 tanks per test map and 300 validation tanks, random.Random(20261031) over sorted sample_ids
+    check: a claim is correct when its channel and frames exist and its value or change matches the input table within 0.15
+    metrics: claim accuracy; share of explanations with every claim correct; share of explanations that are invalid or empty
+  S3_zero_shot: {arm: A7, report: test and validation macro-F1 against A6}
+  S4_natural_view: {arms: [A1, A2, A3, A4, A5], report: each arm minus A5 with bootstrap CI}
+  S5_early_window: {arms: [A1, A2, A3, A4], window: 8}
+  S6_unambiguous: {report: P1 and P2 recomputed on unambiguous tanks}
+
+reporting:
+  per_run: confusion matrix, per-class F1, macro-F1, every prediction with its sample_id (and the six scores for A1 / A7)
+  seeds: mean and every seed
+
+test_access_gate:
+  - this file, feature_spec_v1.md and s1_split.json frozen with SHA-256 (runs/round3/prereg/SHA256.json)
+  - feature extraction implemented test-first and frozen
+  - every arm selected on validation maps, selection file committed
+  - test files checked against the collection SHA-256 manifest before reading
+
+stop_rules: 2026-10-26 rule - stop on a data size or split mismatch, a leakage hit, a checksum change or a failed self-test assertion
+hardware: ASUS GPU0 / GPU1 only for the LLM (never GPU3); small models on the local machine

@@ -1,0 +1,16 @@
+{
+ "registered_before_runs": true,
+ "exploratory": true,
+ "post_hoc": "designed after the test results (8248256) and the X1 / X2 results (9fb1bd7)",
+ "files": {
+  "runs/round3/supplement/supplement_v1_addendum5.md": "6f0f3a6c03bbb46d44170aaf5f9256e08b8c4b23a8da6b9198280914a5b1a527",
+  "runs/round3/authorizations/round3_supplement_v1_addendum5.yaml": "66022f1c4de5804fd523c872c30cff6aae81f28196c390b4e087fbbef575c2fb",
+  "runs/round3/supplement/SHA256_addendum4.json": "39f9decb8935234b252d3c6826e63d146263aad300a9484b96bcc7c3c8ae155d",
+  "runs/round3/prereg/round3_prereg.yaml": "d68b94153aa1077470d8de7979c27ddba8e74589fe9edd6b0f862a5e5581b191",
+  "runs/round3/prereg/SHA256.json": "c1243396fbfce81396a374292538166b87ef6cc7f3b48a8c5a643e2bb567dc40",
+  "runs/round3/selection/selection_v1.json": "f2d3a4a33fdef1e0ab9c0c095f2666ee05c9147df69b538916ec21ee98f97af6",
+  "runs/round3/selection/selection_x1_scale.json": "364e579b9c92635c034214c7550bbe20dc7d346c0032050fcacab587adc9c8f3",
+  "runs/round3/R3-05/test_results.json": "e04619eb0e6b51da3d90b5138d2bca0787d21c722355250f97390e182acf1031",
+  "runs/round3/X1/x_results.json": "c92110a6641517c8c2f49367233371623bce71b4a449aac78aeef6ad7010c7e5"
+ }
+}

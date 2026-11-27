@@ -1,0 +1,14 @@
+{
+ "registered_before_runs": true,
+ "exploratory": true,
+ "post_hoc": "designed after the X3 results (a3b90a8)",
+ "files": {
+  "runs/round3/supplement/supplement_v1_addendum6.md": "f027992e4ffbb467c99c16b21a801e82a5b368a8215aac6dde5c0b55aa71bf72",
+  "runs/round3/authorizations/round3_supplement_v1_addendum6.yaml": "92d684a9bd41f6d075355043719491cb0369ebd0b8c12c15585c8838086af882",
+  "runs/round3/supplement/SHA256_addendum5.json": "bf5f86dfb0d3fec2acb0b19029ade662e489a2aa1a7b35928ba2b18e936e36ac",
+  "runs/round3/selection/selection_x3_scratch.json": "c1c760002e8177989af31a0c76e98a8f3342100554af152c3f2aacf55545102d",
+  "runs/round3/X3/x3_results.json": "2672b2eee14673a711582964d2ad88f749cea50c12cd76c4f137b248993f854a",
+  "runs/round3/R3-05/test_results.json": "e04619eb0e6b51da3d90b5138d2bca0787d21c722355250f97390e182acf1031",
+  "runs/round3/selection/selection_v1.json": "f2d3a4a33fdef1e0ab9c0c095f2666ee05c9147df69b538916ec21ee98f97af6"
+ }
+}

@@ -1,0 +1,657 @@
+{
+ "version": "selection_x2_early_v2",
+ "exploratory": true,
+ "post_hoc": "designed after the test results (8248256)",
+ "registration": "runs/round3/supplement/supplement_v1_addendum4.md",
+ "time": "2026-11-03T04:42:53.672692+00:00",
+ "code_commit": "e74cbd67423754b77e8d3fad4ed6ddc6c144a069",
+ "host": "dell",
+ "run_dir": "runs/round3/X2/x2_train_01",
+ "files_checked": 113,
+ "files_sha256": "aa35baedbb268ed2d8ee59cd4b2201d3a927b51b418ac85617907ff0386546fe",
+ "rule": "per run, the epoch with the highest validation macro-F1, ties to the earlier epoch (selection_v1 rule)",
+ "test_scores_seen": false,
+ "runs": {
+  "X2_T2_s0": {
+   "selected_epoch": 3,
+   "validation_macro_f1": 0.634484572306897,
+   "per_class_f1": {
+    "gain_height": 0.6898148148148148,
+    "occupy_high": 0.6583333333333333,
+    "exposed_approach": 0.6228373702422145,
+    "open_flank": 0.6351648351648351,
+    "hold_choke": 0.32066115702479336,
+    "break_contact": 0.8800959232613909
+   },
+   "confusion": [
+    [
+     298,
+     4,
+     33,
+     20,
+     3,
+     42
+    ],
+    [
+     24,
+     237,
+     71,
+     31,
+     27,
+     9
+    ],
+    [
+     39,
+     31,
+     270,
+     31,
+     27,
+     2
+    ],
+    [
+     43,
+     7,
+     8,
+     289,
+     48,
+     5
+    ],
+    [
+     46,
+     41,
+     85,
+     123,
+     97,
+     9
+    ],
+    [
+     14,
+     1,
+     0,
+     16,
+     2,
+     367
+    ]
+   ],
+   "n": 2400,
+   "epochs": {
+    "1": {
+     "macro_f1": 0.5707635378606203,
+     "per_class_f1": {
+      "gain_height": 0.5767878077373975,
+      "occupy_high": 0.5611285266457681,
+      "exposed_approach": 0.6036131774707758,
+      "open_flank": 0.5053763440860215,
+      "hold_choke": 0.3412698412698413,
+      "break_contact": 0.836405529953917
+     },
+     "source": "runs/round3/X2/x2_train_01/jobs/X2_T2_s0/scores/epoch_1.jsonl"
+    },
+    "2": {
+     "macro_f1": 0.6112416875507137,
+     "per_class_f1": {
+      "gain_height": 0.6471204188481675,
+      "occupy_high": 0.6200873362445415,
+      "exposed_approach": 0.601010101010101,
+      "open_flank": 0.6094316807738815,
+      "hold_choke": 0.324812030075188,
+      "break_contact": 0.8649885583524027
+     },
+     "source": "runs/round3/X2/x2_train_01/jobs/X2_T2_s0/scores/epoch_2.jsonl"
+    },
+    "3": {
+     "macro_f1": 0.634484572306897,
+     "per_class_f1": {
+      "gain_height": 0.6898148148148148,
+      "occupy_high": 0.6583333333333333,
+      "exposed_approach": 0.6228373702422145,
+      "open_flank": 0.6351648351648351,
+      "hold_choke": 0.32066115702479336,
+      "break_contact": 0.8800959232613909
+     },
+     "source": "runs/round3/X2/x2_train_01/jobs/X2_T2_s0/scores/epoch_3.jsonl"
+    }
+   },
+   "adapter_sha256": {
+    "adapter_config.json": "b46bf77a678fa15c853914a8dec290fa48e88e91e4c73534f2b811cd436a07c6",
+    "adapter_model.safetensors": "c0c490ef90f3909bf7196d1b11ebd1bf94ab371389520de682739f4f01a011d4"
+   },
+   "adapter_dir": "/home/user/redblue_round3_llm_20261031/x2_train_01/jobs/X2_T2_s0/train/epoch_3/adapter"
+  },
+  "X2_T2_s1": {
+   "selected_epoch": 3,
+   "validation_macro_f1": 0.6278141466771064,
+   "per_class_f1": {
+    "gain_height": 0.6810933940774487,
+    "occupy_high": 0.6583679114799447,
+    "exposed_approach": 0.6330275229357798,
+    "open_flank": 0.6227678571428571,
+    "hold_choke": 0.3038397328881469,
+    "break_contact": 0.8677884615384616
+   },
+   "confusion": [
+    [
+     299,
+     4,
+     34,
+     18,
+     5,
+     40
+    ],
+    [
+     26,
+     238,
+     63,
+     44,
+     22,
+     6
+    ],
+    [
+     37,
+     25,
+     276,
+     28,
+     33,
+     1
+    ],
+    [
+     46,
+     8,
+     10,
+     279,
+     45,
+     12
+    ],
+    [
+     49,
+     45,
+     89,
+     115,
+     91,
+     12
+    ],
+    [
+     21,
+     4,
+     0,
+     12,
+     2,
+     361
+    ]
+   ],
+   "n": 2400,
+   "epochs": {
+    "1": {
+     "macro_f1": 0.5411155244867413,
+     "per_class_f1": {
+      "gain_height": 0.5955786736020806,
+      "occupy_high": 0.5305466237942122,
+      "exposed_approach": 0.6074950690335306,
+      "open_flank": 0.584070796460177,
+      "hold_choke": 0.10021786492374728,
+      "break_contact": 0.8287841191066998
+     },
+     "source": "runs/round3/X2/x2_train_01/jobs/X2_T2_s1/scores/epoch_1.jsonl"
+    },
+    "2": {
+     "macro_f1": 0.5950501094688964,
+     "per_class_f1": {
+      "gain_height": 0.6464891041162227,
+      "occupy_high": 0.5659777424483307,
+      "exposed_approach": 0.6311300639658849,
+      "open_flank": 0.5934065934065934,
+      "hold_choke": 0.29310344827586204,
+      "break_contact": 0.8401937046004843
+     },
+     "source": "runs/round3/X2/x2_train_01/jobs/X2_T2_s1/scores/epoch_2.jsonl"
+    },
+    "3": {
+     "macro_f1": 0.6278141466771064,
+     "per_class_f1": {
+      "gain_height": 0.6810933940774487,
+      "occupy_high": 0.6583679114799447,
+      "exposed_approach": 0.6330275229357798,
+      "open_flank": 0.6227678571428571,
+      "hold_choke": 0.3038397328881469,
+      "break_contact": 0.8677884615384616
+     },
+     "source": "runs/round3/X2/x2_train_01/jobs/X2_T2_s1/scores/epoch_3.jsonl"
+    }
+   },
+   "adapter_sha256": {
+    "adapter_config.json": "ba07cf9887e7566ecbbc667bec0f828de06474e3d1272eeaaf07badaac9902d3",
+    "adapter_model.safetensors": "7b97f6c1ea9dc93585d5d5ba1e9162a0daeed65f1190e0da88b5a643a1591671"
+   },
+   "adapter_dir": "/home/user/redblue_round3_llm_20261031/x2_train_01/jobs/X2_T2_s1/train/epoch_3/adapter"
+  },
+  "X2_T2_s2": {
+   "selected_epoch": 3,
+   "validation_macro_f1": 0.62040604854867,
+   "per_class_f1": {
+    "gain_height": 0.6913294797687861,
+    "occupy_high": 0.6630434782608695,
+    "exposed_approach": 0.6341463414634146,
+    "open_flank": 0.6138392857142857,
+    "hold_choke": 0.26800670016750416,
+    "break_contact": 0.8520710059171598
+   },
+   "confusion": [
+    [
+     299,
+     4,
+     29,
+     13,
+     7,
+     48
+    ],
+    [
+     27,
+     244,
+     56,
+     34,
+     30,
+     8
+    ],
+    [
+     33,
+     33,
+     273,
+     27,
+     31,
+     3
+    ],
+    [
+     45,
+     9,
+     12,
+     275,
+     46,
+     13
+    ],
+    [
+     40,
+     46,
+     91,
+     131,
+     80,
+     13
+    ],
+    [
+     21,
+     1,
+     0,
+     16,
+     2,
+     360
+    ]
+   ],
+   "n": 2400,
+   "epochs": {
+    "1": {
+     "macro_f1": 0.5171413688508525,
+     "per_class_f1": {
+      "gain_height": 0.4983922829581994,
+      "occupy_high": 0.6109785202863962,
+      "exposed_approach": 0.5305514157973175,
+      "open_flank": 0.49259757738896365,
+      "hold_choke": 0.15767634854771784,
+      "break_contact": 0.8126520681265207
+     },
+     "source": "runs/round3/X2/x2_train_01/jobs/X2_T2_s2/scores/epoch_1.jsonl"
+    },
+    "2": {
+     "macro_f1": 0.5905189375087745,
+     "per_class_f1": {
+      "gain_height": 0.64,
+      "occupy_high": 0.6131386861313869,
+      "exposed_approach": 0.6451612903225806,
+      "open_flank": 0.6211180124223602,
+      "hold_choke": 0.1732283464566929,
+      "break_contact": 0.8504672897196262
+     },
+     "source": "runs/round3/X2/x2_train_01/jobs/X2_T2_s2/scores/epoch_2.jsonl"
+    },
+    "3": {
+     "macro_f1": 0.62040604854867,
+     "per_class_f1": {
+      "gain_height": 0.6913294797687861,
+      "occupy_high": 0.6630434782608695,
+      "exposed_approach": 0.6341463414634146,
+      "open_flank": 0.6138392857142857,
+      "hold_choke": 0.26800670016750416,
+      "break_contact": 0.8520710059171598
+     },
+     "source": "runs/round3/X2/x2_train_01/jobs/X2_T2_s2/scores/epoch_3.jsonl"
+    }
+   },
+   "adapter_sha256": {
+    "adapter_config.json": "3d8386c62dc0af9af9a54fec520a3432f735beb003c1e9915e473d1c57ec9ce6",
+    "adapter_model.safetensors": "e083acfead6f5629b6fe730e6693f1c6fc62dc02cd5292ea5ad6fcc418da5b52"
+   },
+   "adapter_dir": "/home/user/redblue_round3_llm_20261031/x2_train_01/jobs/X2_T2_s2/train/epoch_3/adapter"
+  },
+  "X2_T4_s0": {
+   "selected_epoch": 3,
+   "validation_macro_f1": 0.6934151292748824,
+   "per_class_f1": {
+    "gain_height": 0.7544483985765125,
+    "occupy_high": 0.7133058984910837,
+    "exposed_approach": 0.6525139664804469,
+    "open_flank": 0.7426556991774383,
+    "hold_choke": 0.37003058103975534,
+    "break_contact": 0.927536231884058
+   },
+   "confusion": [
+    [
+     318,
+     2,
+     29,
+     8,
+     8,
+     35
+    ],
+    [
+     34,
+     260,
+     72,
+     11,
+     19,
+     3
+    ],
+    [
+     24,
+     25,
+     292,
+     3,
+     56,
+     0
+    ],
+    [
+     24,
+     4,
+     6,
+     316,
+     47,
+     3
+    ],
+    [
+     32,
+     39,
+     96,
+     110,
+     121,
+     3
+    ],
+    [
+     11,
+     0,
+     0,
+     3,
+     2,
+     384
+    ]
+   ],
+   "n": 2400,
+   "epochs": {
+    "1": {
+     "macro_f1": 0.6604107979231109,
+     "per_class_f1": {
+      "gain_height": 0.694021101992966,
+      "occupy_high": 0.6895705521472393,
+      "exposed_approach": 0.6765039727582293,
+      "open_flank": 0.625,
+      "hold_choke": 0.3743016759776536,
+      "break_contact": 0.9030674846625767
+     },
+     "source": "runs/round3/X2/x2_train_01/jobs/X2_T4_s0/scores/epoch_1.jsonl"
+    },
+    "2": {
+     "macro_f1": 0.691763570775128,
+     "per_class_f1": {
+      "gain_height": 0.7424425634824667,
+      "occupy_high": 0.6940509915014165,
+      "exposed_approach": 0.6589327146171694,
+      "open_flank": 0.7321212121212122,
+      "hold_choke": 0.4037940379403794,
+      "break_contact": 0.9192399049881235
+     },
+     "source": "runs/round3/X2/x2_train_01/jobs/X2_T4_s0/scores/epoch_2.jsonl"
+    },
+    "3": {
+     "macro_f1": 0.6934151292748824,
+     "per_class_f1": {
+      "gain_height": 0.7544483985765125,
+      "occupy_high": 0.7133058984910837,
+      "exposed_approach": 0.6525139664804469,
+      "open_flank": 0.7426556991774383,
+      "hold_choke": 0.37003058103975534,
+      "break_contact": 0.927536231884058
+     },
+     "source": "runs/round3/X2/x2_train_01/jobs/X2_T4_s0/scores/epoch_3.jsonl"
+    }
+   },
+   "adapter_sha256": {
+    "adapter_config.json": "b7b1b183bce1adf3f3203afb93138cb363ce00eb87082afd079abc7147047ecf",
+    "adapter_model.safetensors": "5922e33bb9ef42f36fd7aaba8b096db4362296e62b562c2144b1f6f164a7704b"
+   },
+   "adapter_dir": "/home/user/redblue_round3_llm_20261031/x2_train_01/jobs/X2_T4_s0/train/epoch_3/adapter"
+  },
+  "X2_T4_s1": {
+   "selected_epoch": 3,
+   "validation_macro_f1": 0.6888941090558475,
+   "per_class_f1": {
+    "gain_height": 0.7511848341232228,
+    "occupy_high": 0.7123655913978495,
+    "exposed_approach": 0.6473988439306358,
+    "open_flank": 0.711864406779661,
+    "hold_choke": 0.3856115107913669,
+    "break_contact": 0.9249394673123487
+   },
+   "confusion": [
+    [
+     317,
+     4,
+     26,
+     10,
+     9,
+     34
+    ],
+    [
+     28,
+     265,
+     63,
+     16,
+     24,
+     3
+    ],
+    [
+     26,
+     26,
+     280,
+     3,
+     65,
+     0
+    ],
+    [
+     31,
+     4,
+     7,
+     294,
+     60,
+     4
+    ],
+    [
+     30,
+     45,
+     89,
+     100,
+     134,
+     3
+    ],
+    [
+     12,
+     1,
+     0,
+     3,
+     2,
+     382
+    ]
+   ],
+   "n": 2400,
+   "epochs": {
+    "1": {
+     "macro_f1": 0.6137480344378815,
+     "per_class_f1": {
+      "gain_height": 0.6270928462709284,
+      "occupy_high": 0.6120058565153733,
+      "exposed_approach": 0.6390977443609023,
+      "open_flank": 0.6839481555333998,
+      "hold_choke": 0.23119266055045873,
+      "break_contact": 0.8891509433962265
+     },
+     "source": "runs/round3/X2/x2_train_01/jobs/X2_T4_s1/scores/epoch_1.jsonl"
+    },
+    "2": {
+     "macro_f1": 0.668901569921268,
+     "per_class_f1": {
+      "gain_height": 0.730195177956372,
+      "occupy_high": 0.6804979253112033,
+      "exposed_approach": 0.6492622020431328,
+      "open_flank": 0.71412680756396,
+      "hold_choke": 0.33223684210526316,
+      "break_contact": 0.9070904645476773
+     },
+     "source": "runs/round3/X2/x2_train_01/jobs/X2_T4_s1/scores/epoch_2.jsonl"
+    },
+    "3": {
+     "macro_f1": 0.6888941090558475,
+     "per_class_f1": {
+      "gain_height": 0.7511848341232228,
+      "occupy_high": 0.7123655913978495,
+      "exposed_approach": 0.6473988439306358,
+      "open_flank": 0.711864406779661,
+      "hold_choke": 0.3856115107913669,
+      "break_contact": 0.9249394673123487
+     },
+     "source": "runs/round3/X2/x2_train_01/jobs/X2_T4_s1/scores/epoch_3.jsonl"
+    }
+   },
+   "adapter_sha256": {
+    "adapter_config.json": "e43a21b9a5e5c4c860a43f5f3c5ec0c771e4ca7e295174dfecdd49fcc6873a7d",
+    "adapter_model.safetensors": "41986417ec4da753d5c3c0e067a2b625ffa6cd95a0e3d54236361d080467ee4f"
+   },
+   "adapter_dir": "/home/user/redblue_round3_llm_20261031/x2_train_01/jobs/X2_T4_s1/train/epoch_3/adapter"
+  },
+  "X2_T4_s2": {
+   "selected_epoch": 3,
+   "validation_macro_f1": 0.6831124642857671,
+   "per_class_f1": {
+    "gain_height": 0.7437425506555423,
+    "occupy_high": 0.7066666666666667,
+    "exposed_approach": 0.651270207852194,
+    "open_flank": 0.7183770883054893,
+    "hold_choke": 0.3590504451038576,
+    "break_contact": 0.9195678271308524
+   },
+   "confusion": [
+    [
+     312,
+     2,
+     26,
+     10,
+     14,
+     36
+    ],
+    [
+     29,
+     265,
+     58,
+     15,
+     27,
+     5
+    ],
+    [
+     27,
+     33,
+     282,
+     5,
+     53,
+     0
+    ],
+    [
+     25,
+     5,
+     9,
+     301,
+     56,
+     4
+    ],
+    [
+     37,
+     44,
+     91,
+     103,
+     121,
+     5
+    ],
+    [
+     9,
+     2,
+     0,
+     4,
+     2,
+     383
+    ]
+   ],
+   "n": 2400,
+   "epochs": {
+    "1": {
+     "macro_f1": 0.6089460676971673,
+     "per_class_f1": {
+      "gain_height": 0.6228571428571429,
+      "occupy_high": 0.6608478802992519,
+      "exposed_approach": 0.6272617611580217,
+      "open_flank": 0.5486725663716814,
+      "hold_choke": 0.3113964686998395,
+      "break_contact": 0.882640586797066
+     },
+     "source": "runs/round3/X2/x2_train_01/jobs/X2_T4_s2/scores/epoch_1.jsonl"
+    },
+    "2": {
+     "macro_f1": 0.6650270749443646,
+     "per_class_f1": {
+      "gain_height": 0.7128463476070529,
+      "occupy_high": 0.691114245416079,
+      "exposed_approach": 0.6570477247502775,
+      "open_flank": 0.7215447154471545,
+      "hold_choke": 0.296551724137931,
+      "break_contact": 0.9110576923076923
+     },
+     "source": "runs/round3/X2/x2_train_01/jobs/X2_T4_s2/scores/epoch_2.jsonl"
+    },
+    "3": {
+     "macro_f1": 0.6831124642857671,
+     "per_class_f1": {
+      "gain_height": 0.7437425506555423,
+      "occupy_high": 0.7066666666666667,
+      "exposed_approach": 0.651270207852194,
+      "open_flank": 0.7183770883054893,
+      "hold_choke": 0.3590504451038576,
+      "break_contact": 0.9195678271308524
+     },
+     "source": "runs/round3/X2/x2_train_01/jobs/X2_T4_s2/scores/epoch_3.jsonl"
+    }
+   },
+   "adapter_sha256": {
+    "adapter_config.json": "e57f695ce48575b9799babd2fe023c6e1958efaf61b23c7150d9a33eb3153d53",
+    "adapter_model.safetensors": "059c2e2975d670eb888e79f24f37b2fcba0fbf5a0cfdaeedc71ec308748824c5"
+   },
+   "adapter_dir": "/home/user/redblue_round3_llm_20261031/x2_train_01/jobs/X2_T4_s2/train/epoch_3/adapter"
+  }
+ },
+ "supersedes": {
+  "file": "runs/round3/selection/selection_x2_early.json",
+  "sha256": "697adda8c6759ff4e3786eb342d14cae37a27801f5c63132030f215947de2383",
+  "reason": "adapter_dir in v1 was rewritten by Git Bash to C:/Program Files/Git/home/...; epochs and scores unchanged; x2_test_01 stopped at the adapter check before any test prompt was scored"
+ }
+}

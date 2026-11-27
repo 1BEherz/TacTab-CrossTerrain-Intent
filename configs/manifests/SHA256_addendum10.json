@@ -1,0 +1,31 @@
+{
+ "registered_before_runs": true,
+ "exploratory": true,
+ "post_hoc": "designed after all Round 3 results including results_summary_v4.md (020c379) and the X6 results; before any X7 or X8 output was read",
+ "sources": {
+  "MambaSL paper (arXiv 2604.15174v3, ICLR 2026)": "7f15b6a50bf7bacddeea2b1bea784228f1406b50648208edb019f408932e65bd",
+  "TimeSliver paper (arXiv 2601.21289v2, ICLR 2026)": "dab29a94c33f488a5f2f13e7ac154e6f3ecaa96f3510ccb4b055bcd90ff60e41",
+  "state-spaces/mamba v2.2.4 mamba_ssm/ops/selective_scan_interface.py": "c79f4432536402fe4d6c1026ccf8d5fc0aaa62b790e9a622295aee14ac45dbcc",
+  "state-spaces/mamba v2.2.4 LICENSE": "760939b000194d04548ede6a857bbe735d1695d8422ec85955c8e2bd7f4b95c5"
+ },
+ "code_commits": {
+  "github.com/yoom618/MambaSL": "3b319dce2f03df0356301d2aa524bc7857518981",
+  "github.com/pandeyakash23/TimeSliver": "ab0a958f409142dc03f0e4c2ff3b7000ca27410b",
+  "github.com/state-spaces/mamba (tag v2.2.4)": "95d8aba8a8c75aedcaa6143713b11e745e7cd0d9"
+ },
+ "files": {
+  "runs/round3/supplement/supplement_v1_addendum10.md": "7b3550d24c87530ab47a752ceb768091db5c4b7a554e6e77f5b92ebab8695003",
+  "runs/round3/authorizations/round3_supplement_v1_addendum10.yaml": "091e8c6a3f615ab54a5b822f0ca9cebb9118f7b8dc75bfc33a61f2675b8256bd",
+  "runs/round3/supplement/supplement_v1_addendum9.md": "7786a686717faa9ca9100481dcbf3cb21a2dc68c8d1d533c1b966b08508d2c4a",
+  "runs/round3/supplement/SHA256_addendum9.json": "b140f69afedee6119d91cde03a4024bdd152f1c1fb68a0aa6b3e41feb2c87626",
+  "runs/round3/authorizations/round3_supplement_v1_addendum9.yaml": "6c6a6958d89e2272f600328196da0e0910dff25cfcc04a9deacca8431f7c7ceb",
+  "runs/round3/authorizations/round3_supplement_v1_addendum9_server.yaml": "d526de688a206ee614bbca67b03981b34e31e38c887f11e39dc3cdc5f877b6d4",
+  "runs/round3/X7/implementation_note.md": "8f7fea5476ce35ef0eee4ffb0d49858942121d77c4229c8b1639eda2401fa39e",
+  "runs/round3/X7/implementation_note_supplement1.md": "8805c76d502094ff3b2e74a2d60b290b3f5a77c59fc1b8170fbe10c355cc58ab",
+  "runs/round3/X7/implementation_note_supplement2.md": "6102ac9cab3002b616d2dcd4d5f58428e16000e7f6259c46e9aeeca7c78576be",
+  "runs/round3/X7/implementation_note_supplement3.md": "6d48d8718c0c12a51d413f83fc1e6dd7f1e88b4f966b9396169a89d1018c6f5b",
+  "runs/round3/results_summary_v4.md": "8a4948f0e3c8bd33c58aa23c9e133bff8ac87ef95c987b3b9dcf5dd7f94fb078",
+  "runs/round3/R3-05/test_results.json": "e04619eb0e6b51da3d90b5138d2bca0787d21c722355250f97390e182acf1031",
+  "runs/round3/selection/selection_v1.json": "f2d3a4a33fdef1e0ab9c0c095f2666ee05c9147df69b538916ec21ee98f97af6"
+ }
+}

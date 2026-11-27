@@ -1,0 +1,17 @@
+{
+ "registered_before_runs": true,
+ "exploratory": true,
+ "post_hoc": "designed after all Round 3 results including results_summary_v2.md (7cf6178, b6f8618)",
+ "files": {
+  "runs/round3/supplement/supplement_v1_addendum7.md": "8dc48221a5d376a8b13ae0a8c8dc3e85c05075c318f6e25f6d9610e08a1ee4eb",
+  "runs/round3/authorizations/round3_supplement_v1_addendum7.yaml": "9248d99134c32b49f784f48bd7ee7fb8ded0b4d290a99161eec46d90b11c1194",
+  "runs/round3/authorizations/round3_supplement_v1_addendum7_package.md": "8b0e646aa6fe27bef8d749146b3ac14eb1faf6f805e1c465035eaa3fe8d5fbba",
+  "runs/round3/supplement/SHA256_addendum6.json": "f5d571fba1ae49c1dc946b26e94d621564a495de4fc327ad31eb457a18b85af3",
+  "runs/round3/R3-05/test_results.json": "e04619eb0e6b51da3d90b5138d2bca0787d21c722355250f97390e182acf1031",
+  "runs/round3/selection/selection_v1.json": "f2d3a4a33fdef1e0ab9c0c095f2666ee05c9147df69b538916ec21ee98f97af6",
+  "runs/round3/X1/x_results.json": "c92110a6641517c8c2f49367233371623bce71b4a449aac78aeef6ad7010c7e5",
+  "runs/round3/X4/x4_results.json": "87f5d84be0d59e9c6a90cf750795ce89a997f359bc01deca7d7bf71f3d967d9b",
+  "runs/round3/results_summary_v2.md": "6739398f0c1e1959d8825c5e4638dcef38dd938bac423ee436cbeaa9897d45a2",
+  "runs/round3/reruns/SHA256.json": "93195b38ce514aa5450f9a232aad8fa0e2b94da5e918f187203eeac9a54efd48"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "registered_before_runs": true,
+ "exploratory": true,
+ "post_hoc": "designed after all Round 3 results including results_summary_v3.md (fbdd7c0)",
+ "papers_full_text_sha256": {
+  "PMC12015453 (Cao et al. 2025) JATS XML": "846ae21c29443a8ca42b581ef135974c7d30c26be266a2f2e094fc6d9779265f",
+  "PMC13568149 (Ma et al. 2026) JATS XML": "75983376884196363d4a58aa6c4ecb3a9f44e90d7f62a7b20bff426409ddb982"
+ },
+ "files": {
+  "runs/round3/supplement/supplement_v1_addendum8.md": "aa8d5851068fa522fffe1d1effa8cd1b4e7e469735c982cf7a357ce0045c6829",
+  "runs/round3/authorizations/round3_supplement_v1_addendum8.yaml": "7c0839d5f0c714c38f0b58302f8c1154d8a5d9e188c3ff667a67bc6a3abd6c9a",
+  "runs/round3/supplement/SHA256_addendum7.json": "abd549fcdfd3b0da8b992e5ea3d7ef8ddfb0ded78612b3c5facb2064c5bd5fde",
+  "runs/round3/supplement/SHA256_addendum7_results.json": "a286f0e07bcbc684c29cf357fd5d24e8b83201fe7a1cec9f3f7ea172713b254a",
+  "runs/round3/R3-05/test_results.json": "e04619eb0e6b51da3d90b5138d2bca0787d21c722355250f97390e182acf1031",
+  "runs/round3/selection/selection_v1.json": "f2d3a4a33fdef1e0ab9c0c095f2666ee05c9147df69b538916ec21ee98f97af6",
+  "runs/round3/selection/selection_x5.json": "33e6e1671edbcc23818984a0aa2896a84f795da5794715e1d9a7acb30d1211a5",
+  "runs/round3/X5/x5_results.json": "e56d469cf85c9de875c118a05933a49375e605c4eed36f97613a5a57824c1422",
+  "runs/round3/Y1/y1_results.json": "d608216c9c85f36f9f1ebfaa4c015dfe2cea7268a7d90db994b59c0bba15334b",
+  "runs/round3/results_summary_v3.md": "ed6d62ed1b533685c6aa558530fee420d8c8778b202d438602fab3fccece39bd"
+ }
+}

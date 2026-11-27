@@ -1,0 +1,135 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.5.1+cu124",
+  "n_warm": 10,
+  "n_meas": 100,
+  "split": "validation_full_T16",
+  "note": "LoRA adapters merged into base weights incur zero extra inference cost; LLMs timed with exact KV-cache 6-label log-likelihood scoring in bfloat16.",
+  "models": [
+    {
+      "name": "GRU (A4)",
+      "params": 20390,
+      "peak_gpu_mib": 16.46,
+      "batch1": {
+        "n": 100,
+        "mean_ms": 0.15161979710683227,
+        "median_ms": 0.0852324883453548,
+        "p95_ms": 0.09889198699966073,
+        "throughput_samples_per_s": 6595.444784135898
+      },
+      "batch64_ms_per_sample": 0.016642189075355418,
+      "gpu_before": {
+        "temp_c": 67,
+        "sm_mhz": 1935
+      },
+      "gpu_after": {
+        "temp_c": 67,
+        "sm_mhz": 1935
+      }
+    },
+    {
+      "name": "MIC-Net (IEEE TAES 2025)",
+      "params": 378150,
+      "peak_gpu_mib": 26.32,
+      "batch1": {
+        "n": 100,
+        "mean_ms": 0.2197605953551829,
+        "median_ms": 0.21587946685031056,
+        "p95_ms": 0.2516956767067313,
+        "throughput_samples_per_s": 4550.406310939291
+      },
+      "batch64_ms_per_sample": 0.00937803433771478,
+      "gpu_before": {
+        "temp_c": 67,
+        "sm_mhz": 1935
+      },
+      "gpu_after": {
+        "temp_c": 67,
+        "sm_mhz": 1935
+      }
+    },
+    {
+      "name": "MetaMLIR (CNN+DT+KNN+LR)",
+      "params": 388934,
+      "peak_gpu_mib": 10.76,
+      "batch1": {
+        "n": 100,
+        "mean_ms": 4.110365808010101,
+        "median_ms": 4.255069012288004,
+        "p95_ms": 4.832052066922188,
+        "throughput_samples_per_s": 243.2873487929575
+      },
+      "gpu_before": {
+        "temp_c": 67,
+        "sm_mhz": 1935
+      },
+      "gpu_after": {
+        "temp_c": 67,
+        "sm_mhz": 1935
+      }
+    },
+    {
+      "name": "TacTab-0.5B (Qwen2.5-0.5B, bf16)",
+      "params": 494032768,
+      "peak_gpu_mib": 1404.93,
+      "mean_prompt_tokens": 1115.71,
+      "batch1": {
+        "n": 100,
+        "mean_ms": 47.287253979593515,
+        "median_ms": 47.33556997962296,
+        "p95_ms": 48.128768685273826,
+        "throughput_samples_per_s": 21.14734766437364
+      },
+      "gpu_before": {
+        "temp_c": 66,
+        "sm_mhz": 1695
+      },
+      "gpu_after": {
+        "temp_c": 65,
+        "sm_mhz": 1695
+      }
+    },
+    {
+      "name": "TacTab-1.5B (Qwen2.5-1.5B, bf16)",
+      "params": 1543714304,
+      "peak_gpu_mib": 3522.94,
+      "mean_prompt_tokens": 1115.71,
+      "batch1": {
+        "n": 100,
+        "mean_ms": 97.05727277207188,
+        "median_ms": 96.79553151363507,
+        "p95_ms": 97.69961034180596,
+        "throughput_samples_per_s": 10.303194922325789
+      },
+      "gpu_before": {
+        "temp_c": 66,
+        "sm_mhz": 1770
+      },
+      "gpu_after": {
+        "temp_c": 68,
+        "sm_mhz": 1935
+      }
+    },
+    {
+      "name": "TacTab-7B (Qwen2.5-7B, bf16)",
+      "params": 7615616512,
+      "peak_gpu_mib": 15391.47,
+      "mean_prompt_tokens": 1115.71,
+      "batch1": {
+        "n": 100,
+        "mean_ms": 326.402129259659,
+        "median_ms": 325.79883094877005,
+        "p95_ms": 327.42288324516267,
+        "throughput_samples_per_s": 3.063705504214041
+      },
+      "gpu_before": {
+        "temp_c": 68,
+        "sm_mhz": 1935
+      },
+      "gpu_after": {
+        "temp_c": 68,
+        "sm_mhz": 1695
+      }
+    }
+  ]
+}

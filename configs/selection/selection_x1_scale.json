@@ -1,0 +1,652 @@
+{
+ "version": "selection_x1_scale",
+ "exploratory": true,
+ "post_hoc": "designed after the test results (8248256)",
+ "registration": "runs/round3/supplement/supplement_v1_addendum4.md",
+ "time": "2026-11-03T13:50:10.520162+00:00",
+ "code_commit": "a009ec353632a4f11ce3c0f3929c872282d1fca9",
+ "host": "asus",
+ "run_dir": "runs/round3/X1/x1_train_02",
+ "files_checked": 113,
+ "files_sha256": "d87b20943b41c0a8011fe4cbb1ce61c7ca0b372e354e3b19d432f1d9bab5186e",
+ "rule": "per run, the epoch with the highest validation macro-F1, ties to the earlier epoch (selection_v1 rule)",
+ "test_scores_seen": false,
+ "runs": {
+  "X1_0.5B_s0": {
+   "selected_epoch": 3,
+   "validation_macro_f1": 0.8711199022028399,
+   "per_class_f1": {
+    "gain_height": 0.909310761789601,
+    "occupy_high": 0.7621621621621621,
+    "exposed_approach": 0.8730723606168446,
+    "open_flank": 0.8753180661577609,
+    "hold_choke": 0.8118811881188119,
+    "break_contact": 0.9949748743718593
+   },
+   "confusion": [
+    [
+     376,
+     9,
+     3,
+     3,
+     9,
+     0
+    ],
+    [
+     30,
+     282,
+     56,
+     13,
+     18,
+     0
+    ],
+    [
+     0,
+     20,
+     368,
+     0,
+     12,
+     0
+    ],
+    [
+     5,
+     10,
+     1,
+     344,
+     40,
+     0
+    ],
+    [
+     12,
+     20,
+     15,
+     26,
+     328,
+     0
+    ],
+    [
+     4,
+     0,
+     0,
+     0,
+     0,
+     396
+    ]
+   ],
+   "n": 2400,
+   "epochs": {
+    "1": {
+     "macro_f1": 0.8244420690627995,
+     "per_class_f1": {
+      "gain_height": 0.8726042841037204,
+      "occupy_high": 0.6852085967130215,
+      "exposed_approach": 0.7700831024930748,
+      "open_flank": 0.8414481897627965,
+      "hold_choke": 0.7990196078431373,
+      "break_contact": 0.9782886334610472
+     },
+     "source": "runs/round3/X1/x1_train_02/jobs/X1_0.5B_s0/scores/epoch_1.jsonl"
+    },
+    "2": {
+     "macro_f1": 0.859578064825171,
+     "per_class_f1": {
+      "gain_height": 0.8888888888888888,
+      "occupy_high": 0.7661290322580645,
+      "exposed_approach": 0.8676470588235294,
+      "open_flank": 0.845108695652174,
+      "hold_choke": 0.8023529411764706,
+      "break_contact": 0.9873417721518988
+     },
+     "source": "runs/round3/X1/x1_train_02/jobs/X1_0.5B_s0/scores/epoch_2.jsonl"
+    },
+    "3": {
+     "macro_f1": 0.8711199022028399,
+     "per_class_f1": {
+      "gain_height": 0.909310761789601,
+      "occupy_high": 0.7621621621621621,
+      "exposed_approach": 0.8730723606168446,
+      "open_flank": 0.8753180661577609,
+      "hold_choke": 0.8118811881188119,
+      "break_contact": 0.9949748743718593
+     },
+     "source": "runs/round3/X1/x1_train_02/jobs/X1_0.5B_s0/scores/epoch_3.jsonl"
+    }
+   },
+   "adapter_sha256": {
+    "adapter_config.json": "af62e0bf072e80cadd4fbfb0c5c051eb977687a96b4e4d24b8980351a9297318",
+    "adapter_model.safetensors": "54237718709d3135358327cc333516fa425b2a1446e66aa399e3094e0d666bd9"
+   },
+   "adapter_dir": "/home/asus/intentcot_round3_x1/x1_train_02/jobs/X1_0.5B_s0/train/epoch_3/adapter"
+  },
+  "X1_0.5B_s1": {
+   "selected_epoch": 3,
+   "validation_macro_f1": 0.8713321569594507,
+   "per_class_f1": {
+    "gain_height": 0.9125748502994012,
+    "occupy_high": 0.7700534759358288,
+    "exposed_approach": 0.8743961352657005,
+    "open_flank": 0.8753180661577609,
+    "hold_choke": 0.8044554455445545,
+    "break_contact": 0.9911949685534591
+   },
+   "confusion": [
+    [
+     381,
+     5,
+     1,
+     3,
+     10,
+     0
+    ],
+    [
+     33,
+     288,
+     48,
+     10,
+     19,
+     1
+    ],
+    [
+     0,
+     24,
+     362,
+     0,
+     14,
+     0
+    ],
+    [
+     6,
+     11,
+     0,
+     344,
+     39,
+     0
+    ],
+    [
+     9,
+     21,
+     17,
+     29,
+     325,
+     0
+    ],
+    [
+     6,
+     0,
+     0,
+     0,
+     0,
+     394
+    ]
+   ],
+   "n": 2400,
+   "epochs": {
+    "1": {
+     "macro_f1": 0.8335444550449918,
+     "per_class_f1": {
+      "gain_height": 0.8766157461809636,
+      "occupy_high": 0.7324749642346209,
+      "exposed_approach": 0.8121827411167513,
+      "open_flank": 0.8318804483188045,
+      "hold_choke": 0.7763904653802497,
+      "break_contact": 0.9717223650385605
+     },
+     "source": "runs/round3/X1/x1_train_02/jobs/X1_0.5B_s1/scores/epoch_1.jsonl"
+    },
+    "2": {
+     "macro_f1": 0.8565311731008873,
+     "per_class_f1": {
+      "gain_height": 0.9069493521790342,
+      "occupy_high": 0.7194029850746269,
+      "exposed_approach": 0.8457269700332963,
+      "open_flank": 0.8802902055622733,
+      "hold_choke": 0.799475753604194,
+      "break_contact": 0.9873417721518988
+     },
+     "source": "runs/round3/X1/x1_train_02/jobs/X1_0.5B_s1/scores/epoch_2.jsonl"
+    },
+    "3": {
+     "macro_f1": 0.8713321569594507,
+     "per_class_f1": {
+      "gain_height": 0.9125748502994012,
+      "occupy_high": 0.7700534759358288,
+      "exposed_approach": 0.8743961352657005,
+      "open_flank": 0.8753180661577609,
+      "hold_choke": 0.8044554455445545,
+      "break_contact": 0.9911949685534591
+     },
+     "source": "runs/round3/X1/x1_train_02/jobs/X1_0.5B_s1/scores/epoch_3.jsonl"
+    }
+   },
+   "adapter_sha256": {
+    "adapter_config.json": "ee5251778084d2688e7507fa7d814b289d2b4c4670d07b7311733a49dc066ea6",
+    "adapter_model.safetensors": "7e5826cb86a92201dcc14274d16033a995eecc9d4eee45dc64e3254a95944b8a"
+   },
+   "adapter_dir": "/home/asus/intentcot_round3_x1/x1_train_02/jobs/X1_0.5B_s1/train/epoch_3/adapter"
+  },
+  "X1_0.5B_s2": {
+   "selected_epoch": 3,
+   "validation_macro_f1": 0.8742643605084571,
+   "per_class_f1": {
+    "gain_height": 0.9175627240143369,
+    "occupy_high": 0.7656033287101248,
+    "exposed_approach": 0.8636363636363636,
+    "open_flank": 0.882051282051282,
+    "hold_choke": 0.8293269230769231,
+    "break_contact": 0.9874055415617129
+   },
+   "confusion": [
+    [
+     384,
+     3,
+     1,
+     3,
+     9,
+     0
+    ],
+    [
+     27,
+     276,
+     60,
+     15,
+     19,
+     2
+    ],
+    [
+     0,
+     24,
+     361,
+     0,
+     15,
+     0
+    ],
+    [
+     5,
+     7,
+     1,
+     344,
+     43,
+     0
+    ],
+    [
+     13,
+     12,
+     13,
+     18,
+     345,
+     0
+    ],
+    [
+     8,
+     0,
+     0,
+     0,
+     0,
+     392
+    ]
+   ],
+   "n": 2400,
+   "epochs": {
+    "1": {
+     "macro_f1": 0.8079269864545978,
+     "per_class_f1": {
+      "gain_height": 0.862876254180602,
+      "occupy_high": 0.7515923566878981,
+      "exposed_approach": 0.8127853881278538,
+      "open_flank": 0.7439024390243902,
+      "hold_choke": 0.6992481203007519,
+      "break_contact": 0.9771573604060914
+     },
+     "source": "runs/round3/X1/x1_train_02/jobs/X1_0.5B_s2/scores/epoch_1.jsonl"
+    },
+    "2": {
+     "macro_f1": 0.8648846981502548,
+     "per_class_f1": {
+      "gain_height": 0.9075425790754258,
+      "occupy_high": 0.7549295774647887,
+      "exposed_approach": 0.8578199052132701,
+      "open_flank": 0.8745519713261649,
+      "hold_choke": 0.8045397225725095,
+      "break_contact": 0.9899244332493703
+     },
+     "source": "runs/round3/X1/x1_train_02/jobs/X1_0.5B_s2/scores/epoch_2.jsonl"
+    },
+    "3": {
+     "macro_f1": 0.8742643605084571,
+     "per_class_f1": {
+      "gain_height": 0.9175627240143369,
+      "occupy_high": 0.7656033287101248,
+      "exposed_approach": 0.8636363636363636,
+      "open_flank": 0.882051282051282,
+      "hold_choke": 0.8293269230769231,
+      "break_contact": 0.9874055415617129
+     },
+     "source": "runs/round3/X1/x1_train_02/jobs/X1_0.5B_s2/scores/epoch_3.jsonl"
+    }
+   },
+   "adapter_sha256": {
+    "adapter_config.json": "0ec04c7ebe0b4ca4236aafcf3ca2516d43938809871698ae675b45d3b01b15dd",
+    "adapter_model.safetensors": "de58f2c4695997aba8a02526f97c3168fe78c49808d7bf2f6df85876902a1349"
+   },
+   "adapter_dir": "/home/asus/intentcot_round3_x1/x1_train_02/jobs/X1_0.5B_s2/train/epoch_3/adapter"
+  },
+  "X1_1.5B_s0": {
+   "selected_epoch": 3,
+   "validation_macro_f1": 0.881639300082606,
+   "per_class_f1": {
+    "gain_height": 0.9236453201970444,
+    "occupy_high": 0.7841059602649006,
+    "exposed_approach": 0.8848920863309353,
+    "open_flank": 0.8883374689826302,
+    "hold_choke": 0.8212927756653993,
+    "break_contact": 0.9875621890547264
+   },
+   "confusion": [
+    [
+     375,
+     8,
+     3,
+     1,
+     7,
+     6
+    ],
+    [
+     22,
+     296,
+     51,
+     13,
+     16,
+     1
+    ],
+    [
+     0,
+     22,
+     369,
+     0,
+     9,
+     0
+    ],
+    [
+     4,
+     5,
+     1,
+     358,
+     32,
+     0
+    ],
+    [
+     8,
+     25,
+     10,
+     34,
+     324,
+     0
+    ],
+    [
+     3,
+     0,
+     0,
+     0,
+     0,
+     397
+    ]
+   ],
+   "n": 2400,
+   "epochs": {
+    "1": {
+     "macro_f1": 0.8547218057695402,
+     "per_class_f1": {
+      "gain_height": 0.9019138755980861,
+      "occupy_high": 0.7198838896952104,
+      "exposed_approach": 0.865,
+      "open_flank": 0.8436018957345972,
+      "hold_choke": 0.8194774346793349,
+      "break_contact": 0.9784537389100126
+     },
+     "source": "runs/round3/X1/x1_train_02/jobs/X1_1.5B_s0/scores/epoch_1.jsonl"
+    },
+    "2": {
+     "macro_f1": 0.8788932241749521,
+     "per_class_f1": {
+      "gain_height": 0.9212410501193318,
+      "occupy_high": 0.7870619946091644,
+      "exposed_approach": 0.875609756097561,
+      "open_flank": 0.8682170542635659,
+      "hold_choke": 0.827503015681544,
+      "break_contact": 0.9937264742785445
+     },
+     "source": "runs/round3/X1/x1_train_02/jobs/X1_1.5B_s0/scores/epoch_2.jsonl"
+    },
+    "3": {
+     "macro_f1": 0.881639300082606,
+     "per_class_f1": {
+      "gain_height": 0.9236453201970444,
+      "occupy_high": 0.7841059602649006,
+      "exposed_approach": 0.8848920863309353,
+      "open_flank": 0.8883374689826302,
+      "hold_choke": 0.8212927756653993,
+      "break_contact": 0.9875621890547264
+     },
+     "source": "runs/round3/X1/x1_train_02/jobs/X1_1.5B_s0/scores/epoch_3.jsonl"
+    }
+   },
+   "adapter_sha256": {
+    "adapter_config.json": "9ab0a93a86a140397a4778d13aa743e08d3a31aea8101a685f68f9c802d155cb",
+    "adapter_model.safetensors": "ba35b02162ad57d05f54af2f5194701d880097d808595b5643a19ff193f78cd1"
+   },
+   "adapter_dir": "/home/asus/intentcot_round3_x1/x1_train_02/jobs/X1_1.5B_s0/train/epoch_3/adapter"
+  },
+  "X1_1.5B_s1": {
+   "selected_epoch": 3,
+   "validation_macro_f1": 0.8775575416471594,
+   "per_class_f1": {
+    "gain_height": 0.910411622276029,
+    "occupy_high": 0.7786666666666666,
+    "exposed_approach": 0.8815628815628815,
+    "open_flank": 0.8819095477386935,
+    "hold_choke": 0.8277571251548946,
+    "break_contact": 0.9850374064837906
+   },
+   "confusion": [
+    [
+     376,
+     6,
+     2,
+     2,
+     9,
+     5
+    ],
+    [
+     27,
+     292,
+     45,
+     17,
+     16,
+     2
+    ],
+    [
+     3,
+     25,
+     361,
+     0,
+     11,
+     0
+    ],
+    [
+     5,
+     7,
+     1,
+     351,
+     36,
+     0
+    ],
+    [
+     10,
+     21,
+     10,
+     26,
+     334,
+     0
+    ],
+    [
+     5,
+     0,
+     0,
+     0,
+     0,
+     395
+    ]
+   ],
+   "n": 2400,
+   "epochs": {
+    "1": {
+     "macro_f1": 0.8605172764258944,
+     "per_class_f1": {
+      "gain_height": 0.8888888888888888,
+      "occupy_high": 0.7586206896551724,
+      "exposed_approach": 0.8696711327649208,
+      "open_flank": 0.8548812664907651,
+      "hold_choke": 0.8124253285543608,
+      "break_contact": 0.9786163522012579
+     },
+     "source": "runs/round3/X1/x1_train_02/jobs/X1_1.5B_s1/scores/epoch_1.jsonl"
+    },
+    "2": {
+     "macro_f1": 0.8687869606051161,
+     "per_class_f1": {
+      "gain_height": 0.9101654846335697,
+      "occupy_high": 0.7430249632892805,
+      "exposed_approach": 0.8642266824085005,
+      "open_flank": 0.8753056234718827,
+      "hold_choke": 0.8300492610837439,
+      "break_contact": 0.9899497487437185
+     },
+     "source": "runs/round3/X1/x1_train_02/jobs/X1_1.5B_s1/scores/epoch_2.jsonl"
+    },
+    "3": {
+     "macro_f1": 0.8775575416471594,
+     "per_class_f1": {
+      "gain_height": 0.910411622276029,
+      "occupy_high": 0.7786666666666666,
+      "exposed_approach": 0.8815628815628815,
+      "open_flank": 0.8819095477386935,
+      "hold_choke": 0.8277571251548946,
+      "break_contact": 0.9850374064837906
+     },
+     "source": "runs/round3/X1/x1_train_02/jobs/X1_1.5B_s1/scores/epoch_3.jsonl"
+    }
+   },
+   "adapter_sha256": {
+    "adapter_config.json": "62aab321dff2f6688160cc2d9101c4bb322b3bd3429edf6e3d9bff766cd27255",
+    "adapter_model.safetensors": "11999858a77acbf0fa0fb0ce61dd111fa0a2fa13e594f41734f72e8229b4aef2"
+   },
+   "adapter_dir": "/home/asus/intentcot_round3_x1/x1_train_02/jobs/X1_1.5B_s1/train/epoch_3/adapter"
+  },
+  "X1_1.5B_s2": {
+   "selected_epoch": 3,
+   "validation_macro_f1": 0.8792464056369047,
+   "per_class_f1": {
+    "gain_height": 0.9212121212121213,
+    "occupy_high": 0.7852257181942545,
+    "exposed_approach": 0.8880866425992779,
+    "open_flank": 0.8778054862842892,
+    "hold_choke": 0.8143564356435643,
+    "break_contact": 0.9887920298879203
+   },
+   "confusion": [
+    [
+     380,
+     6,
+     1,
+     3,
+     6,
+     4
+    ],
+    [
+     27,
+     287,
+     48,
+     18,
+     17,
+     2
+    ],
+    [
+     0,
+     17,
+     369,
+     0,
+     14,
+     0
+    ],
+    [
+     3,
+     3,
+     1,
+     352,
+     41,
+     0
+    ],
+    [
+     12,
+     19,
+     12,
+     29,
+     329,
+     0
+    ],
+    [
+     3,
+     0,
+     0,
+     0,
+     0,
+     397
+    ]
+   ],
+   "n": 2400,
+   "epochs": {
+    "1": {
+     "macro_f1": 0.8462783638226642,
+     "per_class_f1": {
+      "gain_height": 0.8764044943820225,
+      "occupy_high": 0.7716129032258064,
+      "exposed_approach": 0.8628495339547271,
+      "open_flank": 0.7914893617021277,
+      "hold_choke": 0.7891156462585034,
+      "break_contact": 0.986198243412798
+     },
+     "source": "runs/round3/X1/x1_train_02/jobs/X1_1.5B_s2/scores/epoch_1.jsonl"
+    },
+    "2": {
+     "macro_f1": 0.8724804934729923,
+     "per_class_f1": {
+      "gain_height": 0.9011264080100125,
+      "occupy_high": 0.7759103641456583,
+      "exposed_approach": 0.8866995073891626,
+      "open_flank": 0.8714810281517748,
+      "hold_choke": 0.8145539906103286,
+      "break_contact": 0.9851116625310173
+     },
+     "source": "runs/round3/X1/x1_train_02/jobs/X1_1.5B_s2/scores/epoch_2.jsonl"
+    },
+    "3": {
+     "macro_f1": 0.8792464056369047,
+     "per_class_f1": {
+      "gain_height": 0.9212121212121213,
+      "occupy_high": 0.7852257181942545,
+      "exposed_approach": 0.8880866425992779,
+      "open_flank": 0.8778054862842892,
+      "hold_choke": 0.8143564356435643,
+      "break_contact": 0.9887920298879203
+     },
+     "source": "runs/round3/X1/x1_train_02/jobs/X1_1.5B_s2/scores/epoch_3.jsonl"
+    }
+   },
+   "adapter_sha256": {
+    "adapter_config.json": "46370ee95c249fd349aa03b62d9826638920431f02c552dc4d2d6313a77082ce",
+    "adapter_model.safetensors": "6c09369238395ec10efabadf775de2e8a58e4f559eb6cb26e49399d103ce31da"
+   },
+   "adapter_dir": "/home/asus/intentcot_round3_x1/x1_train_02/jobs/X1_1.5B_s2/train/epoch_3/adapter"
+  }
+ }
+}

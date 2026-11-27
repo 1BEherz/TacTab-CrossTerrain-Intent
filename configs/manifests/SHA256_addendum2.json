@@ -1,0 +1,16 @@
+{
+ "registered_before_test_opened": true,
+ "supplement_arms_run_at_registration": 0,
+ "results_seen_at_registration": "R3-02 / R3-03 validation results and selection_v1 only",
+ "files": {
+  "runs/round3/supplement/supplement_v1_addendum2.md": "744dc5f52e4bd32f75a9f221cbbd9ec815f8b51eaf9805b76685e7a8e317f75d",
+  "runs/round3/authorizations/round3_supplement_v1_addendum2.yaml": "17ef8862706a5c039ae1be4db663b291138ebc384e958132be428f48f640f18c",
+  "runs/round3/supplement/supplement_v1.md": "9c16cea3b2cff47d4fe6235dfd5c8b37d68a218d999979b442bcdb68e477211b",
+  "runs/round3/supplement/SHA256.json": "17159dc64d16ce530dd913a2598c6d760d7916c52ba9267005e992fa3c0f0c18",
+  "runs/round3/supplement/supplement_v1_addendum1.md": "87e3136e0c19b015c6f5c2da8753df3d224ecc14452cb19f7411fa26f87da2ae",
+  "runs/round3/supplement/SHA256_addendum1.json": "1bc27e775b4d7202f164ff7ab5e020940452d35e16ff9ebd6982a8658cc9c4ed",
+  "runs/round3/prereg/round3_prereg.yaml": "d68b94153aa1077470d8de7979c27ddba8e74589fe9edd6b0f862a5e5581b191",
+  "runs/round3/prereg/SHA256.json": "c1243396fbfce81396a374292538166b87ef6cc7f3b48a8c5a643e2bb567dc40",
+  "runs/round3/selection/selection_v1.json": "f2d3a4a33fdef1e0ab9c0c095f2666ee05c9147df69b538916ec21ee98f97af6"
+ }
+}

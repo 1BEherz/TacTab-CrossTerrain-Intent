@@ -1,0 +1,12 @@
+{
+ "runs/round3/prereg/round3_prereg.yaml": "d68b94153aa1077470d8de7979c27ddba8e74589fe9edd6b0f862a5e5581b191",
+ "runs/round3/prereg/feature_spec_v1.md": "f69ba5e613c62a306eb1f41742b0b47fcd1624cf7acf8f46d639bf3aacd66787",
+ "runs/round3/prereg/s1_split.json": "27aa206fae25412c93325e82b1556b9890e0a8fa2923de0ffa67f4b1cb322a68",
+ "runs/round3/prereg/make_s1_split.py": "e16824baff97eed31c1d52271a11987ac9c3e6136d8181a64dcb233e414f8cee",
+ "runs/round3_planning/round3_prereg_DRAFT.md": "6a4252f6f9392cf8ca842b7726f5ca4c70ed3fa2e181f5554d8a1a094ce0a490",
+ "runs/round3/authorizations/round3_R3_00_freeze.yaml": "d7b69bbc3de630ff9dc2f8f3b63b2592195992eec6c14cbde7db2d480f0065d2",
+ "runs/round3_planning/authorizations/round3_prereg_draft.yaml": "b6c5179556a1d7b02ba8fb5ed0c8590e64c664cbaf59345a16ab9f554ea65457",
+ "reports/sc2_terrain_function_v2_20261030/collection/sha256_manifest.json": "0ce7548d1776ace9cb56839b34e9e8ba78afa0639efb8f97253ca957e43eee32",
+ "reports/sc2_terrain_function_v2_20261030/collection/summary_nontest.json": "b57de97487de0bd02f32b12d0e701caf6ed606f6c42511a342f51598d7b54674",
+ "reports/sc2_terrain_function_v2_20261030/map_split.json": "0c9259da290541449ef748d903d58837d3ee476ad49832b5949b44071dca77cf"
+}

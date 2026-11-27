@@ -1,0 +1,96 @@
+{
+ "rule": "sort arena ids, shuffle with random.Random(20261031 + map_index), first\nfloor(n/2) -> adaptation pool, rest -> evaluation pool.",
+ "seed_base": 20261031,
+ "maps": {
+  "FractureLE": {
+   "map_index": 10,
+   "n_arenas": 19,
+   "adaptation": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    11,
+    14,
+    15,
+    16
+   ],
+   "evaluation": [
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    17,
+    18
+   ]
+  },
+  "OdysseyLE": {
+   "map_index": 11,
+   "n_arenas": 24,
+   "adaptation": [
+    0,
+    4,
+    6,
+    7,
+    8,
+    11,
+    15,
+    16,
+    17,
+    18,
+    21,
+    23
+   ],
+   "evaluation": [
+    1,
+    2,
+    3,
+    5,
+    9,
+    10,
+    12,
+    13,
+    14,
+    19,
+    20,
+    22
+   ]
+  },
+  "RedshiftLE": {
+   "map_index": 12,
+   "n_arenas": 23,
+   "adaptation": [
+    0,
+    3,
+    4,
+    6,
+    10,
+    12,
+    14,
+    15,
+    17,
+    19,
+    20
+   ],
+   "evaluation": [
+    1,
+    2,
+    5,
+    7,
+    8,
+    9,
+    11,
+    13,
+    16,
+    18,
+    21,
+    22
+   ]
+  }
+ }
+}
